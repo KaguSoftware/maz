@@ -12,14 +12,12 @@ export interface NextProjectProps {
 	name: string;
 	trade: Discipline;
 	image: PhotoImage;
-	/** Draw a hairline under the band: the closing band below has the same colour. */
-	divider?: boolean;
 }
 
 /** The band that leads on: a flood in the next project's trade colour, its name huge. The whole band is the link. */
-export function NextProject({ href, kicker, name, trade, image, divider = false }: NextProjectProps) {
+export function NextProject({ href, kicker, name, trade, image }: NextProjectProps) {
 	return (
-		<Flood trade={trade} className={divider ? "border-b-[1.5px] border-rule" : undefined}>
+		<Flood trade={trade}>
 			<Link href={href} className="group/next block focus-visible:-outline-offset-8">
 				<Container
 					section

@@ -15,7 +15,7 @@ The client reviewed the prototype's three looks and chose: **"Night" is the site
 - The site has two themes, switched by `data-theme="light" | "dark"` on `<html>`: default follows `prefers-color-scheme`, a toggle in the nav overrides and persists (localStorage), with an inline no-flash script.
 - **Light (Daylight):** page surface `paper #F5F3EE`, hero surface `#E9E6DF`, text `ink`. **Dark (Night):** page surface `#0E0E11`, text `paper`. Use the prototype with the Look switch on "Daylight" / "Night" as the reference for each.
 - **Home hero in both themes:** the background stays the theme surface (no flood). The white clay model sits on it; the active trade's part of the model takes the **trade colour** (not ink). In dark mode the trade name is set in the trade colour. In light mode the trade name is ink (trade colours fail contrast as text on light) and gets a thick trade-colour highlighter bar behind its lower third that wipes in from the inline-start. Nav is simply on-surface in the hero; no tone switching is needed.
-- Trade colours still appear boldly everywhere else in both themes: chip dots, work tile bars, the active model part, the **closing band** (a `trade-stone` yellow flood with ink text in both themes), the **next-project band** on project pages (flood in that project's trade colour), and hover/active states. Project page headers sit on the theme surface (no flood) with the trade shown by a trade chip and the bar on the cover photo.
+- Trade colours still appear boldly everywhere else in both themes: chip dots, work tile bars, the active model part, the **next-project band** on project pages (flood in that project's trade colour), and hover/active states. Project page headers sit on the theme surface (no flood) with the trade shown by a trade chip and the bar on the cover photo.
 - Every component must look right in both themes; check both before finishing.
 
 ## 1. Concept: one engineer, every trade
@@ -35,7 +35,7 @@ Hex values (shared by CSS and Three.js). Tailwind v4 `@theme` token names in bra
 | `soft` | `#5B5B63` on paper, `#A3A3AC` on ink | Secondary text |
 | `rule` | ink at 14% (paper at 16% on ink) | Hairlines |
 | `trade-hardscape` | `#2BD576` | Hardscape |
-| `trade-stone` | `#FFC61A` | Stone & decor. Also the brand "signal" colour (closing band, primary highlights) |
+| `trade-stone` | `#FFC61A` | Stone & decor. Also the brand "signal" colour (contact page, primary highlights) |
 | `trade-facades` | `#4C8DFF` | Facades |
 | `trade-floors` | `#FF62A6` | Raised floors |
 | `trade-reno` | `#FF5A1F` | Renovation |
@@ -44,14 +44,14 @@ Hex values (shared by CSS and Three.js). Tailwind v4 `@theme` token names in bra
 Rules:
 - **Full, loud palette, used in big flat fields.** A trade colour floods a whole section or a whole page header. No gradients, no glows, no glass, no tints of the colours.
 - Text on a trade colour is always `ink` (all five pass AA with ink; paper text on them fails). Never use a trade colour as text on paper; on paper they appear as fills, bars, dots and backgrounds. On ink surfaces trade colours may be used for big display text.
-- Every project inherits its trade's colour everywhere: tile bar, tag dot, project page header, hover states, the closing band on that project's page.
+- Every project inherits its trade's colour everywhere: tile bar, tag dot, project page header, hover states.
 - The look is called **Colour**. Keep surface decisions behind tokens/CSS variables so alternate looks (an all-dark "Night" or all-light "Daylight" hero, both shown in the prototype) could be switched on later by changing variables, but build and polish only Colour.
 
 ## 3. Type
 
 Latin: **Archivo** (variable: `wdth` 62 to 125, `wght` 400 to 900) via `next/font/google` with `axes: ['wdth']`.
 
-- **Display** (`t-display`): `font-stretch: 125%`, weight 800, tracking -0.025em, line-height 0.92, `text-wrap: balance`. Hero/trade words `clamp(2.7rem, 7.4vw, 6.8rem)`; section titles `clamp(2.2rem, 6vw, 5rem)`; closing band `clamp(2.8rem, 10vw, 9rem)`. Sentence case.
+- **Display** (`t-display`): `font-stretch: 125%`, weight 800, tracking -0.025em, line-height 0.92, `text-wrap: balance`. Hero/trade words `clamp(2.7rem, 7.4vw, 6.8rem)`; section titles `clamp(2.2rem, 6vw, 5rem)`; `text-mega` `clamp(2.8rem, 10vw, 9rem)`. Sentence case.
 - **Body** (`t-body`): width 100, weight 400 to 500, 1rem to 1.3rem, line-height 1.5. Emphasis weight 700.
 - **Tag** (`t-tag`): `font-stretch: 75%`, weight 600, uppercase, tracking 0.1em, 0.78rem. Sparse: counters ("01 / 05"), tiny labels.
 
@@ -98,7 +98,7 @@ No monospace. No serif.
 
 ```
 src/app/globals.css, src/app/[locale]/layout.tsx, not-found, styleguide     shell
-src/components/shell/**   (Nav, MobileMenu, LocaleSwitch, ClosingBand, Footer, SmoothScroll)   shell
+src/components/shell/**   (Nav, MobileMenu, LocaleSwitch, Footer, SmoothScroll)   shell
 src/components/ui/**      (Container, Button, TradeChip, WorkTile, Photo, FactRow, Reveal, RevealText, Flood)   shell
 src/i18n/**, src/proxy.ts, src/lib/**                                       shell
 src/content/**  (site.ts, images.ts, projects.ts, trades.ts), messages/**   content
@@ -114,10 +114,10 @@ Stay inside your area. If something you need from another area is missing, make 
 ## 9. Pages
 
 ### Home `/`
-1. **Trade story** (model): pinned scroll sequence. Step 0 intro: kicker (name, title), h1 "One engineer. Every trade.", one short line ("Riyadh. 35 years. 14 projects."), two buttons (See the work → `/projects`; WhatsApp → wa.me link). Steps 1 to 5: one trade each, in the PRODUCT.md order: counter "01 / 05", the trade name at display size, one short line, three project photos (two if the trade has fewer) that link to those projects, and the chips row acting as progress nav (clicking a chip scrolls to that step). Background floods with the trade colour; the model part animates and turns ink. The h1 is server-rendered text and is the LCP.
+1. **Trade story** (model): pinned scroll sequence. Step 0 intro: kicker (name, title), h1 "One engineer. Every trade.", one short line ("Riyadh. 35 years. 14 projects."), no buttons (WhatsApp is in the nav bar). Steps 1 to 5: one trade each, in the PRODUCT.md order: counter "01 / 05", the trade name at display size, one short line, three project photos (two if the trade has fewer) that link to those projects, and the chips row acting as progress nav (clicking a chip scrolls to that step). Background floods with the trade colour; the model part animates and turns ink. The h1 is server-rendered text and is the LCP.
 2. **Work**: title "Work", link "All 14 projects", then 7 to 8 tiles in an asymmetric grid (see prototype), each a `WorkTile` in its trade colour linking to the project.
 3. **Who**: portrait (`/BabaImgHero.jpeg`) + three big fact rows (35 years / on site; Licensed PE / civil engineer; One person / survey, drawings, stone, site) + button to the CV.
-4. **Closing band** (shell, from the layout): flood in `trade-stone` yellow, "Let's build." at huge size, WhatsApp number and email as big selectable text with real links, one button to `/contact`.
+4. **Footer** (shell, from the layout): the end of every page, small and dark, phone first. Wordmark and one green WhatsApp button on a row, the page links, then legal links, locale switch, role and rights. No phone number, email or theme toggle: email is on `/contact`.
 
 ### Projects `/projects`
 A photo wall of all 14: varied tile sizes, each tile coloured by trade. Trade chips filter the wall (also via `?trade=` so the home page can deep-link); Motion `layout` animates the reflow. Text is just names and small labels.
@@ -132,7 +132,7 @@ Short and visual: a `trade-stone` flood header ("My own stone factory" idea in �
 The CV. Portrait, name at display size, title + licence, a bio of ≤ 60 words, the big fact rows, the five trades as coloured chips with counts linking to the filtered projects, three principles as a title + one short line each, contact details. `@media print`: one clean A4 page, black on white, no nav/canvas/band. A "Print CV" button (`window.print()`). No skill bars, no "Expert" labels, no invented timeline.
 
 ### Contact `/contact`
-The closing band as a full page (so the layout's band is suppressed here): "Let's build.", WhatsApp first, email, office + map link, and a short form (name, email, message) with react-hook-form + zod and the existing server action `sendContactEmail` (recipient unchanged; create the Resend client lazily so a missing API key returns an error instead of crashing). All states: idle, inline errors, sending, sent, failed.
+A `trade-stone` yellow flood as a full page: "Let's build.", WhatsApp first, email, office + map link, and a short form (name, email, message) with react-hook-form + zod and the existing server action `sendContactEmail` (recipient unchanged; create the Resend client lazily so a missing API key returns an error instead of crashing). All states: idle, inline errors, sending, sent, failed.
 
 ## 10. Quality bar
 
@@ -144,7 +144,7 @@ Everything below is built and verified in both themes. Live reference: `/en/styl
 
 ### Page contract
 
-- The layout (`src/app/[locale]/layout.tsx`) renders the no-flash theme script, the skip link, `<Nav>`, `<main id="content">`, the `ClosingBand` (inside main, after the page) and `<Footer>`. **A page returns sections, never `<main>`, nav, footer or its own closing band.**
+- The layout (`src/app/[locale]/layout.tsx`) renders the no-flash theme script, the skip link, `<Nav>`, `<main id="content">` and `<Footer>`. `<main>` paints the page surface; `<body>` must stay without a background, because `<html>` takes the footer colour while the footer is on screen (`shell/PageEnd`) and iOS Safari shows that behind its toolbar. **A page returns sections, never `<main>`, nav or footer.**
 - Every page: `const { locale } = await params; setRequestLocale(locale);` (static rendering). Metadata: export a short `title` ("Work"); the layout template renders "Work | MAZ". Description falls back to `common.meta.description`.
 - The nav is `position: fixed` and transparent at the top. The first block of a page must clear it: add `under-nav` (padding-top = nav height + a fluid gap) to the first container, or `pt-[var(--nav-h)]` for a full-bleed scene.
 - Unknown URLs under a locale render `[locale]/not-found.tsx` (catch-all in `[...rest]`). In a page, call `notFound()`.
@@ -164,7 +164,7 @@ Everything below is built and verified in both themes. Live reference: `/en/styl
 - **Write theme-aware by default:** `bg-surface`, `text-on-surface`, `text-soft`, `border-rule` with no `data-surface` follow the theme. Never hard-code `bg-paper` / `text-ink` for page content.
 - `dark:` utilities follow `data-theme` (not the OS): `dark:hidden`, `dark:opacity-80`.
 - In client code: `useTheme()` from `shell/theme` returns `'light' | 'dark'` live (`useSyncExternalStore` on the attribute; `'light'` on the server and during hydration, so do not branch first-paint markup on it). Also `getTheme()` and `setTheme('light' | 'dark' | 'system')`. For Three.js read the hexes above from `useTheme()`.
-- `ThemeToggle` from `shell/ThemeToggle`: `{ labels: { toLight, toDark }, className? }` with `common.theme.toLight` / `common.theme.toDark`. Already in the nav bar (all widths), the mobile menu and the footer; pages do not need one.
+- `ThemeToggle` from `shell/ThemeToggle`: `{ labels: { toLight, toDark }, className? }` with `common.theme.toLight` / `common.theme.toDark`. Already in the nav bar from 860px, the mobile menu below that (next to Close); pages do not need one.
 
 ### Tokens (Tailwind v4, `src/app/globals.css`)
 
@@ -195,21 +195,20 @@ Components never use a fixed colour: they read `--surface`, `--on-surface`, `--s
 
 `data-trade="<Discipline>"` (or `style="--trade: #FF5A1F"`) alone sets the trade colour for a subtree without painting; `bg-trade` uses it. For a scene with its own animated colours, set `--surface` / `--on-surface` (and `--soft`, `--rule`) on a wrapper: every primitive inside follows.
 
-Where floods still belong (section 0): the closing band, the next-project band, the factory header if wanted, small fills, bars, dots. **Page and project headers and the home hero sit on the theme surface.**
+Where floods still belong (section 0): the contact page, the next-project band, the factory header if wanted, small fills, bars, dots. **Page and project headers and the home hero sit on the theme surface.**
 
 ### Shell (`@/src/components/shell/*`)
 
 | Import | Use |
 |---|---|
-| `PageClosing` from `shell/PageClosing` | `<PageClosing trade="Renovation" />` floods the layout's ClosingBand in that trade colour (project pages). `<PageClosing hide />` removes the band (contact page). Render it anywhere in the page; it draws nothing and needs no JS. Default band: `trade-stone` yellow with ink text, in both themes |
 | `useTheme` `getTheme` `setTheme` from `shell/theme`; `ThemeToggle` from `shell/ThemeToggle` | See Themes |
 | `data-nav-start="ink"` / `"paper"` | Attribute, no import. The transparent top-of-page nav uses the theme text colour. If the first block of a page has a fixed colour, declare the text colour the nav needs over it: `"ink"` over a trade flood or an always-light block (contact page), `"paper"` over an always-dark block or a dark photo. Server-rendered, no flash, only affects the top state |
 | `setNavTone(tone)` from `shell/navTone` | Optional now (the hero no longer floods). `'ink' \| 'paper' \| null`: while set, the nav stays visible, transparent, full height, in that colour. Call `setNavTone(null)` on unmount |
 | `lockScroll()` `unlockScroll()` `scrollTo(target, { offset, immediate, duration })` from `shell/scroll` | Client only. Lock for lightboxes (nests, pair the calls). `scrollTo` takes px, a selector or an element and works with or without Lenis (hero chips) |
-| `LocaleSwitch` from `shell/LocaleSwitch` | `{ label, ariaLabel, className? }`, already in nav, menu and footer |
+| `LocaleSwitch` from `shell/LocaleSwitch` | `{ label, ariaLabel, compact?, className? }`, already in the nav bar (all widths) and footer |
 | `NAV_LINKS`, `isActive` from `shell/links` | Route list and active test, if a page needs them |
 
-Nav behaviour: transparent at the top in the theme text colour, hides on scroll down, returns on scroll up as a 60px bar on the theme surface. `Nav`, `NavBar`, `MobileMenu`, `ClosingBand`, `Footer`, `SmoothScroll`, `MotionProvider` are mounted by the layout only. Lenis runs in native-scroll mode (sticky and Motion `useScroll` work untouched) and is off under reduced motion. `MotionProvider` sets `reducedMotion="user"` for all Motion components. Add `data-lenis-prevent` to any inner scroller. Layers: nav `z-50`, menu `z-[60]`, use `z-[70]` for a lightbox. Elements marked `data-shell` are hidden in print.
+Nav behaviour: transparent at the top in the theme text colour, hides on scroll down, returns on scroll up as a 60px bar on the theme surface. `Nav`, `NavBar`, `MobileMenu`, `Footer`, `SmoothScroll`, `MotionProvider` are mounted by the layout only. Lenis runs in native-scroll mode (sticky and Motion `useScroll` work untouched) and is off under reduced motion. `MotionProvider` sets `reducedMotion="user"` for all Motion components. Add `data-lenis-prevent` to any inner scroller. Layers: nav `z-50`, menu `z-[60]`, use `z-[70]` for a lightbox. Elements marked `data-shell` are hidden in print.
 
 ### UI primitives (`@/src/components/ui/*`, named exports)
 
@@ -246,7 +245,6 @@ A project header on the theme surface, and the two floods that remain on that pa
     <h2 className="t-display text-title">{nextName}</h2>
   </Container>
 </Flood>
-<PageClosing trade={project.discipline} /> {/* recolours the layout's closing band */}
 ```
 
 ### Gotchas

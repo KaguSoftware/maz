@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { LEGAL_DOCS, isLegalDoc } from "@/src/components/shell/links";
-import { PageClosing } from "@/src/components/shell/PageClosing";
 import { Container } from "@/src/components/ui/Container";
 import { getContent } from "@/src/lib/content/fetch";
 import { Link, routing } from "@/src/i18n/routing";
@@ -48,7 +47,6 @@ export default async function LegalPage({ params }: LegalPageProps) {
 
 	return (
 		<>
-			<PageClosing hide />
 
 			<Container className="under-nav grid gap-x-[clamp(24px,4vw,64px)] gap-y-[clamp(28px,4vw,48px)] pb-[var(--section-y)] wide:grid-cols-12">
 				<header className="grid content-start gap-5 wide:sticky wide:top-28 wide:col-span-4 wide:self-start">

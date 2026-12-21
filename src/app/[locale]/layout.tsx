@@ -5,7 +5,6 @@ import { notFound } from "next/navigation";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getMessages, getTranslations, setRequestLocale } from "next-intl/server";
 import "../globals.css";
-import { ClosingBand } from "@/src/components/shell/ClosingBand";
 import { Footer } from "@/src/components/shell/Footer";
 import { MotionProvider } from "@/src/components/shell/MotionProvider";
 import { Nav } from "@/src/components/shell/Nav";
@@ -119,9 +118,8 @@ export default async function LocaleLayout({ children, params }: LayoutProps) {
 							{t("nav.skip")}
 						</a>
 						<Nav />
-						<main id="content" tabIndex={-1}>
+						<main id="content" tabIndex={-1} className="bg-surface print:bg-transparent">
 							{children}
-							<ClosingBand />
 						</main>
 						<Footer />
 						<SmoothScroll />

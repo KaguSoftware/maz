@@ -10,11 +10,15 @@ export interface LocaleSwitchProps {
 	label: string;
 	/** Accessible name in the current language (common.locale.switchLabel). */
 	ariaLabel: string;
+	/** Below 375px, a round button with the short name (EN / ع). */
+	compact?: boolean;
 	className?: string;
 }
 
+const SHORT = { ar: "ع", en: "EN" } as const;
+
 /** Link to the same page in the other language. Query and hash are kept. */
-export function LocaleSwitch({ label, ariaLabel, className }: LocaleSwitchProps) {
+export function LocaleSwitch({ label, ariaLabel, compact, className }: LocaleSwitchProps) {
 	const locale = useLocale();
 	const pathname = usePathname();
 	const router = useRouter();
@@ -39,10 +43,18 @@ export function LocaleSwitch({ label, ariaLabel, className }: LocaleSwitchProps)
 			className={cn(
 				"inline-flex min-h-[38px] items-center rounded-full border-[1.5px] border-current px-4 text-[0.94rem] leading-[1.2] font-bold whitespace-nowrap",
 				"transition-transform duration-200 ease-out hover:-translate-y-0.5 active:translate-y-px",
+				compact && "max-[23.4375rem]:w-[44px] max-[23.4375rem]:justify-center max-[23.4375rem]:px-0",
 				className,
 			)}
 		>
-			{label}
+			{compact ? (
+				<>
+					<span className="max-[23.4375rem]:hidden">{label}</span>
+					<span className="hidden max-[23.4375rem]:inline">{SHORT[other]}</span>
+				</>
+			) : (
+				label
+			)}
 		</Link>
 	);
 }

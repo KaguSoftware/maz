@@ -16,12 +16,12 @@ import { ArrowRight } from "lucide-react";
 import { useMotionValue, useMotionValueEvent, useScroll } from "motion/react";
 import { scrollTo } from "@/src/components/shell/scroll";
 import { useTheme } from "@/src/components/shell/theme";
-import { Button } from "@/src/components/ui/Button";
 import { Highlight } from "@/src/components/ui/Highlight";
 import { Photo } from "@/src/components/ui/Photo";
 import { TradeChip } from "@/src/components/ui/TradeChip";
 import { Link } from "@/src/i18n/routing";
 import { cn } from "@/src/lib/cn";
+import { useSteadyHeight } from "./steadyHeight";
 import { progressAt, stepAt } from "./story";
 import styles from "./TradeStory.module.css";
 import type { TradeStoryProps } from "./types";
@@ -77,6 +77,13 @@ class SceneBoundary extends Component<{ onError: () => void; children: ReactNode
 	}
 }
 
+/** Where the story starts relative to the viewport, and how far the stage travels while pinned. */
+function measureTrack(story: HTMLElement | null, stage: HTMLElement | null): { top: number; range: number } | null {
+	if (!story || !stage) return null;
+	const range = story.offsetHeight - stage.offsetHeight;
+	return range > 0 ? { top: story.getBoundingClientRect().top, range } : null;
+}
+
 type Scene = "waiting" | "mounted" | "ready" | "off";
 
 /**
@@ -88,6 +95,7 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 	const container = useRef<HTMLElement>(null);
 	const stage = useRef<HTMLDivElement>(null);
 	const zone = useRef<HTMLDivElement>(null);
+	const probe = useRef<HTMLDivElement>(null);
 	const chips = useRef<HTMLDivElement>(null);
 
 	const theme = useTheme();
@@ -95,18 +103,29 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 	const frozen = freeze !== undefined;
 	const live = pinned && !frozen;
 
-	const { scrollYProgress } = useScroll({ target: container, offset: ["start start", "end end"] });
+	useSteadyHeight(container, probe);
+
+	const { scrollY } = useScroll();
 	const progress = useMotionValue(freeze ?? 0);
 	const [active, setActive] = useState(frozen ? Math.round(freeze) : 0);
 
-	const stepFor = useCallback(
-		(scroll: number) => (frozen ? freeze : pinned ? stepAt(scroll) : 0),
-		[frozen, freeze, pinned],
-	);
-	useMotionValueEvent(scrollYProgress, "change", (scroll) => progress.set(stepFor(scroll)));
+	// Measured against the stage, not the window: the window's height changes as a phone
+	// browser's toolbars slide, which would move the story without any scrolling.
+	const sync = useCallback(() => {
+		const track = measureTrack(container.current, stage.current);
+		if (frozen) progress.set(freeze);
+		else if (!pinned) progress.set(0);
+		else if (track) progress.set(stepAt(-track.top / track.range));
+	}, [frozen, freeze, pinned, progress]);
+	useMotionValueEvent(scrollY, "change", sync);
 	useEffect(() => {
-		progress.set(stepFor(scrollYProgress.get()));
-	}, [stepFor, progress, scrollYProgress]);
+		sync();
+		const element = container.current;
+		if (!element) return;
+		const observer = new ResizeObserver(sync);
+		observer.observe(element);
+		return () => observer.disconnect();
+	}, [sync]);
 	// The only React state the scroll touches: which step is showing. It changes six times, not per frame.
 	useMotionValueEvent(progress, "change", (step) => setActive(Math.round(step)));
 
@@ -143,11 +162,9 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 	const onLost = useCallback(() => setScene("off"), []);
 
 	const goTo = useCallback((step: number, immediate = false) => {
-		const element = container.current;
-		if (!element) return;
-		const top = element.getBoundingClientRect().top + window.scrollY;
-		const range = element.offsetHeight - window.innerHeight;
-		scrollTo(top + progressAt(step) * range, { immediate, duration: 1.3 });
+		const track = measureTrack(container.current, stage.current);
+		if (!track) return;
+		scrollTo(window.scrollY + track.top + progressAt(step) * track.range, { immediate, duration: 1.3 });
 	}, []);
 
 	// Keep the pressed chip in view in the scrollable row on phones.
@@ -165,6 +182,7 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 
 	return (
 		<section ref={container} aria-label={label} className={styles.story}>
+			<div ref={probe} className={styles.probe} aria-hidden />
 			<div ref={stage} className={styles.stage}>
 				<div
 					className={styles.canvas}
@@ -199,14 +217,6 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 								<p className="t-tag text-soft">{intro.kicker}</p>
 								<h1 className={cn("t-display", styles.title)}>{intro.title}</h1>
 								<p className="t-body text-lead font-medium">{intro.sub}</p>
-								<div className={styles.actions}>
-									<Button href={intro.primary.href} arrow>
-										{intro.primary.label}
-									</Button>
-									<Button href={intro.secondary.href} variant="outline">
-										{intro.secondary.label}
-									</Button>
-								</div>
 							</div>
 						</div>
 

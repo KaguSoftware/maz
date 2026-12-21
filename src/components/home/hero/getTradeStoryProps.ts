@@ -8,7 +8,7 @@ import type { TradeStoryProps } from "./types";
  */
 export async function getTradeStoryProps(locale: string): Promise<TradeStoryProps> {
 	const t = await getTranslations({ locale });
-	const { trades, heroPhotos, projectsOf, image, site } = await getContent();
+	const { trades, heroPhotos, projectsOf, image } = await getContent();
 	const total = String(trades.length).padStart(2, "0");
 
 	return {
@@ -19,8 +19,6 @@ export async function getTradeStoryProps(locale: string): Promise<TradeStoryProp
 			// One sentence per line: "One engineer." / "Every trade."
 			title: t("home.intro.title").replace(/([.!?؟])\s+/g, "$1\n"),
 			sub: t("home.intro.sub"),
-			primary: { label: t("common.actions.seeWork"), href: "/projects" },
-			secondary: { label: t("common.actions.whatsapp"), href: site.whatsappHref },
 		},
 		trades: trades.map((trade, index) => ({
 			key: trade.key,

@@ -1,7 +1,7 @@
 /* The CV page. On screen these classes do nothing: the layout is Tailwind.
    In print they turn the page into one clean A4 sheet: black on white,
    small portrait at the top, contact line under the header, no controls.
-   (The shell hides the nav, closing band and footer: [data-shell].)
+   (The shell hides the nav and footer: [data-shell].)
    Unlayered on purpose, so these rules win over the utility classes. */
 
 @page cv {

@@ -11,8 +11,12 @@
  */
 
 .story {
-	--hero-h: clamp(560px, 100vh, 760px);
-	--pad-b: max(14px, env(safe-area-inset-bottom, 0px));
+	/* The height the hero is laid out in: the screen with the browser's toolbars showing.
+	   On touch devices steadyHeight.ts pins it to pixels. Nothing in here may use vh or
+	   dvh, or a safe-area inset: they change as the toolbars slide and the model jumps. */
+	--view-h: 100svh;
+	--hero-h: clamp(560px, var(--view-h), 760px);
+	--pad-b: 14px;
 	--surface: var(--stage);
 	position: relative;
 	background-color: var(--stage);
@@ -21,6 +25,16 @@
 
 .stage {
 	position: relative;
+}
+
+/* Measured by steadyHeight.ts. */
+.probe {
+	position: absolute;
+	top: 0;
+	width: 1px;
+	height: 100svh;
+	visibility: hidden;
+	pointer-events: none;
 }
 
 /* The canvas covers the whole stage; only the model and its shadow are drawn. */
@@ -93,13 +107,6 @@
 	font-size: clamp(2.4rem, 5vw, 4.2rem);
 }
 
-.actions {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 10px;
-	margin-top: 6px;
-}
-
 .count {
 	display: inline-flex;
 	align-items: center;
@@ -148,8 +155,8 @@
 
 @media (min-width: 53.75rem) {
 	.story {
-		--hero-h: clamp(620px, 100vh, 900px);
-		--pad-b: clamp(20px, 3.4vh, 36px);
+		--hero-h: clamp(620px, var(--view-h), 900px);
+		--pad-b: clamp(20px, calc(var(--view-h) * 0.034), 36px);
 	}
 
 	.zone {
@@ -165,7 +172,7 @@
 
 	.intro {
 		grid-template-columns: minmax(0, 1fr);
-		padding-top: calc(var(--nav-h) + clamp(8px, 3vh, 40px));
+		padding-top: calc(var(--nav-h) + clamp(8px, calc(var(--view-h) * 0.03), 40px));
 	}
 
 	.copy {
@@ -206,15 +213,14 @@
 /* ---------------------------------------------------------------- pinned */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30.0625rem) {
 	.story {
-		height: 540vh;
+		height: calc(var(--view-h) * 5.4);
+		overflow: clip;
 	}
 
 	.stage {
 		position: sticky;
 		top: 0;
-		height: 100vh;
-		height: 100dvh;
-		overflow: clip;
+		height: var(--view-h);
 	}
 
 	.canvas {
@@ -315,7 +321,7 @@
 
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30.0625rem) and (min-width: 53.75rem) {
 	.story {
-		height: 640vh;
+		height: calc(var(--view-h) * 6.4);
 	}
 
 	.zone {
@@ -325,7 +331,7 @@
 
 	.slide,
 	.intro {
-		padding-top: calc(var(--nav-h) + clamp(8px, 3vh, 40px));
+		padding-top: calc(var(--nav-h) + clamp(8px, calc(var(--view-h) * 0.03), 40px));
 	}
 
 	.copy {
@@ -348,5 +354,13 @@
 		max-width: 40%;
 		padding-inline: 0;
 		overflow: visible;
+	}
+}
+
+/* With the toolbars away there is more screen than --view-h. The canvas already
+   reaches past the stage, so the ground shadow has no edge there and nothing resizes. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30.0625rem) and (pointer: coarse) {
+	.canvas {
+		bottom: -7.5rem;
 	}
 }

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Enter, EnterText } from "@/src/components/about/Enter";
 import { ContactForm } from "@/src/components/contact/ContactForm";
-import { PageClosing } from "@/src/components/shell/PageClosing";
 import { Button } from "@/src/components/ui/Button";
 import { Container } from "@/src/components/ui/Container";
 import { Flood } from "@/src/components/ui/Flood";
@@ -12,7 +11,7 @@ interface PageProps {
 	params: Promise<{ locale: string }>;
 }
 
-/** Underline that appears on hover, as on the closing band. */
+/** Underline that appears on hover. */
 const link =
 	"underline decoration-transparent decoration-[0.08em] underline-offset-[0.18em] transition-[text-decoration-color] duration-300 ease-out hover:decoration-current focus-visible:decoration-current";
 
@@ -33,9 +32,6 @@ export default async function ContactPage({ params }: PageProps) {
 
 	return (
 		<>
-			{/* This page is the closing scene: the layout's band is not shown. */}
-			<PageClosing hide />
-
 			<Flood trade="FinishingDecor" data-nav-start="ink" aria-labelledby="contact-title">
 				<Container className="under-nav flex min-h-[100dvh] flex-col justify-between gap-y-[clamp(40px,6vw,88px)] pb-[clamp(28px,4vw,56px)]">
 					<EnterText

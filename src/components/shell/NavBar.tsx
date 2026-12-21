@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useMotionValueEvent, useScroll } from "motion/react";
 import { Link, usePathname } from "@/src/i18n/routing";
+import { WhatsAppIcon } from "@/src/components/ui/WhatsAppIcon";
 import { cn } from "@/src/lib/cn";
 import { isActive, type NavItem } from "./links";
 import { LocaleSwitch } from "./LocaleSwitch";
@@ -19,10 +20,12 @@ export interface NavBarProps {
 		locale: string;
 		localeAria: string;
 		whatsapp: string;
+		email: string;
 		toLight: string;
 		toDark: string;
 	};
 	whatsapp: { href: string; display: string };
+	email: string;
 }
 
 type NavState = "top" | "pinned" | "hidden";
@@ -40,7 +43,7 @@ const JITTER = 4;
  * theme surface. The start-colour hint and overlay mode are pure CSS
  * (globals.css, ".nav").
  */
-export function NavBar({ brand, home, links, labels, whatsapp }: NavBarProps) {
+export function NavBar({ brand, home, links, labels, whatsapp, email }: NavBarProps) {
 	const pathname = usePathname();
 	const [open, setOpen] = useState(false);
 	const header = useRef<HTMLElement>(null);
@@ -103,7 +106,7 @@ export function NavBar({ brand, home, links, labels, whatsapp }: NavBarProps) {
 				className="nav fixed inset-x-0 top-0 z-50"
 			>
 				<div aria-hidden className="nav-bg absolute inset-0 border-b border-rule bg-surface" />
-				<div className="nav-row wrap relative flex items-center gap-3 wide:gap-4">
+				<div className="nav-row wrap relative flex items-center gap-2 min-[22.5rem]:gap-3 wide:gap-4">
 					<Link
 						href={home.href}
 						dir="ltr"
@@ -137,13 +140,34 @@ export function NavBar({ brand, home, links, labels, whatsapp }: NavBarProps) {
 								);
 							})}
 						</ul>
-						<LocaleSwitch label={labels.locale} ariaLabel={labels.localeAria} />
 					</nav>
 
-					<ThemeToggle
-						labels={labels}
-						className="ms-auto size-[44px] wide:ms-0 wide:size-[38px]"
-					/>
+					{/* The link has the other language's direction, so the margin sits on a wrapper. */}
+					<span className="ms-auto flex shrink-0 wide:ms-0">
+						<LocaleSwitch
+							label={labels.locale}
+							ariaLabel={labels.localeAria}
+							compact
+							className="min-h-[44px] wide:min-h-[38px]"
+						/>
+					</span>
+
+					{/* Below 860px the toggle is in the menu; above it there is no menu. */}
+					<span className="hidden wide:flex">
+						<ThemeToggle labels={labels} />
+					</span>
+
+					{/* The glyph alone until there is room for its name. */}
+					<a
+						href={whatsapp.href}
+						target="_blank"
+						rel="noopener noreferrer"
+						aria-label={labels.whatsapp}
+						className="inline-flex size-[44px] shrink-0 items-center justify-center gap-2 rounded-full border-[1.5px] border-current text-[0.94rem] leading-[1.2] font-bold whitespace-nowrap transition-transform duration-200 ease-out hover:-translate-y-0.5 active:translate-y-px wide:size-[38px] lg:w-auto lg:px-4"
+					>
+						<WhatsAppIcon className="shrink-0 wide:size-[17px]" />
+						<span className="hidden lg:inline">{labels.whatsapp}</span>
+					</a>
 
 					<button
 						ref={menuButton}
@@ -167,6 +191,7 @@ export function NavBar({ brand, home, links, labels, whatsapp }: NavBarProps) {
 				items={[home, ...links]}
 				labels={labels}
 				whatsapp={whatsapp}
+				email={email}
 			/>
 		</>
 	);

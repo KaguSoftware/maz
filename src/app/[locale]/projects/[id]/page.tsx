@@ -5,7 +5,6 @@ import { CoverBar } from "@/src/components/projects/CoverBar";
 import { LightboxProvider, PhotoButton } from "@/src/components/projects/Lightbox";
 import { NextProject } from "@/src/components/projects/NextProject";
 import { ProjectGallery } from "@/src/components/projects/ProjectGallery";
-import { PageClosing } from "@/src/components/shell/PageClosing";
 import { Button } from "@/src/components/ui/Button";
 import { Container } from "@/src/components/ui/Container";
 import { Photo, type PhotoImage } from "@/src/components/ui/Photo";
@@ -111,8 +110,6 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 
 	return (
 		<LightboxProvider photos={photos}>
-			<PageClosing trade={project.discipline} />
-
 			<Container
 				as="section"
 				data-trade={project.discipline}
@@ -183,7 +180,6 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
 				name={t(`projects.items.${next.id}.name`)}
 				trade={next.discipline}
 				image={{ ...image(next.cover), alt: t(`projects.items.${next.id}.coverAlt`) }}
-				divider={next.discipline === project.discipline}
 			/>
 		</LightboxProvider>
 	);

@@ -22,11 +22,6 @@ export interface TradeStoryTrade {
 	photos: TradeStoryPhoto[];
 }
 
-export interface TradeStoryLink {
-	label: string;
-	href: string;
-}
-
 export interface TradeStoryProps {
 	dir: "ltr" | "rtl";
 	/** Accessible name of the sequence. */
@@ -36,8 +31,6 @@ export interface TradeStoryProps {
 		/** The page's h1. "\n" starts a new line. */
 		title: string;
 		sub: string;
-		primary: TradeStoryLink;
-		secondary: TradeStoryLink;
 	};
 	/** The five trades, story order. */
 	trades: TradeStoryTrade[];

@@ -19,10 +19,12 @@ export async function Nav() {
 				locale: t("locale.switch"),
 				localeAria: t("locale.switchLabel"),
 				whatsapp: t("contact.whatsapp"),
+				email: t("closing.email"),
 				toLight: t("theme.toLight"),
 				toDark: t("theme.toDark"),
 			}}
 			whatsapp={{ href: SITE.whatsappHref, display: SITE.phoneDisplay }}
+			email={SITE.email}
 		/>
 	);
 }

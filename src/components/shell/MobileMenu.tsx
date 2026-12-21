@@ -1,11 +1,10 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { type CSSProperties, useEffect, useRef } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "motion/react";
 import { Link } from "@/src/i18n/routing";
 import { cn } from "@/src/lib/cn";
 import { isActive, type NavItem } from "./links";
-import { LocaleSwitch } from "./LocaleSwitch";
 import { lockScroll, unlockScroll } from "./scroll";
 import { ThemeToggle } from "./ThemeToggle";
 
@@ -19,13 +18,13 @@ export interface MobileMenuProps {
 	labels: {
 		menu: string;
 		close: string;
-		locale: string;
-		localeAria: string;
 		whatsapp: string;
+		email: string;
 		toLight: string;
 		toDark: string;
 	};
 	whatsapp: { href: string; display: string };
+	email: string;
 }
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -60,10 +59,13 @@ export function MobileMenu({
 	items,
 	labels,
 	whatsapp,
+	email,
 }: MobileMenuProps) {
 	const reduce = useReducedMotion();
 	const panel = useRef<HTMLDivElement>(null);
 	const closeButton = useRef<HTMLButtonElement>(null);
+	// Labels are edited in /admin, so the type size follows the longest word: it has to fit one line.
+	const longest = Math.max(1, ...items.flatMap((link) => link.label.split(/\s+/)).map((word) => word.length));
 
 	useEffect(() => {
 		if (!open) return;
@@ -119,7 +121,7 @@ export function MobileMenu({
 					data-shell
 					data-surface="ink"
 					data-lenis-prevent
-					className="fixed inset-0 z-[60] flex flex-col overflow-y-auto overscroll-contain wide:hidden"
+					className="fixed inset-0 z-[60] flex flex-col overflow-x-hidden overflow-y-auto overscroll-contain wide:hidden"
 					{...wipe}
 					transition={{ duration: reduce ? 0.15 : 0.55, ease: EASE }}
 				>
@@ -132,14 +134,17 @@ export function MobileMenu({
 						>
 							{brand}
 						</Link>
-						<button
-							ref={closeButton}
-							type="button"
-							onClick={() => onClose()}
-							className="inline-flex min-h-[44px] items-center rounded-full border-[1.5px] border-current bg-on-surface px-5 leading-[1.2] font-bold text-surface transition-transform duration-200 ease-out focus-visible:outline-on-surface active:translate-y-px"
-						>
-							{labels.close}
-						</button>
+						<span className="flex items-center gap-2 min-[22.5rem]:gap-3">
+							<ThemeToggle labels={labels} className="size-[44px]" />
+							<button
+								ref={closeButton}
+								type="button"
+								onClick={() => onClose()}
+								className="inline-flex min-h-[44px] items-center rounded-full border-[1.5px] border-current bg-on-surface px-5 leading-[1.2] font-bold text-surface transition-transform duration-200 ease-out focus-visible:outline-on-surface active:translate-y-px"
+							>
+								{labels.close}
+							</button>
+						</span>
 					</div>
 
 					<motion.nav
@@ -149,7 +154,7 @@ export function MobileMenu({
 						initial="hidden"
 						animate="shown"
 					>
-						<ul>
+						<ul style={{ "--longest": longest } as CSSProperties}>
 							{items.map((link, i) => {
 								const active = isActive(pathname, link.href);
 								return (
@@ -160,15 +165,16 @@ export function MobileMenu({
 											onClick={() => onClose(false)}
 											className="group/item flex min-h-[64px] items-center justify-between gap-5 py-[clamp(8px,1.6dvh,16px)]"
 										>
-											<span className="t-display text-[clamp(2.3rem,min(12vw,8.4dvh),4.6rem)]">
+											{/* 36px is the gap and the dot; 0.7em is a wide character of the display face. */}
+											<span className="t-display min-w-0 text-[length:min(clamp(2.3rem,min(12vw,8.4dvh),4.6rem),calc((100vw-2*var(--gutter)-36px)/(var(--longest)*0.7)))] wrap-anywhere">
 												{link.label}
 											</span>
 											<span
 												aria-hidden
 												className={cn(
-													"h-4 shrink-0 rounded-full",
+													"h-4 min-w-4 rounded-full",
 													DOTS[i % DOTS.length],
-													active ? "w-14" : "w-4",
+													active ? "w-14" : "w-4 shrink-0",
 												)}
 											/>
 										</Link>
@@ -179,7 +185,7 @@ export function MobileMenu({
 					</motion.nav>
 
 					<motion.div
-						className="wrap flex shrink-0 flex-wrap items-center justify-between gap-x-6 gap-y-4 pt-2 pb-[max(24px,env(safe-area-inset-bottom))]"
+						className="wrap flex shrink-0 flex-wrap justify-between gap-x-6 gap-y-4 pt-2 pb-[max(24px,env(safe-area-inset-bottom))]"
 						initial={{ opacity: 0 }}
 						animate={{ opacity: 1 }}
 						transition={{ duration: 0.5, delay: reduce ? 0 : 0.5 }}
@@ -191,18 +197,16 @@ export function MobileMenu({
 							className="grid gap-0.5"
 						>
 							<span className="t-tag text-soft">{labels.whatsapp}</span>
-							<span dir="ltr" className="t-num text-[1.35rem]">
+							<span dir="ltr" className="t-num text-[length:min(1.35rem,5.9vw)]">
 								{whatsapp.display}
 							</span>
 						</a>
-						<span className="flex items-center gap-2.5">
-							<ThemeToggle labels={labels} className="size-[44px]" />
-							<LocaleSwitch
-								label={labels.locale}
-								ariaLabel={labels.localeAria}
-								className="min-h-[44px] px-5"
-							/>
-						</span>
+						<a href={`mailto:${email}`} className="grid gap-0.5">
+							<span className="t-tag text-soft">{labels.email}</span>
+							<span dir="ltr" className="t-num text-[length:min(1.35rem,5.9vw)] break-all">
+								{email}
+							</span>
+						</a>
 					</motion.div>
 				</motion.div>
 			) : null}

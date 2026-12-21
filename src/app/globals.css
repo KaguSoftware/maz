@@ -237,9 +237,17 @@
 		scroll-padding-top: calc(var(--nav-h) + 12px);
 	}
 
+	/* Past the end of the page: the footer's colour (shell/PageEnd.tsx) */
+	@media screen {
+		html[data-page-end] {
+			background-color: var(--ink-band);
+		}
+	}
+
+	/* No background here: iOS Safari would show it below the footer instead of
+	   the <html> one. The page surface is on <main>. */
 	body {
 		min-height: 100dvh;
-		background-color: var(--surface);
 		color: var(--on-surface);
 		font-family: var(--font-current);
 		font-size: 1rem;
@@ -385,7 +393,7 @@
 }
 
 /* --------------------------------------------------------------------------
-   Shell: nav states, closing band colour. Driven by attributes so pages can
+   Shell: nav states. Driven by attributes so pages can
    steer them without props or client code (DESIGN.md section 11).
    -------------------------------------------------------------------------- */
 
@@ -460,26 +468,6 @@ html[data-nav-tone="ink"] .nav {
 
 html[data-nav-tone="paper"] .nav {
 	--nav-fg: var(--color-paper);
-}
-
-/* Closing band: a page sets data-closing="<trade key>" or "none" anywhere */
-body:has([data-closing="Hardscape"]) .closing-band {
-	--trade: var(--color-trade-hardscape);
-}
-body:has([data-closing="FinishingDecor"]) .closing-band {
-	--trade: var(--color-trade-stone);
-}
-body:has([data-closing="Facades"]) .closing-band {
-	--trade: var(--color-trade-facades);
-}
-body:has([data-closing="RaisedFloor"]) .closing-band {
-	--trade: var(--color-trade-floors);
-}
-body:has([data-closing="Renovation"]) .closing-band {
-	--trade: var(--color-trade-reno);
-}
-body:has([data-closing="none"]) .closing-band {
-	display: none;
 }
 
 /* --------------------------------------------------------------------------
