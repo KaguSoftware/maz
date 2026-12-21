@@ -1,0 +1,42 @@
+{
+  "metaTitle": "Contact",
+  "metaDescription": "Message Mohammed Azzam Ahdab on WhatsApp, by email or through the form. Office in Al Nafl, Riyadh.",
+  "headline": "Let's build.",
+  "form": {
+    "title": "Send a message",
+    "fields": {
+      "fullName": {
+        "label": "Full name",
+        "placeholder": "Your name"
+      },
+      "email": {
+        "label": "Email address",
+        "placeholder": "name@example.com"
+      },
+      "message": {
+        "label": "Message",
+        "placeholder": "What are you building, and where?"
+      }
+    },
+    "errors": {
+      "nameRequired": "Enter your name.",
+      "nameShort": "Your name needs at least 2 characters.",
+      "emailRequired": "Enter your email address.",
+      "emailInvalid": "Enter a valid email address, like name@example.com.",
+      "messageRequired": "Write your message.",
+      "messageShort": "Your message needs at least 10 characters."
+    },
+    "submit": "Send message",
+    "sending": "Sending…",
+    "sent": {
+      "title": "Message sent.",
+      "line": "I will reply within 24 hours.",
+      "again": "Send another message"
+    },
+    "failed": {
+      "title": "Message not sent.",
+      "line": "Try again, or message me on WhatsApp.",
+      "retry": "Try again"
+    }
+  }
+}

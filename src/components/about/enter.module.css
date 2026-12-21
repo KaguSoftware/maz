@@ -1,0 +1,102 @@
+/* Page entrances for the factory, about and contact pages.
+   Pure CSS on purpose: the first screen (the h1, the portrait, the phone
+   number) is visible without JavaScript and does not wait for hydration.
+   Only transform, opacity and clip-path move. */
+
+.rise,
+.fade,
+.wipe,
+.word,
+.grow {
+	animation-duration: 0.9s;
+	animation-timing-function: var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1));
+	animation-fill-mode: both;
+	animation-delay: var(--enter-delay, 0s);
+}
+
+.rise {
+	animation-name: rise;
+}
+
+.fade {
+	animation-name: fade;
+	animation-duration: 0.7s;
+	animation-timing-function: ease-out;
+}
+
+/* Photos: wipe down from the top edge */
+.wipe {
+	animation-name: wipe;
+	animation-duration: 1.1s;
+}
+
+/* Display words rise out of a mask, one after the other */
+.mask {
+	display: inline-block;
+	overflow: hidden;
+	vertical-align: bottom;
+	/* Room for ascenders, descenders and Arabic marks; the margin gives it back */
+	padding: 0.22em 0.06em;
+	margin: -0.22em -0.06em;
+}
+
+.word {
+	display: inline-block;
+	animation-name: word;
+	animation-delay: calc(var(--enter-delay, 0s) + var(--i, 0) * 70ms);
+}
+
+/* Bars: grow from the inline start */
+.grow {
+	animation-name: grow;
+	animation-delay: calc(var(--enter-delay, 0s) + var(--i, 0) * 70ms);
+	transform-origin: left center;
+}
+
+:global([dir="rtl"]) .grow {
+	transform-origin: right center;
+}
+
+@keyframes rise {
+	from {
+		opacity: 0;
+		transform: translateY(28px);
+	}
+}
+
+@keyframes fade {
+	from {
+		opacity: 0;
+	}
+}
+
+@keyframes wipe {
+	from {
+		clip-path: inset(0 0 100% 0);
+	}
+	to {
+		clip-path: inset(0 0 0 0);
+	}
+}
+
+@keyframes word {
+	from {
+		transform: translateY(115%);
+	}
+}
+
+@keyframes grow {
+	from {
+		transform: scaleX(0);
+	}
+}
+
+@media (prefers-reduced-motion: reduce), print {
+	.rise,
+	.fade,
+	.wipe,
+	.word,
+	.grow {
+		animation: none;
+	}
+}

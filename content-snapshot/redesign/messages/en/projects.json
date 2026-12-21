@@ -1,0 +1,110 @@
+{
+  "title": "Work",
+  "metaTitle": "Work",
+  "metaDescription": "14 projects across five trades: hardscape, stone and decor, facades, raised floors and renovation.",
+  "photoAlt": "{name}, photo {n} of {total}",
+  "scopeLabel": "Scope",
+  "placeLabel": "Place",
+  "tradeLabel": "Trade",
+  "galleryLabel": "Photos",
+  "filterLabel": "Filter by trade",
+  "askMessage": "Hello, I am asking about this project: {name}",
+  "lightbox": {
+    "label": "Photo viewer",
+    "open": "Open photo {n} of {total}",
+    "close": "Close",
+    "next": "Next photo",
+    "previous": "Previous photo",
+    "counter": "{n} / {total}"
+  },
+  "places": {
+    "riyadh": "Riyadh",
+    "hofuf": "Al-Hofuf"
+  },
+  "items": {
+    "KFU": {
+      "name": "King Faisal University",
+      "scope": "Design, supply, installation",
+      "details": "I designed, supplied and installed the hardscape for the university campus in Al-Hofuf. Pedestrian paving for heavy daily use: clean geometry, levels and drainage worked out in detail, and one consistent finish across the public spaces.",
+      "coverAlt": "Aerial view of a circular plaza at King Faisal University with patterned stone paving, a central fountain, a curved pergola and rows of date palms"
+    },
+    "TTP": {
+      "name": "TV Tower Plaza",
+      "scope": "Patterned plaza paving",
+      "details": "A civic plaza in Riyadh. I combined clean paving layouts with practical site detailing: laid out for pedestrian flow, with durable surfaces and tidy finishing lines.",
+      "coverAlt": "The plaza seen from the top of the TV tower: pale stone paving with wave-shaped dark bands and a blue mosaic fountain basin"
+    },
+    "renoV2": {
+      "name": "Private villa renovation",
+      "scope": "Exterior, interior, finishes",
+      "details": "A complete villa renovation in Riyadh: exterior, interior and finishes. Clean detailing, and outdoor works that belong to the house. I made the design buildable and coordinated the work on site myself.",
+      "coverAlt": "Street corner view of a white stone-clad villa with stepped cornices, an arched window and date palms under a clear blue sky"
+    },
+    "Lime": {
+      "name": "Limestone paving",
+      "scope": "Limestone paving and edging",
+      "details": "Limestone paving in Riyadh. I worked to crisp edges, consistent joint spacing and safe walking surfaces, in a layout that holds up to heat, dust and daily use.",
+      "coverAlt": "Two lanes of irregular limestone flagstone paving, separated by a strip of grass and edged with large limestone blocks, running towards the desert horizon"
+    },
+    "ARCADE": {
+      "name": "Arched colonnade",
+      "scope": "Engraved stone cladding",
+      "details": "A colonnade of classical arches with engraved stone cladding. The work depends on symmetry, clean alignment and careful finishing. It suits high-end residences and hospitality buildings.",
+      "coverAlt": "A long cream stone colonnade of pointed arches on a single-storey building, seen across a lawn with young palms"
+    },
+    "Block": {
+      "name": "Porcelain facade",
+      "scope": "Porcelain cladding",
+      "details": "A residential facade in porcelain cladding. I detailed it to keep clean lines at corners and openings, with one module size and controlled joints, so the elevation reads calm and even.",
+      "coverAlt": "A multi-storey building clad in pale porcelain panels with deep square window openings, seen from street level against a blue sky"
+    },
+    "Bus": {
+      "name": "Riyadh bus stations",
+      "scope": "Public hardscape surfaces",
+      "details": "Hardscape for Riyadh's bus stations, where durability and safety come first. Surfaces built for heavy foot traffic: robust finishes, clear movement paths and details that last and are easy to maintain.",
+      "coverAlt": "Workers bedding large stone slabs along the deck of a covered pedestrian bridge"
+    },
+    "renoV": {
+      "name": "Villa renovation",
+      "scope": "Exterior and finishes",
+      "details": "A full villa renovation in Riyadh: better finishes and updated exterior elements. I worked the practical way, with clear drawings, controlled details and follow-through on site until completion.",
+      "coverAlt": "A two-storey corner villa with pale grey rendered walls, white stone trim and newly planted palms along the street"
+    },
+    "marble": {
+      "name": "Marble facade",
+      "scope": "Marble facade cladding",
+      "details": "A facade that makes marble the feature. Clean geometry, balanced proportions and precise jointing. I detailed the corners, edges and transitions carefully so it lasts.",
+      "coverAlt": "A tall curved wall clad in horizontal courses of dark green marble"
+    },
+    "SV": {
+      "name": "Landscape and fence",
+      "scope": "Landscape, timber fence",
+      "details": "Landscape works with boundary and fence detailing, for privacy and a good first view from the street. Coordinated finishes tie the timber fence, the ground surfaces and the outdoor space together.",
+      "coverAlt": "A circular forecourt of clay brick paving laid in rings, with a small palm at its centre, in front of a white villa"
+    },
+    "BackYard": {
+      "name": "Backyard",
+      "scope": "Landscape and outdoor finishes",
+      "details": "A complete backyard makeover. Outdoor decor joined with practical civil detailing: levels, layout and durable finishes. The result is an outdoor living space with clear circulation, stable surfaces and easy maintenance.",
+      "coverAlt": "A walled garden with a lawn, a brick-paved path, a raised white terrace and a pergola against the boundary wall, under mature trees"
+    },
+    "Vrock": {
+      "name": "V-Rock decor",
+      "scope": "V-Rock feature cladding",
+      "details": "A decorative rock feature built on rhythm and texture, for feature walls and exterior accents. I kept the patterning controlled and the edges clean, so the result looks intended.",
+      "coverAlt": "An engraved wall panel in a stone colour showing a street of traditional houses under radiating sun rays, still wrapped in protective film"
+    },
+    "RF": {
+      "name": "Office raised floor",
+      "scope": "Raised floor installation",
+      "details": "A raised floor for an office, to carry cabling and allow future layout changes. The work came down to level accuracy, stability and a clean finished surface.",
+      "coverAlt": "An open-plan office floor with glossy white raised floor panels, the pedestals still visible at the unfinished edge"
+    },
+    "Fence": {
+      "name": "Rock fence",
+      "scope": "Natural rock boundary fence",
+      "details": "A boundary fence in natural rock, built to feel strong, textured and lasting. Consistent stone placement, stable construction and one cohesive finish for the outside of the property.",
+      "coverAlt": "A boundary fence of rock-filled wire panels alternating with timber slats, behind a planted verge, with white buildings beyond"
+    }
+  }
+}

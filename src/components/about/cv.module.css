@@ -1,0 +1,236 @@
+/* The CV page. On screen these classes do nothing: the layout is Tailwind.
+   In print they turn the page into one clean A4 sheet: black on white,
+   small portrait at the top, contact line under the header, no controls.
+   (The shell hides the nav, closing band and footer: [data-shell].)
+   Unlayered on purpose, so these rules win over the utility classes. */
+
+@page cv {
+	size: A4;
+	margin: 13mm 14mm;
+}
+
+@media print {
+	/* Dark theme, or "background graphics" on: the sheet stays white */
+	:global(html):has(.cv),
+	:global(html):has(.cv) :global(body) {
+		background: #fff !important;
+		color: #000 !important;
+		color-scheme: light !important;
+	}
+
+	.cv {
+		page: cv;
+		--surface: #fff;
+		--on-surface: #000;
+		--soft: #3a3a3a;
+		--rule: rgb(0 0 0 / 0.3);
+		display: flex;
+		flex-direction: column;
+		gap: 9mm;
+		background: #fff;
+		color: #000;
+		font-size: 10.5pt;
+		line-height: 1.45;
+	}
+
+	/* Entrances and scroll reveals may not have played: show everything */
+	.cv * {
+		opacity: 1 !important;
+		transform: none !important;
+		clip-path: none !important;
+		animation: none !important;
+		transition: none !important;
+	}
+
+	.cv :global(.wrap) {
+		max-width: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.noPrint {
+		display: none !important;
+	}
+
+	.printOnly {
+		display: inline !important;
+	}
+
+	/* Header: portrait small at the start, name, title and bio beside it */
+	.head {
+		order: 0;
+		display: grid;
+		grid-template-columns: 38mm minmax(0, 1fr);
+		grid-template-rows: auto 1fr;
+		gap: 3mm 8mm;
+		align-items: start;
+	}
+
+	.portrait {
+		grid-column: 1;
+		grid-row: 1 / span 2;
+		width: 38mm;
+		max-width: none;
+		border-radius: 2.5mm;
+	}
+
+	.portrait * {
+		border-radius: 2.5mm;
+	}
+
+	.name {
+		grid-column: 2;
+		grid-row: 1;
+		max-width: none;
+		font-size: 28pt;
+		line-height: 1.1;
+	}
+
+	.details {
+		grid-column: 2;
+		grid-row: 2;
+		gap: 3mm;
+		align-self: start;
+	}
+
+	.title {
+		font-size: 13pt;
+	}
+
+	.licence {
+		font-size: 10.5pt;
+	}
+
+	.bio {
+		max-width: none;
+		font-size: 11pt;
+		line-height: 1.5;
+	}
+
+	/* Sections: label column, content column */
+	.cv .row {
+		order: 2;
+		display: grid;
+		grid-template-columns: 38mm minmax(0, 1fr);
+		gap: 0 8mm;
+		padding-top: 4mm;
+		border-top: 0.4mm solid #000;
+		break-inside: avoid;
+	}
+
+	.row h2 {
+		font-size: 11pt;
+		line-height: 1.3;
+	}
+
+	/* The contact line moves up, right under the header */
+	.cv .contactRow {
+		order: 1;
+	}
+
+	.contact {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 3.5mm 8mm;
+	}
+
+	.contact dt {
+		font-size: 8pt;
+	}
+
+	.contact dd,
+	.contact dd * {
+		font-size: 11.5pt;
+		text-decoration: none;
+	}
+
+	.contact .mapUrl {
+		font-size: 8.5pt;
+		font-weight: 400;
+	}
+
+	.facts ul {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 0 8mm;
+		margin-top: -2.4mm;
+		border-top: 0;
+	}
+
+	.facts li {
+		padding-block: 2.4mm;
+		border-bottom-width: 0.2mm;
+	}
+
+	.facts li:nth-last-child(-n + 2) {
+		border-bottom: 0;
+		padding-bottom: 0;
+	}
+
+	.facts li b {
+		font-size: 16.5pt;
+		line-height: 1.25;
+	}
+
+	.facts li span {
+		font-size: 9.5pt;
+	}
+
+	/* Trades as plain text: "Hardscape (4)" */
+	.trades {
+		gap: 1mm 6mm;
+	}
+
+	.trades a {
+		min-height: 0;
+		padding: 0;
+		border: 0;
+		gap: 1.2mm;
+		font-size: 11.5pt;
+		font-weight: 700;
+		color: #000;
+	}
+
+	.trades a > span[aria-hidden] {
+		display: none;
+	}
+
+	.trades a > span:last-child {
+		font-size: 11.5pt;
+		font-weight: 400;
+	}
+
+	.trades a > span:last-child::before {
+		content: "(";
+	}
+
+	.trades a > span:last-child::after {
+		content: ")";
+	}
+
+	.principles {
+		margin-top: -2.2mm;
+		border-top: 0;
+	}
+
+	.principles li {
+		display: grid;
+		grid-template-columns: 48mm minmax(0, 1fr);
+		gap: 0 5mm;
+		padding-block: 2.2mm;
+		border-bottom-width: 0.2mm;
+	}
+
+	.principles li:last-child {
+		border-bottom: 0;
+	}
+
+	.principles h3 {
+		font-size: 11.5pt;
+		line-height: 1.4;
+	}
+
+	.principles p {
+		font-size: 10.5pt;
+	}
+}

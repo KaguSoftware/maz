@@ -1,0 +1,42 @@
+{
+  "metaTitle": "تواصل",
+  "metaDescription": "راسل محمد عزّام أحدب عبر واتساب أو البريد الإلكتروني أو النموذج. المكتب في حي النفل بالرياض.",
+  "headline": "لنبدأ البناء.",
+  "form": {
+    "title": "أرسل رسالة",
+    "fields": {
+      "fullName": {
+        "label": "الاسم الكامل",
+        "placeholder": "اسمك"
+      },
+      "email": {
+        "label": "البريد الإلكتروني",
+        "placeholder": "name@example.com"
+      },
+      "message": {
+        "label": "الرسالة",
+        "placeholder": "ماذا تبني، وأين؟"
+      }
+    },
+    "errors": {
+      "nameRequired": "أدخل اسمك.",
+      "nameShort": "الاسم حرفان على الأقل.",
+      "emailRequired": "أدخل بريدك الإلكتروني.",
+      "emailInvalid": "أدخل بريدًا إلكترونيًا صحيحًا، مثل name@example.com.",
+      "messageRequired": "اكتب رسالتك.",
+      "messageShort": "الرسالة 10 أحرف على الأقل."
+    },
+    "submit": "أرسل الرسالة",
+    "sending": "جارٍ الإرسال…",
+    "sent": {
+      "title": "وصلت رسالتك.",
+      "line": "سأرد خلال 24 ساعة.",
+      "again": "أرسل رسالة أخرى"
+    },
+    "failed": {
+      "title": "لم تُرسل الرسالة.",
+      "line": "حاول مرة أخرى، أو راسلني على واتساب.",
+      "retry": "حاول مرة أخرى"
+    }
+  }
+}

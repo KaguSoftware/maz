@@ -1,0 +1,32 @@
+{
+  "intro": {
+    "kicker": "Mohammed Azzam Ahdab, civil engineer",
+    "title": "One engineer. Every trade.",
+    "sub": "Riyadh. 35 years. 14 projects."
+  },
+  "story": {
+    "label": "The five trades",
+    "counter": "{n} / {total}"
+  },
+  "work": {
+    "title": "Work"
+  },
+  "who": {
+    "title": "The engineer",
+    "facts": {
+      "years": {
+        "big": "35 years",
+        "small": "on site"
+      },
+      "licence": {
+        "big": "Licensed PE",
+        "small": "civil engineer"
+      },
+      "solo": {
+        "big": "One person",
+        "small": "survey, drawings, stone, site"
+      }
+    },
+    "portraitAlt": "Mohammed Azzam Ahdab on a building site in a white hard hat and high-visibility vest, holding rolled drawings"
+  }
+}

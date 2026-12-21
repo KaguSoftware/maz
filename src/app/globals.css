@@ -1,18 +1,563 @@
 @import "tailwindcss";
 
-@theme inline {
-    --color-background: var(--background);
-    --color-foreground: var(--foreground);
-    --font-sans: var(--font-geist-sans, var(--font-ibm-plex-sans-arabic));
-    --font-mono: var(--font-geist-mono);
-}
+/* ==========================================================================
+   MAZ design tokens. Spec: DESIGN.md sections 0 and 2 to 6, API: section 11.
+   Two themes: light ("Daylight") and dark ("Night"), on <html data-theme>.
+   Trade colours stay loud and flat in both. No gradients, glass or glows.
+   ========================================================================== */
 
-body {
-    background-color: theme("colors.neutral.100");
-    color: var(--foreground);
-    font-family: var(--font-sans);
-}
+/* `dark:` utilities follow the site theme, not the OS setting */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
 @theme {
-    --color-logocolor: #cfc8a4;
+	/* Palette (shared with Three.js as hex) */
+	--color-ink: #131316;
+	--color-paper: #f5f3ee;
+	--color-clay: #f1efea;
+	/* Page surface of the dark theme, hero surface of the light theme */
+	--color-night: #0e0e11;
+	--color-daylight: #e9e6df;
+	--color-trade-hardscape: #2bd576;
+	--color-trade-stone: #ffc61a;
+	--color-trade-facades: #4c8dff;
+	--color-trade-floors: #ff62a6;
+	--color-trade-reno: #ff5a1f;
+
+	/* Display sizes: use with t-display, e.g. "t-display text-title" */
+	--text-display: clamp(2.7rem, 7.4vw, 6.8rem);
+	--text-title: clamp(2.2rem, 6vw, 5rem);
+	--text-mega: clamp(2.8rem, 10vw, 9rem);
+	--text-fact: clamp(2rem, 5.4vw, 4.6rem);
+	--text-num: clamp(1.4rem, 3.4vw, 2.8rem);
+	--text-lead: clamp(1.05rem, 1.5vw, 1.3rem);
+
+	--radius-photo: 16px;
+	--radius-photo-lg: 18px;
+	--radius-photo-sm: 14px;
+
+	--ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+	/* 860px: below it everything is one column and the nav becomes the menu */
+	--breakpoint-wide: 53.75rem;
+}
+
+/* Tokens that follow the surface they sit on (see "Surfaces" below).
+   `inline` so the utilities read the variable where they are used. */
+@theme inline {
+	--color-surface: var(--surface);
+	--color-on-surface: var(--on-surface);
+	--color-soft: var(--soft);
+	--color-rule: var(--rule);
+	--color-trade: var(--trade);
+	--color-stage: var(--stage);
+	--font-sans: var(--font-current);
+}
+
+/* --------------------------------------------------------------------------
+   Script: Latin (Archivo, with width axis) and Arabic (Alexandria).
+   Arabic never gets letter-spacing, uppercase or font-stretch, and gets
+   taller line-heights. A nested dir="ltr" (phone, email, the wordmark)
+   switches back to the Latin values.
+   -------------------------------------------------------------------------- */
+:root,
+[dir="ltr"] {
+	--font-current:
+		var(--font-archivo), "Helvetica Neue", Arial, system-ui, sans-serif;
+	--display-stretch: 125%;
+	--display-tracking: -0.025em;
+	--display-leading: 0.92;
+	--fact-leading: 1;
+	--body-leading: 1.5;
+	--tag-stretch: 75%;
+	--tag-tracking: 0.1em;
+	--tag-transform: uppercase;
+	--tag-size: 0.78rem;
+	--wordmark-stretch: 125%;
+	--highlight-bottom: 0.1em;
+}
+
+[dir="rtl"] {
+	--font-current:
+		var(--font-alexandria), var(--font-archivo), "Geeza Pro", Tahoma,
+		system-ui, sans-serif;
+	--display-stretch: normal;
+	--display-tracking: normal;
+	--display-leading: 1.25;
+	--fact-leading: 1.3;
+	--body-leading: 1.8;
+	--tag-stretch: normal;
+	--tag-tracking: normal;
+	--tag-transform: none;
+	--tag-size: 0.86rem;
+	--highlight-bottom: 0.3em;
+}
+
+/* --------------------------------------------------------------------------
+   Themes. The inline script in the layout always sets data-theme before
+   paint; the media query only serves visitors without JavaScript.
+   `--theme-*` are the page values, `--stage` is the home hero surface.
+   -------------------------------------------------------------------------- */
+:root {
+	--theme-surface: var(--color-paper);
+	--theme-on-surface: var(--color-ink);
+	--theme-soft: #5b5b63;
+	--theme-rule: rgb(19 19 22 / 0.14);
+	--theme-dark: 0;
+	--stage: var(--color-daylight);
+	/* Always-dark bands (footer, menu): ink in light, lifted off the page in dark */
+	--ink-band: var(--color-ink);
+	color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+	--theme-surface: var(--color-night);
+	--theme-on-surface: var(--color-paper);
+	--theme-soft: #a3a3ac;
+	--theme-rule: rgb(245 243 238 / 0.16);
+	--theme-dark: 1;
+	--stage: var(--color-night);
+	--ink-band: #1b1b20;
+	color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+	:root:not([data-theme]) {
+		--theme-surface: var(--color-night);
+		--theme-on-surface: var(--color-paper);
+		--theme-soft: #a3a3ac;
+		--theme-rule: rgb(245 243 238 / 0.16);
+		--theme-dark: 1;
+		--stage: var(--color-night);
+		--ink-band: #1b1b20;
+		color-scheme: dark;
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Surfaces. Components read --surface / --on-surface / --soft / --rule and
+   never a fixed colour, so they adapt to the theme, to floods and to bands.
+   Any element with [data-surface] paints itself.
+
+     (none) / "page"   the theme surface: paper in light, night in dark
+     "paper"           always light: paper / ink, in both themes
+     "ink"             always dark:  ink / paper, in both themes
+     "trade"           always the trade colour with ink text, in both themes
+
+   --on-dark is 1 where text is light on dark, 0 otherwise (see .highlight).
+   -------------------------------------------------------------------------- */
+:root,
+[data-surface="page"] {
+	--surface: var(--theme-surface);
+	--on-surface: var(--theme-on-surface);
+	--soft: var(--theme-soft);
+	--rule: var(--theme-rule);
+	--on-dark: var(--theme-dark);
+	--highlight-bar: initial;
+	--selection: var(--color-trade-stone);
+	--on-selection: var(--color-ink);
+}
+
+[data-surface="paper"] {
+	--surface: var(--color-paper);
+	--on-surface: var(--color-ink);
+	--soft: #5b5b63;
+	--rule: rgb(19 19 22 / 0.14);
+	--on-dark: 0;
+	--highlight-bar: initial;
+	--selection: var(--color-trade-stone);
+	--on-selection: var(--color-ink);
+}
+
+[data-surface="ink"] {
+	--surface: var(--ink-band);
+	--on-surface: var(--color-paper);
+	--soft: #a3a3ac;
+	--rule: rgb(245 243 238 / 0.16);
+	--on-dark: 1;
+	--highlight-bar: initial;
+	--selection: var(--color-paper);
+	--on-selection: var(--color-ink);
+}
+
+[data-surface="trade"] {
+	--surface: var(--trade, var(--color-trade-stone));
+	--on-surface: var(--color-ink);
+	/* Secondary text on a flood stays ink (AA on all five), only a step back */
+	--soft: color-mix(in srgb, var(--color-ink) 86%, var(--surface));
+	--rule: rgb(19 19 22 / 0.24);
+	--on-dark: 0;
+	/* A trade bar would vanish on a flood: the highlighter turns paper */
+	--highlight-bar: var(--color-paper);
+	--selection: var(--color-ink);
+	--on-selection: var(--color-paper);
+}
+
+[data-surface] {
+	background-color: var(--surface);
+	color: var(--on-surface);
+}
+
+/* Trade colour by key: data-trade="Hardscape" sets --trade for the subtree */
+[data-trade="Hardscape"] {
+	--trade: var(--color-trade-hardscape);
+}
+[data-trade="FinishingDecor"] {
+	--trade: var(--color-trade-stone);
+}
+[data-trade="Facades"] {
+	--trade: var(--color-trade-facades);
+}
+[data-trade="RaisedFloor"] {
+	--trade: var(--color-trade-floors);
+}
+[data-trade="Renovation"] {
+	--trade: var(--color-trade-reno);
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+@layer base {
+	:root {
+		--gutter: clamp(16px, 4vw, 56px);
+		--section-y: clamp(48px, 7vw, 104px);
+		--nav-h: 64px;
+	}
+
+	@media (min-width: 53.75rem) {
+		:root {
+			--nav-h: 76px;
+		}
+	}
+
+	html {
+		background-color: var(--theme-surface);
+		-webkit-text-size-adjust: 100%;
+		text-size-adjust: 100%;
+		scroll-padding-top: calc(var(--nav-h) + 12px);
+	}
+
+	body {
+		min-height: 100dvh;
+		background-color: var(--surface);
+		color: var(--on-surface);
+		font-family: var(--font-current);
+		font-size: 1rem;
+		line-height: var(--body-leading);
+		font-synthesis: none;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+		text-rendering: optimizeLegibility;
+		overflow-x: clip;
+	}
+
+	[dir] {
+		font-family: var(--font-current);
+	}
+
+	::selection {
+		background-color: var(--selection);
+		color: var(--on-selection);
+	}
+
+	:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 3px;
+	}
+
+	/* Focus moved by script (skip link target, route change) shows no ring */
+	[tabindex="-1"]:focus {
+		outline: none;
+	}
+
+	a,
+	button,
+	[role="button"] {
+		-webkit-tap-highlight-color: transparent;
+	}
+
+	button:not(:disabled),
+	[role="button"]:not([aria-disabled="true"]) {
+		cursor: pointer;
+	}
+
+	b,
+	strong {
+		font-weight: 700;
+	}
+
+	/* Menu and lightbox: see lockScroll() in shell/scroll.ts */
+	html[data-scroll-locked] {
+		overflow: hidden;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+
+	@media print {
+		[data-shell] {
+			display: none !important;
+		}
+	}
+}
+
+/* --------------------------------------------------------------------------
+   Type roles
+   -------------------------------------------------------------------------- */
+
+/* Display: the big wide words. Default size is the hero/trade size;
+   add text-title, text-mega or text-fact to change it. */
+@utility t-display {
+	font-size: var(--text-display);
+	font-weight: 800;
+	font-stretch: var(--display-stretch);
+	letter-spacing: var(--display-tracking);
+	line-height: var(--display-leading);
+	text-wrap: balance;
+}
+
+/* Body: 1rem, add text-lead for the one short line under a display word */
+@utility t-body {
+	font-size: 1rem;
+	font-weight: 400;
+	font-stretch: normal;
+	letter-spacing: normal;
+	line-height: var(--body-leading);
+	text-wrap: pretty;
+}
+
+/* Tag: counters and tiny labels. Sparse. */
+@utility t-tag {
+	font-size: var(--tag-size);
+	font-weight: 600;
+	font-stretch: var(--tag-stretch);
+	letter-spacing: var(--tag-tracking);
+	text-transform: var(--tag-transform);
+	line-height: 1.3;
+}
+
+/* The MAZ wordmark: always Latin, put dir="ltr" on it */
+@utility t-wordmark {
+	font-weight: 900;
+	font-stretch: var(--wordmark-stretch);
+	letter-spacing: 0.01em;
+	line-height: 1;
+}
+
+/* Big selectable contact line (phone, email) */
+@utility t-num {
+	font-size: var(--text-num);
+	font-weight: 800;
+	font-stretch: var(--display-stretch);
+	letter-spacing: -0.02em;
+	line-height: 1.1;
+}
+
+/* --------------------------------------------------------------------------
+   Layout
+   -------------------------------------------------------------------------- */
+
+/* Page container: 1440px max, fluid gutter, safe areas */
+@utility wrap {
+	width: 100%;
+	max-width: 1440px;
+	margin-inline: auto;
+	padding-inline: max(var(--gutter), env(safe-area-inset-left, 0px))
+		max(var(--gutter), env(safe-area-inset-right, 0px));
+}
+
+/* Section rhythm */
+@utility section-y {
+	padding-block: var(--section-y);
+}
+
+/* First block of a page: clears the fixed nav */
+@utility under-nav {
+	padding-top: calc(var(--nav-h) + clamp(20px, 4vw, 56px));
+}
+
+/* --------------------------------------------------------------------------
+   Shell: nav states, closing band colour. Driven by attributes so pages can
+   steer them without props or client code (DESIGN.md section 11).
+   -------------------------------------------------------------------------- */
+
+.nav {
+	--nav-fg: var(--on-surface);
+	color: var(--nav-fg);
+	transition:
+		transform 0.5s var(--ease-out-expo),
+		color 0.3s ease-out;
+}
+
+.nav-bg {
+	opacity: 0;
+	transition: opacity 0.25s ease-out;
+}
+
+.nav-row {
+	height: var(--nav-h);
+	transition: height 0.35s var(--ease-out-expo);
+}
+
+/* Away from the top the bar is compact */
+.nav[data-state="pinned"] .nav-row,
+.nav[data-state="hidden"] .nav-row {
+	height: 60px;
+}
+
+/* A page whose first screen has a fixed colour (a flood, an ink band, a
+   photo) declares the text colour the transparent bar needs over it */
+html:has([data-nav-start="paper"]) .nav[data-state="top"] {
+	--nav-fg: var(--color-paper);
+}
+
+html:has([data-nav-start="ink"]) .nav[data-state="top"] {
+	--nav-fg: var(--color-ink);
+}
+
+.nav[data-state="pinned"] .nav-bg {
+	opacity: 1;
+}
+
+.nav[data-state="hidden"] {
+	transform: translateY(-100%);
+}
+
+/* Keyboard users always get the bar back */
+.nav[data-state="hidden"]:focus-within {
+	transform: none;
+}
+
+.nav[data-state="hidden"]:focus-within .nav-bg {
+	opacity: 1;
+}
+
+/* Overlay mode (optional): setNavTone('ink' | 'paper') while a full-screen
+   scene with its own colours is pinned */
+html[data-nav-tone] .nav {
+	transform: none;
+}
+
+html[data-nav-tone] .nav[data-state] .nav-bg {
+	opacity: 0;
+}
+
+html[data-nav-tone] .nav[data-state] .nav-row {
+	height: var(--nav-h);
+}
+
+html[data-nav-tone="ink"] .nav {
+	--nav-fg: var(--color-ink);
+}
+
+html[data-nav-tone="paper"] .nav {
+	--nav-fg: var(--color-paper);
+}
+
+/* Closing band: a page sets data-closing="<trade key>" or "none" anywhere */
+body:has([data-closing="Hardscape"]) .closing-band {
+	--trade: var(--color-trade-hardscape);
+}
+body:has([data-closing="FinishingDecor"]) .closing-band {
+	--trade: var(--color-trade-stone);
+}
+body:has([data-closing="Facades"]) .closing-band {
+	--trade: var(--color-trade-facades);
+}
+body:has([data-closing="RaisedFloor"]) .closing-band {
+	--trade: var(--color-trade-floors);
+}
+body:has([data-closing="Renovation"]) .closing-band {
+	--trade: var(--color-trade-reno);
+}
+body:has([data-closing="none"]) .closing-band {
+	display: none;
+}
+
+/* --------------------------------------------------------------------------
+   Highlight: a trade word. On light surfaces the text keeps its colour and a
+   thick trade-colour bar sits behind its lower third, wiping in from the
+   inline start. On dark surfaces there is no bar: the word takes the colour.
+   Markup comes from <Highlight> (ui/Highlight.tsx).
+   -------------------------------------------------------------------------- */
+.highlight {
+	--highlight-on: 1;
+	color: color-mix(
+		in srgb,
+		var(--trade, var(--color-trade-stone)) calc(var(--on-dark) * var(--highlight-on) * 100%),
+		var(--on-surface)
+	);
+	transition: color 0.45s ease-out;
+}
+
+.highlight[data-active="false"] {
+	--highlight-on: 0;
+}
+
+.highlight-word {
+	position: relative;
+	display: inline-block;
+	isolation: isolate;
+}
+
+.highlight-bar {
+	position: absolute;
+	z-index: -1;
+	inset-inline: -0.17em;
+	bottom: var(--highlight-bottom);
+	height: 0.36em;
+	background-color: var(--highlight-bar, var(--trade, var(--color-trade-stone)));
+	opacity: calc(1 - var(--on-dark));
+	transform: scaleX(var(--highlight-on));
+	transform-origin: left center;
+	transition: transform 0.7s var(--ease-out-expo);
+	transition-delay: calc(var(--i, 0) * 70ms);
+}
+
+[dir="rtl"] .highlight-bar {
+	transform-origin: right center;
+}
+
+[dir="ltr"] .highlight-bar {
+	transform-origin: left center;
+}
+
+/* Theme switch: the new theme opens in a circle from the toggle
+   (ThemeToggle.tsx drives the clip-path; this only removes the cross-fade) */
+html[data-theme-switch]::view-transition-old(root),
+html[data-theme-switch]::view-transition-new(root) {
+	animation: none;
+	mix-blend-mode: normal;
+}
+
+html[data-theme-switch]::view-transition-new(root) {
+	z-index: 1;
+}
+
+/* --------------------------------------------------------------------------
+   Lenis (smooth scroll, native scroll mode)
+   -------------------------------------------------------------------------- */
+html.lenis,
+html.lenis body {
+	height: auto;
+}
+
+.lenis.lenis-stopped {
+	overflow: clip;
+}
+
+.lenis [data-lenis-prevent] {
+	overscroll-behavior: contain;
+}
+
+.lenis.lenis-smooth iframe {
+	pointer-events: none;
 }

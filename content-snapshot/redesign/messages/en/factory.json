@@ -1,0 +1,40 @@
+{
+  "metaTitle": "Stone factory",
+  "metaDescription": "My own stone factory: limestone, granite, basalt, marble and natural rock, cut to ±1 mm. Lead time 2 to 4 weeks.",
+  "title": "My own stone factory",
+  "line": "Cut, finished and checked in-house.",
+  "specsTitle": "Specs",
+  "specs": {
+    "tolerance": {
+      "big": "±1 mm",
+      "small": "cutting tolerance"
+    },
+    "thickness": {
+      "big": "2 to 10 cm+",
+      "small": "thickness"
+    },
+    "leadTime": {
+      "big": "2 to 4 weeks",
+      "small": "lead time"
+    },
+    "finishes": {
+      "big": "Honed, polished, bush-hammered",
+      "small": "finishes"
+    }
+  },
+  "delivery": "Ex-works or delivered.",
+  "stonesTitle": "Five stones",
+  "stones": {
+    "limestone": "Limestone",
+    "granite": "Granite",
+    "basalt": "Basalt",
+    "marble": "Marble",
+    "naturalRock": "Natural rock"
+  },
+  "photos": {
+    "paving": "Irregular limestone flagstone paving edged with large limestone blocks",
+    "wall": "A coursed limestone wall in full sun against a clear sky",
+    "yard": "Pallets of split-face limestone blocks stacked in a stone yard, with a long workshop building behind",
+    "kerb": "A curved limestone kerb and low retaining wall edging a bed of pebbles and grasses"
+  }
+}

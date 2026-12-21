@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Frozen copy of the published site, kept for the database migration.
+    "content-snapshot/**",
   ]),
 ]);
 

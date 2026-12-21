@@ -1,0 +1,86 @@
+{
+  "locales": [
+    "en",
+    "ar"
+  ],
+  "defaultLocale": "en",
+  "brand": "MAZ",
+  "logo": "/logo.webp",
+  "favicon": "src/app/favicon.ico",
+  "mapUrl": "https://maps.app.goo.gl/2uM7ejbC2Vis1xb97",
+  "contact": {
+    "email": {
+      "key": "Footer.contact.email",
+      "en": "mohazzama@gmail.com",
+      "ar": "mohazzama@gmail.com"
+    },
+    "phone": {
+      "key": "Footer.contact.phone",
+      "en": "+966 504413053",
+      "ar": "+966 504413053"
+    },
+    "location": {
+      "key": "Footer.contact.location",
+      "en": "Riyadh",
+      "ar": "الرياض"
+    },
+    "grid": [
+      {
+        "title": {
+          "key": "Contact.Grid.Location.title",
+          "en": "Location",
+          "ar": "الموقع"
+        },
+        "desc": {
+          "key": "Contact.Grid.Location.desc",
+          "en": "Riyadh/alnafl",
+          "ar": "الرياض/النفل"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Social.title",
+          "en": "Social Media",
+          "ar": "وسائل التواصل"
+        },
+        "desc": {
+          "key": "Contact.Grid.Social.desc",
+          "en": "@azzamahdab",
+          "ar": "@azzamahdab"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Email.title",
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "desc": {
+          "key": "Contact.Grid.Email.desc",
+          "en": "mohazzama@gmail.com",
+          "ar": "mohazzama@gmail.com"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Contact.title",
+          "en": "Contact",
+          "ar": "الهاتف"
+        },
+        "desc": {
+          "key": "Contact.Grid.Contact.desc",
+          "en": "+966 504 413 053",
+          "ar": "+966 504 413 053"
+        }
+      }
+    ]
+  },
+  "contactForm": {
+    "provider": "resend",
+    "from": "Contact Form <onboarding@resend.dev>",
+    "to": [
+      "parsamanes@yahoo.com"
+    ],
+    "note": "Recipient as hard-coded in src/app/actions.ts on the published site."
+  }
+}

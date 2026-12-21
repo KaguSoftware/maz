@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Mohammed Azzam Ahdab, civil engineer in Riyadh | MAZ",
+    "description": "One civil engineer in Riyadh, every trade: hardscape, stone and decor, facades, raised floors and villa renovation. 35 years on site."
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Work",
+    "factory": "Factory",
+    "about": "About",
+    "contact": "Contact",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content"
+  },
+  "locale": {
+    "switch": "العربية",
+    "switchLabel": "Switch to Arabic"
+  },
+  "actions": {
+    "seeWork": "See the work",
+    "whatsapp": "WhatsApp",
+    "allProjects": "All 14 projects",
+    "viewProject": "View project",
+    "nextProject": "Next project",
+    "backToProjects": "All projects",
+    "askAboutProject": "Ask about this project",
+    "printCv": "Print CV",
+    "openCv": "Open the CV",
+    "requestQuote": "Request a quote",
+    "bookVisit": "Book a visit",
+    "sendMessage": "Send a message"
+  },
+  "closing": {
+    "headline": "Let's build.",
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "cta": "Send a message"
+  },
+  "contact": {
+    "whatsapp": "WhatsApp",
+    "email": "Email",
+    "office": "Office",
+    "officeValue": "Al Nafl, Riyadh",
+    "social": "Social",
+    "map": "Open in Maps"
+  },
+  "footer": {
+    "role": "Civil Engineer, PE. Lic. #4492011",
+    "rights": "© {year} Mohammed Azzam Ahdab. All rights reserved."
+  },
+  "trades": {
+    "Hardscape": {
+      "name": "Hardscape",
+      "line": "Plazas, courtyards, paths."
+    },
+    "FinishingDecor": {
+      "name": "Stone & decor",
+      "line": "Rock walls, cladding, carved detail."
+    },
+    "Facades": {
+      "name": "Facades",
+      "line": "Porcelain, marble, stone."
+    },
+    "RaisedFloor": {
+      "name": "Raised floors",
+      "line": "Office floors, dead level."
+    },
+    "Renovation": {
+      "name": "Renovation",
+      "line": "Whole villas, inside and out."
+    },
+    "all": "All"
+  },
+  "projectCount": "{count, plural, one {# project} other {# projects}}",
+  "theme": {
+    "toLight": "Switch to light mode",
+    "toDark": "Switch to dark mode"
+  }
+}

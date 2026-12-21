@@ -1,0 +1,814 @@
+{
+  "HomePage.title": {
+    "en": "MAZ",
+    "ar": "MAZ"
+  },
+  "Navigation.projects": {
+    "en": "Projects",
+    "ar": "المشاريع"
+  },
+  "Navigation.material": {
+    "en": "Material Manufacturing",
+    "ar": "تصنيع المواد"
+  },
+  "Navigation.contact": {
+    "en": "Contact",
+    "ar": "تواصل معي"
+  },
+  "Navigation.about": {
+    "en": "About me",
+    "ar": "عنّي"
+  },
+  "Hero.title": {
+    "en": "Precision Engineering with a Personal Touch",
+    "ar": "هندسة دقيقة بلمسة شخصية"
+  },
+  "Hero.footer": {
+    "en": "Featured: King Faisal University (Al-Hofuf) Design • Supply • Installation",
+    "ar": " جامعة الملك فيصل (الهفوف) • تصميم • توريد • تركيب"
+  },
+  "Hero.viewPortfolio": {
+    "en": "View Portfolio",
+    "ar": "عرض الأعمال"
+  },
+  "Hero.contactMe": {
+    "en": "Contact Me",
+    "ar": "تواصل معي"
+  },
+  "Services.title": {
+    "en": "Services",
+    "ar": "الخدمات"
+  },
+  "Services.description": {
+    "en": "Comprehensive design and construction services tailored to your needs.",
+    "ar": "خدمات تصميم وتنفيذ شاملة ومصممة خصيصاً لتناسب احتياجاتك."
+  },
+  "Services.residential.title": {
+    "en": "Renovation",
+    "ar": "التجديد"
+  },
+  "Services.residential.desc": {
+    "en": "Luxury property construction and renovation services.",
+    "ar": "تنفيذ وتجديد عقارات فاخرة بمعايير عالية."
+  },
+  "Services.hardscape.title": {
+    "en": "Hardscape",
+    "ar": "الهاردسكيب"
+  },
+  "Services.hardscape.desc": {
+    "en": "Professional hardscaping solutions for durable and aesthetic outdoor spaces.",
+    "ar": "حلول هاردسكيب احترافية لمساحات خارجية متينة وجذّابة."
+  },
+  "Services.facades.title": {
+    "en": "Facades",
+    "ar": "الواجهات"
+  },
+  "Services.facades.desc": {
+    "en": "Modern and classic facade designs to elevate building aesthetics.",
+    "ar": "تصاميم واجهات حديثة وكلاسيكية لرفع جماليات المبنى."
+  },
+  "Services.rockworks.title": {
+    "en": "Finishing and Decor",
+    "ar": "التشطيب والديكور"
+  },
+  "Services.rockworks.desc": {
+    "en": "Premium finishing, décor coordination, and material specifications.",
+    "ar": "تشطيب راقٍ، تنسيق ديكور، وتحديد مواصفات المواد بدقة."
+  },
+  "RedirectComp.title.L": {
+    "en": "About me",
+    "ar": "عنّي"
+  },
+  "RedirectComp.title.R": {
+    "en": "What I deliver",
+    "ar": "ماذا أقدّم"
+  },
+  "RedirectComp.description.L": {
+    "en": "Mohammed Azzam Ahdab, Civil Engineer based in Riyadh with 35+ years of hands-on experience.",
+    "ar": "محمد عزّام أحدب، مهندس مدني مقيم في الرياض بخبرة عملية تزيد عن 35 عاماً."
+  },
+  "RedirectComp.description.R": {
+    "en": "I provide practical and reliable civil engineering solutions for Facades, hardscape, renovations, and finishing—from design to site execution.",
+    "ar": "أقدّم حلولاً عملية وموثوقة في الواجهات والهاردسكيب والتجديدات والتشطيبات—من التصميم حتى التنفيذ في الموقع."
+  },
+  "RedirectComp.buttonText.L": {
+    "en": "Learn more about me",
+    "ar": "اعرف المزيد"
+  },
+  "RedirectComp.buttonText.R": {
+    "en": "View Projects",
+    "ar": "عرض المشاريع"
+  },
+  "Expertise.headerBadge": {
+    "en": "Dual Expertise",
+    "ar": "خبرة مزدوجة"
+  },
+  "Expertise.title": {
+    "en": "Straight to construction",
+    "ar": "من التصميم إلى التنفيذ مباشرة"
+  },
+  "Expertise.description": {
+    "en": "I produce the materials. This ensure strict quality control from raw stones to the final polish in your property while also ensuring the most competitive prices on the market",
+    "ar": "أقوم بتصنيع المواد بنفسي. هذا يضمن رقابة صارمة على الجودة من الحجر الخام حتى التلميع النهائي في مشروعك، مع أسعار تنافسية جداً في السوق."
+  },
+  "Expertise.list.item1": {
+    "en": "Direct sourcing of Natural Rock, Granite, Basalt, Marble and Limestone",
+    "ar": "توريد مباشر للصخر الطبيعي والجرانيت والبازلت والرخام والحجر الجيري"
+  },
+  "Expertise.list.item2": {
+    "en": "Custom cutting and finishing facility",
+    "ar": "منشأة قصّ وتشطيب حسب الطلب"
+  },
+  "Expertise.list.item3": {
+    "en": "In-house structural engineering team",
+    "ar": "فريق هندسة إنشائية داخلي"
+  },
+  "MasterPiece.title": {
+    "en": "My Masterpieces",
+    "ar": "أبرز أعمالي"
+  },
+  "MasterPiece.description": {
+    "en": "Explore my top pick projects",
+    "ar": "استكشف أبرز المشاريع المختارة في الفلل الخاصة والواجهات"
+  },
+  "MasterPiece.viewPortfolio": {
+    "en": "View My Portfolio ",
+    "ar": "عرض معرض الأعمال"
+  },
+  "MasterPiece.tags.private": {
+    "en": "Private property",
+    "ar": "ملكية خاصة"
+  },
+  "MasterPiece.tags.design": {
+    "en": "Design & Hardscape",
+    "ar": "تصميم وهاردسكيب"
+  },
+  "MasterPiece.projects.p1": {
+    "en": "Private villa renovation",
+    "ar": "تجديد فيلا خاصة"
+  },
+  "MasterPiece.projects.p2": {
+    "en": "Limestone Hardscape",
+    "ar": "هاردسكيب الحجر الجيري"
+  },
+  "MasterPiece.projects.p3": {
+    "en": "TV Tower Plaza",
+    "ar": "ساحة برج التلفزيون"
+  },
+  "MasterPiece.projects.p4": {
+    "en": "King Faisal university",
+    "ar": "جامعة الملك فيصل"
+  },
+  "MasterPiece.locations.riyadh": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+  },
+  "MasterPiece.locations.hufuf": {
+    "en": "AL-HOFUF",
+    "ar": "الهفوف"
+  },
+  "Footer.description": {
+    "en": "My approach is unique because I am involved in every step. I don't just hand off blueprints.",
+    "ar": "نهجي مختلف لأنني موجود في كل خطوة. لا أكتفي بتسليم المخططات."
+  },
+  "Footer.links.hardscape": {
+    "en": "Hardscape",
+    "ar": "الهاردسكيب"
+  },
+  "Footer.links.renovation": {
+    "en": "Renovation & Decor",
+    "ar": "التجديد والديكور"
+  },
+  "Footer.links.facades": {
+    "en": "Facades",
+    "ar": "الواجهات"
+  },
+  "Footer.links.finishing": {
+    "en": "Finishing and Decor",
+    "ar": "التشطيب والديكور"
+  },
+  "Footer.links.company_renovations": {
+    "en": "Renovations",
+    "ar": "التجديدات"
+  },
+  "Footer.links.company_owner": {
+    "en": "Company Owner",
+    "ar": "مالك الشركة"
+  },
+  "Footer.links.company_cutting": {
+    "en": "Cutting stone",
+    "ar": "قصّ الحجر"
+  },
+  "Footer.contact.location": {
+    "en": "Riyadh",
+    "ar": "الرياض"
+  },
+  "Footer.contact.email": {
+    "en": "mohazzama@gmail.com",
+    "ar": "mohazzama@gmail.com"
+  },
+  "Footer.contact.phone": {
+    "en": "+966 504413053",
+    "ar": "+966 504413053"
+  },
+  "AboutUs.Hero.header": {
+    "en": "Building Vision into Reality",
+    "ar": "تحويل الرؤية إلى واقع"
+  },
+  "AboutUs.Hero.subheader": {
+    "en": "A specialized one-person portfolio focusing on renovations, facade works, and stone finishing. I personally oversee every detail, from the initial survey to the final design.",
+    "ar": "ملف أعمال لشخص واحد يركّز على التجديدات وأعمال الواجهات وتشطيب الأحجار. أشرف شخصياً على كل التفاصيل، من الرفع المساحي الأول حتى التصميم النهائي."
+  },
+  "AboutUs.Hero.buttons.viewWork": {
+    "en": "View My Work",
+    "ar": "عرض أعمالي"
+  },
+  "AboutUs.Hero.buttons.contactMe": {
+    "en": "Contact Me",
+    "ar": "تواصل معي"
+  },
+  "AboutUs.Profile.name": {
+    "en": "Mohammed-Azzam Ahdab",
+    "ar": "محمد عزّام أحدب"
+  },
+  "AboutUs.Profile.title": {
+    "en": "Civil Engineer",
+    "ar": "مهندس مدني"
+  },
+  "AboutUs.Profile.bio": {
+    "en": "With over 35 years of hands-on experience, I bridge the gap between technical civil engineering and on-site craftsmanship. My approach is unique because I am involved in every step. I don't just hand off blueprints; I measure the site myself, create the CAD drawings, source the stone and materials, and oversee the project management until completion.",
+    "ar": "بخبرة عملية تتجاوز 35 عاماً، أوفّق بين الهندسة المدنية التقنية والحِرفية في الموقع. نهجي مختلف لأنني حاضر في كل خطوة. لا أكتفي بتسليم المخططات؛ بل أقيس الموقع بنفسي، وأُعد رسومات CAD، وأتورّد الحجر والمواد، وأتابع إدارة المشروع حتى اكتماله."
+  },
+  "AboutUs.Profile.skillsHeader": {
+    "en": "Technical Proficiency",
+    "ar": "الكفاءة التقنية"
+  },
+  "AboutUs.Profile.certification.title": {
+    "en": "Certified Professional Engineer (PE)",
+    "ar": "مهندس محترف معتمد (PE)"
+  },
+  "AboutUs.Profile.certification.details": {
+    "en": "Lic. #4492011 • Specialized in Facades & Hardscape",
+    "ar": "رخصة رقم 4492011 • تخصص: الواجهات والهاردسكيب"
+  },
+  "AboutUs.Profile.skills.autocad": {
+    "en": "AutoCAD & Design",
+    "ar": "أوتوكاد والتصميم"
+  },
+  "AboutUs.Profile.skills.renovation": {
+    "en": "Renovation Planning",
+    "ar": "تخطيط التجديد"
+  },
+  "AboutUs.Profile.skills.management": {
+    "en": "Solo Project Management",
+    "ar": "إدارة المشروع بشكل فردي"
+  },
+  "AboutUs.Profile.skills.facades": {
+    "en": "Facade & Exterior Design",
+    "ar": "تصميم الواجهات والخارجيات"
+  },
+  "AboutUs.Profile.skills.hardscape": {
+    "en": "Hardscape Design & Detailing",
+    "ar": "تصميم وتفاصيل الهاردسكيب"
+  },
+  "AboutUs.Profile.skills.decor": {
+    "en": "Finishing & Décor Design Coordination",
+    "ar": "تنسيق تصميم التشطيب والديكور"
+  },
+  "AboutUs.Profile.levels.advanced": {
+    "en": "Advanced",
+    "ar": "متقدم"
+  },
+  "AboutUs.Profile.levels.expert": {
+    "en": "Expert",
+    "ar": "خبير"
+  },
+  "AboutUs.Philosophy.header": {
+    "en": "My Philosophy",
+    "ar": "رؤيتي"
+  },
+  "AboutUs.Philosophy.desc": {
+    "en": "I am driven by a personal commitment to safety, quality, and accountability. When you hire me, you get my full attention on every beam designed and every stone laid.",
+    "ar": "ألتزم شخصياً بالسلامة والجودة والمسؤولية. عندما تتعاقد معي، تحصل على اهتمامي الكامل بكل عنصر إنشائي يتم تصميمه وكل حجر يتم تركيبه."
+  },
+  "AboutUs.Philosophy.items.involvement.header": {
+    "en": "Direct Involvement",
+    "ar": "إشراف مباشر"
+  },
+  "AboutUs.Philosophy.items.involvement.description": {
+    "en": "I don't outsource critical thinking. I perform the measuring, I draw the plans, and I manage the site personally.",
+    "ar": "لا أُفوّض التفكير الحاسم. أنا من يقوم بالقياس، وأنا من يرسم المخططات، وأنا من يدير الموقع شخصياً."
+  },
+  "AboutUs.Philosophy.items.accuracy.header": {
+    "en": "Accuracy",
+    "ar": "الدقة"
+  },
+  "AboutUs.Philosophy.items.accuracy.description": {
+    "en": "I ensure every output aligns with the client's requests by confirming scope, requirements, and success criteria.",
+    "ar": "أضمن أن كل مخرج يطابق طلبات العميل عبر تأكيد النطاق والمتطلبات ومعايير النجاح."
+  },
+  "AboutUs.Philosophy.items.sustainability.header": {
+    "en": "Sustainability",
+    "ar": "الاستدامة"
+  },
+  "AboutUs.Philosophy.items.sustainability.description": {
+    "en": "I integrate sustainability considerations to reduce material waste and long-term maintenance needs.",
+    "ar": "أدمج اعتبارات الاستدامة لتقليل هدر المواد وتقليل احتياجات الصيانة على المدى الطويل."
+  },
+  "Contact.Header.title": {
+    "en": "Get in Touch",
+    "ar": "تواصل معي"
+  },
+  "Contact.Header.desc": {
+    "en": "We respond within 24 hours to all inquiries.",
+    "ar": "أرد خلال 24 ساعة على جميع الاستفسارات."
+  },
+  "Contact.Grid.Location.title": {
+    "en": "Location",
+    "ar": "الموقع"
+  },
+  "Contact.Grid.Location.desc": {
+    "en": "Riyadh/alnafl",
+    "ar": "الرياض/النفل"
+  },
+  "Contact.Grid.Social.title": {
+    "en": "Social Media",
+    "ar": "وسائل التواصل"
+  },
+  "Contact.Grid.Social.desc": {
+    "en": "@azzamahdab",
+    "ar": "@azzamahdab"
+  },
+  "Contact.Grid.Email.title": {
+    "en": "Email",
+    "ar": "البريد الإلكتروني"
+  },
+  "Contact.Grid.Email.desc": {
+    "en": "mohazzama@gmail.com",
+    "ar": "mohazzama@gmail.com"
+  },
+  "Contact.Grid.Contact.title": {
+    "en": "Contact",
+    "ar": "الهاتف"
+  },
+  "Contact.Grid.Contact.desc": {
+    "en": "+966 504 413 053",
+    "ar": "+966 504 413 053"
+  },
+  "Contact.Form.title": {
+    "en": "Send a Message",
+    "ar": "أرسل رسالة"
+  },
+  "Contact.Form.buttonText": {
+    "en": "Submit Request",
+    "ar": "إرسال الطلب"
+  },
+  "Contact.Form.fields.fullName.label": {
+    "en": "Full Name",
+    "ar": "الاسم الكامل"
+  },
+  "Contact.Form.fields.fullName.placeholder": {
+    "en": "Enter your name",
+    "ar": "أدخل اسمك"
+  },
+  "Contact.Form.fields.email.label": {
+    "en": "Email Address",
+    "ar": "البريد الإلكتروني"
+  },
+  "Contact.Form.fields.email.placeholder": {
+    "en": "name@example.com",
+    "ar": "name@example.com"
+  },
+  "Contact.Form.fields.message.label": {
+    "en": "Message",
+    "ar": "الرسالة"
+  },
+  "Contact.Form.fields.message.placeholder": {
+    "en": "How can we help you?",
+    "ar": "كيف يمكنني مساعدتك؟"
+  },
+  "Contact.Form.status.successTitle": {
+    "en": "Message Sent!",
+    "ar": "تم إرسال الرسالة!"
+  },
+  "Contact.Form.status.successDesc": {
+    "en": "We'll get back to you shortly.",
+    "ar": "سأرد عليك قريباً."
+  },
+  "Contact.Form.status.sending": {
+    "en": "Sending...",
+    "ar": "جارٍ الإرسال..."
+  },
+  "Contact.Form.status.failed": {
+    "en": "Failed. Try Again",
+    "ar": "فشل الإرسال. حاول مرة أخرى"
+  },
+  "Projects.Gallery.title": {
+    "en": "My Projects",
+    "ar": "مشاريعي"
+  },
+  "Projects.Gallery.desc": {
+    "en": "Browse our catalog of premium materials and furniture.",
+    "ar": "تصفح كتالوجنا من المواد والأثاث المتميز."
+  },
+  "Projects.filters.All": {
+    "en": "All",
+    "ar": "الكل"
+  },
+  "Projects.filters.Hardscape": {
+    "en": "Hardscape",
+    "ar": "هاردسكيب"
+  },
+  "Projects.filters.Facades": {
+    "en": "Facades",
+    "ar": "واجهات"
+  },
+  "Projects.filters.Renovation": {
+    "en": "Renovation",
+    "ar": "تجديد"
+  },
+  "Projects.filters.FinishingDecor": {
+    "en": "Finishing Decor",
+    "ar": "تشطيب وديكور"
+  },
+  "Projects.filters.RaisedFloor": {
+    "en": "Raised Floor",
+    "ar": "أرضيات مرتفعة"
+  },
+  "Projects.products.ARCADE.name": {
+    "en": "Decorative Arched Colonnade",
+    "ar": "أروقة مقوسة مزخرفة"
+  },
+  "Projects.products.ARCADE.description": {
+    "en": "Arched colonnade with engraved stone cladding details.  ￼",
+    "ar": "أروقة مقوسة مع تفاصيل تكسية حجرية محفورة."
+  },
+  "Projects.products.ARCADE.details": {
+    "en": "A decorative colonnade designed around classical arches and refined stone detailing. The work emphasizes symmetry, clean alignments, and fine finishing to deliver a timeless architectural statement suitable for luxury residential or hospitality spaces.",
+    "ar": "أروقة زخرفية بتصميم يعتمد على الأقواس الكلاسيكية وتفاصيل حجرية راقية. يركّز العمل على التماثل والمحاذاة النظيفة والتشطيب الدقيق لتقديم حضور معماري خالد يناسب المساحات السكنية الفاخرة أو مشاريع الضيافة."
+  },
+  "Projects.products.KFU.name": {
+    "en": "King Faisal University",
+    "ar": "جامعة الملك فيصل"
+  },
+  "Projects.products.KFU.description": {
+    "en": "KFU Al-Hofuf: campus paving and public hardscape works.",
+    "ar": "جامعة الملك فيصل – الهفوف: رصف الحرم الجامعي وأعمال هاردسكيب عامة."
+  },
+  "Projects.products.KFU.details": {
+    "en": "Hardscape design, supply, and installation for a major campus environment—focused on durable pedestrian zones, clean geometry, and long-term performance in heavy-use areas. Delivered with strong attention to levels, drainage, and consistent finishing for a cohesive public realm.",
+    "ar": "تصميم وتوريد وتركيب هاردسكيب لبيئة جامعية كبيرة—مع التركيز على مناطق مشاة متينة، وهندسة واضحة، وأداء طويل الأمد في المناطق عالية الاستخدام. تم التنفيذ بعناية لمناسيب الموقع والتصريف وتوحيد التشطيب لتحقيق مساحة عامة متناسقة."
+  },
+  "Projects.products.TTP.name": {
+    "en": "TV Tower Plaza",
+    "ar": "ساحة برج التلفزيون"
+  },
+  "Projects.products.TTP.description": {
+    "en": "TV Tower Plaza: patterned paving and plaza hardscape works. ",
+    "ar": "ساحة برج التلفزيون: رصف بنقوش وأعمال هاردسكيب لساحة عامة."
+  },
+  "Projects.products.TTP.details": {
+    "en": "A plaza hardscape concept designed for public presence—combining clean paving layouts with practical site detailing. The work prioritizes pedestrian flow, durable surfaces, and tidy finishing lines for a professional civic-grade result.  ",
+    "ar": "تصميم هاردسكيب لساحة ذات حضور عام—يجمع بين مخططات رصف نظيفة وتفاصيل موقع عملية. يركّز العمل على حركة المشاة، ومتانة الأسطح، وخطوط تشطيب مرتّبة لنتيجة حضرية احترافية."
+  },
+  "Projects.products.BackYard.name": {
+    "en": "Backyard Decor and Landscape",
+    "ar": "ديكور الفناء الخلفي والمناظر الطبيعية"
+  },
+  "Projects.products.BackYard.description": {
+    "en": "Backyard makeover: landscape design + outdoor finishing upgrades. ",
+    "ar": "تجديد الفناء الخلفي: تصميم منظر طبيعي وتحسينات في التشطيبات الخارجية."
+  },
+  "Projects.products.BackYard.details": {
+    "en": " A complete backyard transformation combining outdoor decor with practical civil detailing—levels, layout, and durable finishes. The design focuses on creating an inviting outdoor living space while ensuring clean circulation, stable surfaces, and easy maintenance. ",
+    "ar": "تحويل شامل للفناء الخلفي يجمع بين الديكور الخارجي والتفاصيل المدنية العملية من مناسيب وتخطيط وتشطيبات متينة. يركّز التصميم على خلق مساحة معيشة خارجية جذّابة مع ضمان سهولة الحركة وثبات الأسطح وبساطة الصيانة."
+  },
+  "Projects.products.Bus.name": {
+    "en": "Riyadh bus stations",
+    "ar": "محطات حافلات الرياض"
+  },
+  "Projects.products.Bus.description": {
+    "en": "Riyadh bus stations: heavy-duty public hardscape surfaces. ",
+    "ar": "محطات حافلات الرياض: أسطح هاردسكيب عامة شديدة التحمل."
+  },
+  "Projects.products.Bus.details": {
+    "en": "Hardscape works for a public-transport environment where durability and safety are essential. The design supports high foot traffic with robust finishes, clear movement paths, and practical detailing for long-term performance and easier upkeep.   ",
+    "ar": "أعمال هاردسكيب لبيئة نقل عام حيث المتانة والسلامة أساسيتان. يدعم التصميم كثافة الحركة عبر تشطيبات قوية، ومسارات واضحة، وتفاصيل عملية لأداء طويل الأمد وسهولة أعلى في الصيانة."
+  },
+  "Projects.products.Vrock.name": {
+    "en": "V-Rock decor",
+    "ar": "ديكور V-Rock"
+  },
+  "Projects.products.Vrock.description": {
+    "en": "V-Rock cladding feature with striking stone texture. ",
+    "ar": "كسوة V-Rock كعنصر مميّز بنسيج حجري لافت."
+  },
+  "Projects.products.Vrock.details": {
+    "en": "A decorative rock concept built around strong visual rhythm and texture—ideal for feature walls or statement exterior accents. Designed with controlled patterning and clean termination details to keep the look intentional and premium. ",
+    "ar": "فكرة ديكور صخري مبنية على إيقاع بصري قوي وملمس واضح—مثالية للجدران المميزة أو اللمسات الخارجية البارزة. صُممت بنمط مضبوط وتفاصيل نهايات نظيفة لتبدو النتيجة مقصودة وراقية."
+  },
+  "Projects.products.Block.name": {
+    "en": "Residential porcelain facede",
+    "ar": "واجهة بورسلين سكنية"
+  },
+  "Projects.products.Block.description": {
+    "en": "Porcelain facade cladding with modern minimal detailing.",
+    "ar": "كسوة واجهة بورسلين بتفاصيل بسيطة وعصرية."
+  },
+  "Projects.products.Block.details": {
+    "en": "A modern residential facade finished with porcelain cladding for a sharp, contemporary look. Detailed to maintain clean lines at corners and openings, with consistent module sizing and joint control to keep the elevation visually calm and high-end.   ",
+    "ar": "واجهة سكنية حديثة بكسوة بورسلين تمنح مظهراً معاصراً ونظيفاً. تم تفصيلها للحفاظ على خطوط دقيقة عند الزوايا والفتحات، مع توحيد المقاسات والتحكم في الفواصل لتبقى الواجهة هادئة بصرياً وعالية الجودة."
+  },
+  "Projects.products.SV.name": {
+    "en": "Residential Landscape and Fence",
+    "ar": "مناظر طبيعية سكنية وسياج"
+  },
+  "Projects.products.SV.description": {
+    "en": " Residential landscape + wood fence for a premium exterior. ",
+    "ar": "منظر طبيعي سكني وسياج خشبي لمظهر خارجي راقٍ."
+  },
+  "Projects.products.SV.details": {
+    "en": "A residential exterior package combining landscape elements with boundary/fence detailing to create privacy and curb appeal. The design balances aesthetics and durability, with coordinated finishes that tie the fence, ground surfaces, and surrounding outdoor space together.  ",
+    "ar": "مشروع خارجي سكني متكامل يجمع تنسيق الحدائق مع تفاصيل السياج لخلق خصوصية وجاذبية بصرية. يوازن التصميم بين الجمال والمتانة، بتشطيبات متناسقة تربط السياج بأسطح الأرض والمساحة الخارجية المحيطة."
+  },
+  "Projects.products.RF.name": {
+    "en": "Work office Raised Floor",
+    "ar": "أرضية مرتفعة لمكتب عمل"
+  },
+  "Projects.products.RF.description": {
+    "en": "Office raised floor system for flexible services and access.",
+    "ar": "نظام أرضية مرتفعة للمكاتب لمرونة الخدمات وسهولة الوصول."
+  },
+  "Projects.products.RF.details": {
+    "en": " Raised floor installation for an office environment to support flexible cabling and future layout changes. Focused on level accuracy, stability, and a clean finished surface—ideal for technical spaces that require easy access below floor level.  ",
+    "ar": "تركيب أرضية مرتفعة لمكتب لدعم تمديدات الكابلات والتغييرات المستقبلية في التقسيم. ركّز التنفيذ على دقة المناسيب والثبات وتشطيب سطح نظيف—مناسب للمساحات التقنية التي تحتاج وصولاً سهلاً لما تحت الأرضية."
+  },
+  "Projects.products.Fence.name": {
+    "en": "Rock fence",
+    "ar": "سياج صخري"
+  },
+  "Projects.products.Fence.description": {
+    "en": "Natural rock fence with bold texture and strong presence.",
+    "ar": "سياج من صخر طبيعي بملمس قوي وحضور واضح."
+  },
+  "Projects.products.Fence.details": {
+    "en": "A boundary fence finished with natural rock character—built to feel strong, textured, and timeless. The scope focuses on consistent stone placement, stable construction, and a cohesive finish that elevates the property’s exterior identity.  ",
+    "ar": "سياج حدود من الصخر الطبيعي يمنح إحساساً بالقوة والملمس والرسوخ. ركّز العمل على توزيع الحجر بشكل منتظم وبناء ثابت وتشطيب موحّد يُضفي على المدخل الخارجي للموقع مظهراً مميزاً."
+  },
+  "Projects.products.Lime.name": {
+    "en": "Limestone Hardscape",
+    "ar": "هاردسكيب الحجر الجيري"
+  },
+  "Projects.products.Lime.description": {
+    "en": " Limestone paving with precise alignment and crisp edging.",
+    "ar": "رصف حجر جيري بمحاذاة دقيقة وحواف واضحة."
+  },
+  "Projects.products.Lime.details": {
+    "en": "A limestone hardscape package designed for a clean, elegant outdoor finish. The scope focuses on crisp edges, consistent joint spacing, safe walking surfaces, and a layout that holds up to heat, dust, and daily use.  ",
+    "ar": "أعمال هاردسكيب من الحجر الجيري تجمع بين الأناقة والمتانة في الفراغات الخارجية. ركّز العمل على حواف نظيفة ودقيقة وفواصل منتظمة وأسطح آمنة للمشي تتحمل الحرارة والغبار والاستخدام اليومي."
+  },
+  "Projects.products.marble.name": {
+    "en": "Artistic marble usage",
+    "ar": "واجهة رخامية فنية"
+  },
+  "Projects.products.marble.description": {
+    "en": "Artistic marble facade detailing with clean modern lines. ",
+    "ar": "تفاصيل واجهة رخامية فنية بخطوط نظيفة وعصرية."
+  },
+  "Projects.products.marble.details": {
+    "en": "A facade concept that highlights marble as a design feature—using clean geometry, balanced proportions, and precise jointing to create a premium exterior finish. Designed for long-term performance with careful detailing at corners, edges, and transitions for a crisp architectural look. ",
+    "ar": "تصميم واجهة يُبرز الرخام كعنصر معماري رئيسي، بهندسة نظيفة ونِسب متوازنة وفواصل دقيقة لتحقيق تشطيب خارجي راقٍ. صُممت للأداء طويل الأمد مع عناية خاصة بتفاصيل الزوايا والحواف والانتقالات."
+  },
+  "Projects.products.renoV.name": {
+    "en": "Villa Renovation",
+    "ar": "تجديد فيلا"
+  },
+  "Projects.products.renoV.description": {
+    "en": " Complete villa renovation with upgraded exterior and finishes.",
+    "ar": "تجديد شامل لفيلا مع ترقية الواجهة والتشطيبات."
+  },
+  "Projects.products.renoV.details": {
+    "en": "A full villa renovation focused on upgrading the look and performance of the property through improved finishes, updated exterior elements, and coordinated site execution. Delivered with a practical approach: clear drawings, controlled details, and on-site follow-through to completion. ",
+    "ar": "تجديد شامل لفيلا يهدف إلى رفع مستوى المظهر والأداء عبر تحسين التشطيبات وتجديد العناصر الخارجية بإشراف مباشر. نُفّذ العمل باتباع منهج واضح: رسومات دقيقة، وتفاصيل محكمة، ومتابعة ميدانية مستمرة حتى التسليم."
+  },
+  "Projects.products.renoV2.name": {
+    "en": "Villa Renovation",
+    "ar": "تجديد فيلا"
+  },
+  "Projects.products.renoV2.description": {
+    "en": "Complete villa renovation with upgraded exterior, interior, and finishes.",
+    "ar": "تجديد شامل لفيلا مع ترقية الخارج والداخل والتشطيبات."
+  },
+  "Projects.products.renoV2.details": {
+    "en": " A second villa renovation entry showcasing additional design and execution work—focused on refined finishing, clean detailing, and cohesive outdoor/exterior improvements. Emphasizes a buildable design approach with strong on-site coordination.",
+    "ar": "مشروع تجديد فيلا يُبرز أعمال تصميم وتنفيذ متكاملة، مع التركيز على تشطيب متقن وتفاصيل دقيقة وتحسينات متناسقة في الواجهات والفراغات الداخلية والخارجية. يُجسّد المشروع منهج التنفيذ المنضبط بإشراف ميداني مباشر."
+  },
+  "KemalOriginal.TextPart.iconTitle": {
+    "en": "Direct Manufacturer",
+    "ar": "مصنِّع مباشر"
+  },
+  "KemalOriginal.TextPart.header": {
+    "en": "Our Stone Factory: Where Raw Earth Becomes Art",
+    "ar": "مصنع الحجر: حيث تتحول الأرض الخام إلى فن"
+  },
+  "KemalOriginal.TextPart.desc": {
+    "en": "Located just outside the city, my personal stone processing facility bridges the gap between raw extraction and architectural mastery. We don't just source materials; we craft them. By controlling the entire production line, I ensure every slab, block, and tile meets the rigorous standards of both structural engineering and aesthetic design.",
+    "ar": "يقع مرفق معالجة الأحجار الخاص بي خارج المدينة مباشرة، ويجسر الفجوة بين الاستخراج الخام والبراعة المعمارية. نحن لا نكتفي بتوريد المواد؛ بل نصنعها. من خلال التحكم في خط الإنتاج بالكامل، أضمن أن كل لوح وكتلة وبلاطة تلبي المعايير الصارمة للهندسة الإنشائية والتصميم الجمالي."
+  },
+  "KemalOriginal.LeftLowCards.advanced.title": {
+    "en": "Advanced Cutting",
+    "ar": "قصّ متقدم"
+  },
+  "KemalOriginal.LeftLowCards.advanced.desc": {
+    "en": "Utilizing CNC saws for complex geometries and ultra-precise finishing down to the millimeter.",
+    "ar": "استخدام مناشير CNC خماسية المحاور لأشكال معقدة وتشطيب فائق الدقة حتى مستوى المليمتر."
+  },
+  "KemalOriginal.LeftLowCards.quality.title": {
+    "en": "Quality Control",
+    "ar": "مراقبة الجودة"
+  },
+  "KemalOriginal.LeftLowCards.quality.desc": {
+    "en": "Every piece is hand-inspected by me for micro-fractures, color consistency, and structural integrity.",
+    "ar": "أقوم بفحص كل قطعة يدوياً للتحقق من الشقوق الدقيقة وتناسق الألوان والسلامة الإنشائية."
+  },
+  "Capabilities.eyebrow": {
+    "en": "Capabilities",
+    "ar": "الإمكانيات"
+  },
+  "Capabilities.title": {
+    "en": "Built for Precision. Finished for Architecture.",
+    "ar": "صُنعت بدقة. شُطبت لتلائم العمارة."
+  },
+  "Capabilities.subtitle": {
+    "en": "From raw blocks to final installation-ready pieces — cutting, finishing, and quality control are handled in-house to keep every detail consistent.",
+    "ar": "من الكتل الخام إلى قطع جاهزة للتركيب — نقوم بالقص والتشطيب ومراقبة الجودة داخلياً لضمان توحيد التفاصيل."
+  },
+  "Capabilities.colA.title": {
+    "en": "What we produce",
+    "ar": "ما ننتجه"
+  },
+  "Capabilities.colA.items.1": {
+    "en": "Slabs, tiles, and blocks tailored to project requirements",
+    "ar": "ألوح، وبلاط، وكتل مصممة حسب متطلبات المشروع"
+  },
+  "Capabilities.colA.items.2": {
+    "en": "Custom dimensions for façades, paving, walls, and landscaping",
+    "ar": "أبعاد مخصصة للواجهات، والأرصفة، والجدران، والمناظر الطبيعية"
+  },
+  "Capabilities.colA.items.3": {
+    "en": "Edge profiling & detailing for clean joins and premium finishes",
+    "ar": "تشكيل الحواف والتفاصيل لضمان فواصل نظيفة وتشطيب راقٍ"
+  },
+  "Capabilities.colA.items.4": {
+    "en": "Surface finishes to match the look and performance your project needs",
+    "ar": "تشطيبات سطحية تتناسب مع المظهر والأداء المطلوب لمشروعك"
+  },
+  "Capabilities.colA.items.5": {
+    "en": "CNC cutting for complex geometry and repeatable accuracy",
+    "ar": "قص CNC للأشكال الهندسية المعقدة وبدقة متكررة"
+  },
+  "Capabilities.colA.items.6": {
+    "en": "Batch consistency with controlled selection and sorting",
+    "ar": "تجانس الدفعات من خلال الفرز والاختيار الدقيق"
+  },
+  "Capabilities.colA.items.7": {
+    "en": "Cut to size on request — every piece processed to your exact dimensions",
+    "ar": "قصّ حسب الطلب — كل قطعة تُقصّ وفق أبعادك المحددة بدقة"
+  },
+  "Capabilities.colA.useCasesTitle": {
+    "en": "Typical use cases",
+    "ar": "استخدامات شائعة"
+  },
+  "Capabilities.colA.useCases.1": {
+    "en": "Exterior cladding & architectural façades",
+    "ar": "تكسية خارجية وواجهات معمارية"
+  },
+  "Capabilities.colA.useCases.2": {
+    "en": "Pathways, courtyards, and driveways",
+    "ar": "ممرات، وساحات، ومداخل سيارات"
+  },
+  "Capabilities.colA.useCases.3": {
+    "en": "Retaining walls and landscape elements",
+    "ar": "جدران استنادية وعناصر تنسيق حدائق"
+  },
+  "Capabilities.colA.useCases.4": {
+    "en": "Feature walls, signage, and custom pieces",
+    "ar": "جدران ديكورية، لوحات، وقطع مخصصة"
+  },
+  "Capabilities.specs.title": {
+    "en": "Quick Specs",
+    "ar": "مواصفات سريعة"
+  },
+  "Capabilities.specs.labels.maxSize": {
+    "en": "Max piece size:",
+    "ar": "أقصى حجم للقطعة:"
+  },
+  "Capabilities.specs.labels.thickness": {
+    "en": "Thickness range:",
+    "ar": "نطاق السماكة:"
+  },
+  "Capabilities.specs.labels.tolerance": {
+    "en": "Cutting tolerance:",
+    "ar": "تفاوت القص:"
+  },
+  "Capabilities.specs.labels.finish": {
+    "en": "Finish options:",
+    "ar": "خيارات التشطيب:"
+  },
+  "Capabilities.specs.labels.leadTime": {
+    "en": "Typical lead time:",
+    "ar": "مدة التوريد:"
+  },
+  "Capabilities.specs.labels.delivery": {
+    "en": "Delivery / pickup:",
+    "ar": "التوصيل / الاستلام:"
+  },
+  "Capabilities.specs.values.maxSize": {
+    "en": "Custom (Contact us)",
+    "ar": "حسب الطلب"
+  },
+  "Capabilities.specs.values.thickness": {
+    "en": "2cm - 10cm+",
+    "ar": "٢ سم - ١٠ سم+"
+  },
+  "Capabilities.specs.values.tolerance": {
+    "en": "+/- 1mm",
+    "ar": "+/- ١ ملم"
+  },
+  "Capabilities.specs.values.finish": {
+    "en": "Honed, Polished, Bush-hammered",
+    "ar": "مجلّي، لامع، بوش هامر"
+  },
+  "Capabilities.specs.values.leadTime": {
+    "en": "2-4 Weeks",
+    "ar": "٢-٤ أسابيع"
+  },
+  "Capabilities.specs.values.delivery": {
+    "en": "Ex-Works / Delivered",
+    "ar": "من المصنع / توصيل للموقع"
+  },
+  "Capabilities.specs.note": {
+    "en": "Specs vary by material and project scope — share your drawings for an exact confirmation.",
+    "ar": "تختلف المواصفات حسب المادة ونطاق المشروع — شاركنا مخططاتك لتأكيد دقيق."
+  },
+  "Capabilities.cta.title": {
+    "en": "Ready to quote your next order?",
+    "ar": "جاهز لطلب عرض سعر؟"
+  },
+  "Capabilities.cta.text": {
+    "en": "Send dimensions, finish, quantity, and timeline — you’ll get a clear lead time and a straightforward quote.",
+    "ar": "أرسل الأبعاد، والتشطيب، والكمية، والجدول الزمني — وستحصل على موعد توريد واضح وعرض سعر مباشر."
+  },
+  "Capabilities.cta.primaryBtn": {
+    "en": "Request a Quote",
+    "ar": "اطلب عرض سعر"
+  },
+  "Capabilities.cta.secondaryBtn": {
+    "en": "Book a Factory Visit",
+    "ar": "حجز زيارة للمصنع"
+  },
+  "Capabilities.cta.whatsapp": {
+    "en": "Prefer WhatsApp? Send your drawings and photos — we’ll confirm feasibility and recommend the best finish.",
+    "ar": "تفضل الواتساب؟ أرسل مخططاتك وصورك — سنؤكد إمكانية التنفيذ ونقترح التشطيب الأفضل."
+  },
+  "Capabilities.trust.1.title": {
+    "en": "Direct Manufacturer",
+    "ar": "مصنِّع مباشر"
+  },
+  "Capabilities.trust.1.desc": {
+    "en": "In-house production for consistent results.",
+    "ar": "إنتاج داخلي لنتائج متسقة."
+  },
+  "Capabilities.trust.2.title": {
+    "en": "Quality-Controlled",
+    "ar": "مراقبة الجودة"
+  },
+  "Capabilities.trust.2.desc": {
+    "en": "Every piece checked for cracks, color, and integrity.",
+    "ar": "فحص كل قطعة للتأكد من خلوها من الشقوق وتناسق الألوان."
+  },
+  "Capabilities.trust.3.title": {
+    "en": "On-Time Delivery",
+    "ar": "تسليم في الموعد"
+  },
+  "Capabilities.trust.3.desc": {
+    "en": "Clear timelines from quote to dispatch.",
+    "ar": "جداول زمنية واضحة من عرض السعر حتى الشحن."
+  },
+  "ProductDetails.descriptionTitle": {
+    "en": "Description",
+    "ar": "الوصف"
+  },
+  "ProductDetails.addToQuote": {
+    "en": "Add to Quote",
+    "ar": "أضف إلى طلب عرض سعر"
+  },
+  "ProductDetails.contactSales": {
+    "en": "Contact Me",
+    "ar": "تواصل معي"
+  },
+  "Common.backToProducts": {
+    "en": "Back to Projects",
+    "ar": "العودة إلى المشاريع"
+  }
+}

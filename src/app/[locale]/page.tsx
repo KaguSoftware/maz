@@ -1,18 +1,23 @@
-import Expertise from "@/src/components/layout/index/Expertise/Expertise";
-import Hero from "@/src/components/layout/index/hero/hero";
-import MasterPiece from "@/src/components/layout/index/masterpiece/MasterPiece";
-import Redirect from "@/src/components/layout/index/RedirectComp/Redirect";
-import Services from "@/src/components/layout/index/services/Services";
+import { setRequestLocale } from "next-intl/server";
+import { TradeStory } from "@/src/components/home/hero/TradeStory";
+import { getTradeStoryProps } from "@/src/components/home/hero/getTradeStoryProps";
+import { Who } from "@/src/components/home/who/Who";
+import { WorkWall } from "@/src/components/home/work/WorkWall";
 
-export default function Home() {
-    return (
-        <main>
-            {/* test */}
-            <Hero />
-            <Services />
-            <MasterPiece />
-            <Expertise />
-            <Redirect />
-        </main>
-    );
+export default async function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+	const { locale } = await params;
+	setRequestLocale(locale);
+	// Translations and content are resolved here; the story itself is a client component.
+	const story = await getTradeStoryProps(locale);
+
+	return (
+		<>
+			{/* ---- SLOT 1: TRADE STORY (owned by MODEL) ------------------------- */}
+			<TradeStory {...story} />
+			{/* ---- end of slot 1 ------------------------------------------------ */}
+
+			<WorkWall />
+			<Who />
+		</>
+	);
 }

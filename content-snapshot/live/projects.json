@@ -1,0 +1,850 @@
+[
+  {
+    "id": "ARCADE",
+    "position": 1,
+    "category": {
+      "value": "Finishing Decor",
+      "label": {
+        "key": "Projects.filters.FinishingDecor",
+        "en": "Finishing Decor",
+        "ar": "تشطيب وديكور"
+      }
+    },
+    "name": {
+      "key": "Projects.products.ARCADE.name",
+      "en": "Decorative Arched Colonnade",
+      "ar": "أروقة مقوسة مزخرفة"
+    },
+    "description": {
+      "key": "Projects.products.ARCADE.description",
+      "en": "Arched colonnade with engraved stone cladding details.  ￼",
+      "ar": "أروقة مقوسة مع تفاصيل تكسية حجرية محفورة."
+    },
+    "details": {
+      "key": "Projects.products.ARCADE.details",
+      "en": "A decorative colonnade designed around classical arches and refined stone detailing. The work emphasizes symmetry, clean alignments, and fine finishing to deliver a timeless architectural statement suitable for luxury residential or hospitality spaces.",
+      "ar": "أروقة زخرفية بتصميم يعتمد على الأقواس الكلاسيكية وتفاصيل حجرية راقية. يركّز العمل على التماثل والمحاذاة النظيفة والتشطيب الدقيق لتقديم حضور معماري خالد يناسب المساحات السكنية الفاخرة أو مشاريع الضيافة."
+    },
+    "cover": "/IMG_2290.JPG",
+    "images": [
+      {
+        "position": 1,
+        "src": "/IMG_2290.JPG"
+      },
+      {
+        "position": 2,
+        "src": "/IMG_2295.JPG"
+      },
+      {
+        "position": 3,
+        "src": "/IMG_2220.JPG"
+      },
+      {
+        "position": 4,
+        "src": "/COCO_020.webp"
+      },
+      {
+        "position": 5,
+        "src": "/IMG_2227.JPG"
+      },
+      {
+        "position": 6,
+        "src": "/COCA_019.webp"
+      },
+      {
+        "position": 7,
+        "src": "/COCA_024.webp"
+      },
+      {
+        "position": 8,
+        "src": "/IMGNIGHT.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "KFU",
+    "position": 2,
+    "category": {
+      "value": "Hardscape",
+      "label": {
+        "key": "Projects.filters.Hardscape",
+        "en": "Hardscape",
+        "ar": "هاردسكيب"
+      }
+    },
+    "name": {
+      "key": "Projects.products.KFU.name",
+      "en": "King Faisal University",
+      "ar": "جامعة الملك فيصل"
+    },
+    "description": {
+      "key": "Projects.products.KFU.description",
+      "en": "KFU Al-Hofuf: campus paving and public hardscape works.",
+      "ar": "جامعة الملك فيصل – الهفوف: رصف الحرم الجامعي وأعمال هاردسكيب عامة."
+    },
+    "details": {
+      "key": "Projects.products.KFU.details",
+      "en": "Hardscape design, supply, and installation for a major campus environment—focused on durable pedestrian zones, clean geometry, and long-term performance in heavy-use areas. Delivered with strong attention to levels, drainage, and consistent finishing for a cohesive public realm.",
+      "ar": "تصميم وتوريد وتركيب هاردسكيب لبيئة جامعية كبيرة—مع التركيز على مناطق مشاة متينة، وهندسة واضحة، وأداء طويل الأمد في المناطق عالية الاستخدام. تم التنفيذ بعناية لمناسيب الموقع والتصريف وتوحيد التشطيب لتحقيق مساحة عامة متناسقة."
+    },
+    "cover": "/herobg.webp",
+    "images": [
+      {
+        "position": 1,
+        "src": "/herobg.webp"
+      },
+      {
+        "position": 2,
+        "src": "/23-1.jpg"
+      },
+      {
+        "position": 3,
+        "src": "/image67.webp"
+      },
+      {
+        "position": 4,
+        "src": "/IMG_1140.JPG"
+      },
+      {
+        "position": 5,
+        "src": "/59-1.jpg"
+      },
+      {
+        "position": 6,
+        "src": "/PAIN_059.webp"
+      },
+      {
+        "position": 7,
+        "src": "/PAAL_056.webp"
+      },
+      {
+        "position": 8,
+        "src": "/PAPL_045.webp"
+      },
+      {
+        "position": 9,
+        "src": "/PAPL_038.webp"
+      },
+      {
+        "position": 10,
+        "src": "/IMG_1139.webp"
+      },
+      {
+        "position": 11,
+        "src": "/PLWI_046.webp"
+      },
+      {
+        "position": 12,
+        "src": "/PLST_040.webp"
+      },
+      {
+        "position": 13,
+        "src": "/IMG_0649.webp"
+      },
+      {
+        "position": 14,
+        "src": "/DOBU_042.webp"
+      },
+      {
+        "position": 15,
+        "src": "/ROLA_044.webp"
+      }
+    ]
+  },
+  {
+    "id": "TTP",
+    "position": 3,
+    "category": {
+      "value": "Hardscape",
+      "label": {
+        "key": "Projects.filters.Hardscape",
+        "en": "Hardscape",
+        "ar": "هاردسكيب"
+      }
+    },
+    "name": {
+      "key": "Projects.products.TTP.name",
+      "en": "TV Tower Plaza",
+      "ar": "ساحة برج التلفزيون"
+    },
+    "description": {
+      "key": "Projects.products.TTP.description",
+      "en": "TV Tower Plaza: patterned paving and plaza hardscape works. ",
+      "ar": "ساحة برج التلفزيون: رصف بنقوش وأعمال هاردسكيب لساحة عامة."
+    },
+    "details": {
+      "key": "Projects.products.TTP.details",
+      "en": "A plaza hardscape concept designed for public presence—combining clean paving layouts with practical site detailing. The work prioritizes pedestrian flow, durable surfaces, and tidy finishing lines for a professional civic-grade result.  ",
+      "ar": "تصميم هاردسكيب لساحة ذات حضور عام—يجمع بين مخططات رصف نظيفة وتفاصيل موقع عملية. يركّز العمل على حركة المشاة، ومتانة الأسطح، وخطوط تشطيب مرتّبة لنتيجة حضرية احترافية."
+    },
+    "cover": "/IMG_0064.webp",
+    "images": [
+      {
+        "position": 1,
+        "src": "/IMG_0064.webp"
+      },
+      {
+        "position": 2,
+        "src": "/ROPL_073.webp"
+      },
+      {
+        "position": 3,
+        "src": "/ROPL_066.webp"
+      },
+      {
+        "position": 4,
+        "src": "/ROPL_063.webp"
+      },
+      {
+        "position": 5,
+        "src": "/BLMO_068.webp"
+      },
+      {
+        "position": 6,
+        "src": "/ROPL_064.webp"
+      },
+      {
+        "position": 7,
+        "src": "/ROPL_062.webp"
+      },
+      {
+        "position": 8,
+        "src": "/ROPL_061.webp"
+      },
+      {
+        "position": 9,
+        "src": "/ROPL_072.webp"
+      }
+    ]
+  },
+  {
+    "id": "BackYard",
+    "position": 4,
+    "category": {
+      "value": "Renovation",
+      "label": {
+        "key": "Projects.filters.Renovation",
+        "en": "Renovation",
+        "ar": "تجديد"
+      }
+    },
+    "name": {
+      "key": "Projects.products.BackYard.name",
+      "en": "Backyard Decor and Landscape",
+      "ar": "ديكور الفناء الخلفي والمناظر الطبيعية"
+    },
+    "description": {
+      "key": "Projects.products.BackYard.description",
+      "en": "Backyard makeover: landscape design + outdoor finishing upgrades. ",
+      "ar": "تجديد الفناء الخلفي: تصميم منظر طبيعي وتحسينات في التشطيبات الخارجية."
+    },
+    "details": {
+      "key": "Projects.products.BackYard.details",
+      "en": " A complete backyard transformation combining outdoor decor with practical civil detailing—levels, layout, and durable finishes. The design focuses on creating an inviting outdoor living space while ensuring clean circulation, stable surfaces, and easy maintenance. ",
+      "ar": "تحويل شامل للفناء الخلفي يجمع بين الديكور الخارجي والتفاصيل المدنية العملية من مناسيب وتخطيط وتشطيبات متينة. يركّز التصميم على خلق مساحة معيشة خارجية جذّابة مع ضمان سهولة الحركة وثبات الأسطح وبساطة الصيانة."
+    },
+    "cover": "/BY7.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/BY7.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/BY4.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/BY5.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/BY3.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/BY6.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/BY2.jpeg"
+      },
+      {
+        "position": 7,
+        "src": "/BY1.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "Bus",
+    "position": 5,
+    "category": {
+      "value": "Hardscape",
+      "label": {
+        "key": "Projects.filters.Hardscape",
+        "en": "Hardscape",
+        "ar": "هاردسكيب"
+      }
+    },
+    "name": {
+      "key": "Projects.products.Bus.name",
+      "en": "Riyadh bus stations",
+      "ar": "محطات حافلات الرياض"
+    },
+    "description": {
+      "key": "Projects.products.Bus.description",
+      "en": "Riyadh bus stations: heavy-duty public hardscape surfaces. ",
+      "ar": "محطات حافلات الرياض: أسطح هاردسكيب عامة شديدة التحمل."
+    },
+    "details": {
+      "key": "Projects.products.Bus.details",
+      "en": "Hardscape works for a public-transport environment where durability and safety are essential. The design supports high foot traffic with robust finishes, clear movement paths, and practical detailing for long-term performance and easier upkeep.   ",
+      "ar": "أعمال هاردسكيب لبيئة نقل عام حيث المتانة والسلامة أساسيتان. يدعم التصميم كثافة الحركة عبر تشطيبات قوية، ومسارات واضحة، وتفاصيل عملية لأداء طويل الأمد وسهولة أعلى في الصيانة."
+    },
+    "cover": "/bus1.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/bus1.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/bus2.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/bus3.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/busirl1.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/busirl2.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/busirl3.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "Vrock",
+    "position": 6,
+    "category": {
+      "value": "Finishing Decor",
+      "label": {
+        "key": "Projects.filters.FinishingDecor",
+        "en": "Finishing Decor",
+        "ar": "تشطيب وديكور"
+      }
+    },
+    "name": {
+      "key": "Projects.products.Vrock.name",
+      "en": "V-Rock decor",
+      "ar": "ديكور V-Rock"
+    },
+    "description": {
+      "key": "Projects.products.Vrock.description",
+      "en": "V-Rock cladding feature with striking stone texture. ",
+      "ar": "كسوة V-Rock كعنصر مميّز بنسيج حجري لافت."
+    },
+    "details": {
+      "key": "Projects.products.Vrock.details",
+      "en": "A decorative rock concept built around strong visual rhythm and texture—ideal for feature walls or statement exterior accents. Designed with controlled patterning and clean termination details to keep the look intentional and premium. ",
+      "ar": "فكرة ديكور صخري مبنية على إيقاع بصري قوي وملمس واضح—مثالية للجدران المميزة أو اللمسات الخارجية البارزة. صُممت بنمط مضبوط وتفاصيل نهايات نظيفة لتبدو النتيجة مقصودة وراقية."
+    },
+    "cover": "/Vrock3.2.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/Vrock3.2.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/Vrock1.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/Vrock2.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/Vrock4.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/Vrock5.2.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "Block",
+    "position": 7,
+    "category": {
+      "value": "Facades",
+      "label": {
+        "key": "Projects.filters.Facades",
+        "en": "Facades",
+        "ar": "واجهات"
+      }
+    },
+    "name": {
+      "key": "Projects.products.Block.name",
+      "en": "Residential porcelain facede",
+      "ar": "واجهة بورسلين سكنية"
+    },
+    "description": {
+      "key": "Projects.products.Block.description",
+      "en": "Porcelain facade cladding with modern minimal detailing.",
+      "ar": "كسوة واجهة بورسلين بتفاصيل بسيطة وعصرية."
+    },
+    "details": {
+      "key": "Projects.products.Block.details",
+      "en": "A modern residential facade finished with porcelain cladding for a sharp, contemporary look. Detailed to maintain clean lines at corners and openings, with consistent module sizing and joint control to keep the elevation visually calm and high-end.   ",
+      "ar": "واجهة سكنية حديثة بكسوة بورسلين تمنح مظهراً معاصراً ونظيفاً. تم تفصيلها للحفاظ على خطوط دقيقة عند الزوايا والفتحات، مع توحيد المقاسات والتحكم في الفواصل لتبقى الواجهة هادئة بصرياً وعالية الجودة."
+    },
+    "cover": "/SQ1.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/SQ1.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/SQ2.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/SQ4.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/SQ5.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/SQ6.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "SV",
+    "position": 8,
+    "category": {
+      "value": "Finishing Decor",
+      "label": {
+        "key": "Projects.filters.FinishingDecor",
+        "en": "Finishing Decor",
+        "ar": "تشطيب وديكور"
+      }
+    },
+    "name": {
+      "key": "Projects.products.SV.name",
+      "en": "Residential Landscape and Fence",
+      "ar": "مناظر طبيعية سكنية وسياج"
+    },
+    "description": {
+      "key": "Projects.products.SV.description",
+      "en": " Residential landscape + wood fence for a premium exterior. ",
+      "ar": "منظر طبيعي سكني وسياج خشبي لمظهر خارجي راقٍ."
+    },
+    "details": {
+      "key": "Projects.products.SV.details",
+      "en": "A residential exterior package combining landscape elements with boundary/fence detailing to create privacy and curb appeal. The design balances aesthetics and durability, with coordinated finishes that tie the fence, ground surfaces, and surrounding outdoor space together.  ",
+      "ar": "مشروع خارجي سكني متكامل يجمع تنسيق الحدائق مع تفاصيل السياج لخلق خصوصية وجاذبية بصرية. يوازن التصميم بين الجمال والمتانة، بتشطيبات متناسقة تربط السياج بأسطح الأرض والمساحة الخارجية المحيطة."
+    },
+    "cover": "/2v8.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/2v8.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/2v1.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/2v2.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/2v6.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/2v4.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/2v5.jpeg"
+      },
+      {
+        "position": 7,
+        "src": "/2v7.jpeg"
+      },
+      {
+        "position": 8,
+        "src": "/2v9.jpeg"
+      },
+      {
+        "position": 9,
+        "src": "/2v10.jpeg"
+      },
+      {
+        "position": 10,
+        "src": "/2v11.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "RF",
+    "position": 9,
+    "category": {
+      "value": "Raised Floor",
+      "label": {
+        "key": "Projects.filters.RaisedFloor",
+        "en": "Raised Floor",
+        "ar": "أرضيات مرتفعة"
+      }
+    },
+    "name": {
+      "key": "Projects.products.RF.name",
+      "en": "Work office Raised Floor",
+      "ar": "أرضية مرتفعة لمكتب عمل"
+    },
+    "description": {
+      "key": "Projects.products.RF.description",
+      "en": "Office raised floor system for flexible services and access.",
+      "ar": "نظام أرضية مرتفعة للمكاتب لمرونة الخدمات وسهولة الوصول."
+    },
+    "details": {
+      "key": "Projects.products.RF.details",
+      "en": " Raised floor installation for an office environment to support flexible cabling and future layout changes. Focused on level accuracy, stability, and a clean finished surface—ideal for technical spaces that require easy access below floor level.  ",
+      "ar": "تركيب أرضية مرتفعة لمكتب لدعم تمديدات الكابلات والتغييرات المستقبلية في التقسيم. ركّز التنفيذ على دقة المناسيب والثبات وتشطيب سطح نظيف—مناسب للمساحات التقنية التي تحتاج وصولاً سهلاً لما تحت الأرضية."
+    },
+    "cover": "/RF1.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/RF1.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/RF2.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/RF1.2.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/RF4.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/RF5.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/RF6.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "Fence",
+    "position": 10,
+    "category": {
+      "value": "Finishing Decor",
+      "label": {
+        "key": "Projects.filters.FinishingDecor",
+        "en": "Finishing Decor",
+        "ar": "تشطيب وديكور"
+      }
+    },
+    "name": {
+      "key": "Projects.products.Fence.name",
+      "en": "Rock fence",
+      "ar": "سياج صخري"
+    },
+    "description": {
+      "key": "Projects.products.Fence.description",
+      "en": "Natural rock fence with bold texture and strong presence.",
+      "ar": "سياج من صخر طبيعي بملمس قوي وحضور واضح."
+    },
+    "details": {
+      "key": "Projects.products.Fence.details",
+      "en": "A boundary fence finished with natural rock character—built to feel strong, textured, and timeless. The scope focuses on consistent stone placement, stable construction, and a cohesive finish that elevates the property’s exterior identity.  ",
+      "ar": "سياج حدود من الصخر الطبيعي يمنح إحساساً بالقوة والملمس والرسوخ. ركّز العمل على توزيع الحجر بشكل منتظم وبناء ثابت وتشطيب موحّد يُضفي على المدخل الخارجي للموقع مظهراً مميزاً."
+    },
+    "cover": "/F1.JPG",
+    "images": [
+      {
+        "position": 1,
+        "src": "/F1.JPG"
+      },
+      {
+        "position": 2,
+        "src": "/F2.JPG"
+      },
+      {
+        "position": 3,
+        "src": "/F3.webp"
+      },
+      {
+        "position": 4,
+        "src": "/F4.webp"
+      }
+    ]
+  },
+  {
+    "id": "Lime",
+    "position": 11,
+    "category": {
+      "value": "Hardscape",
+      "label": {
+        "key": "Projects.filters.Hardscape",
+        "en": "Hardscape",
+        "ar": "هاردسكيب"
+      }
+    },
+    "name": {
+      "key": "Projects.products.Lime.name",
+      "en": "Limestone Hardscape",
+      "ar": "هاردسكيب الحجر الجيري"
+    },
+    "description": {
+      "key": "Projects.products.Lime.description",
+      "en": " Limestone paving with precise alignment and crisp edging.",
+      "ar": "رصف حجر جيري بمحاذاة دقيقة وحواف واضحة."
+    },
+    "details": {
+      "key": "Projects.products.Lime.details",
+      "en": "A limestone hardscape package designed for a clean, elegant outdoor finish. The scope focuses on crisp edges, consistent joint spacing, safe walking surfaces, and a layout that holds up to heat, dust, and daily use.  ",
+      "ar": "أعمال هاردسكيب من الحجر الجيري تجمع بين الأناقة والمتانة في الفراغات الخارجية. ركّز العمل على حواف نظيفة ودقيقة وفواصل منتظمة وأسطح آمنة للمشي تتحمل الحرارة والغبار والاستخدام اليومي."
+    },
+    "cover": "/hs5.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/hs5.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/28s.webp"
+      },
+      {
+        "position": 3,
+        "src": "/hs3.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/hs2.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/hs6.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/38s.webp"
+      },
+      {
+        "position": 7,
+        "src": "/30s.webp"
+      },
+      {
+        "position": 8,
+        "src": "/1s.webp"
+      },
+      {
+        "position": 9,
+        "src": "/2s.webp"
+      },
+      {
+        "position": 10,
+        "src": "/hs1.jpeg"
+      },
+      {
+        "position": 11,
+        "src": "/hs4.jpeg"
+      },
+      {
+        "position": 12,
+        "src": "/hs7.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "marble",
+    "position": 12,
+    "category": {
+      "value": "Facades",
+      "label": {
+        "key": "Projects.filters.Facades",
+        "en": "Facades",
+        "ar": "واجهات"
+      }
+    },
+    "name": {
+      "key": "Projects.products.marble.name",
+      "en": "Artistic marble usage",
+      "ar": "واجهة رخامية فنية"
+    },
+    "description": {
+      "key": "Projects.products.marble.description",
+      "en": "Artistic marble facade detailing with clean modern lines. ",
+      "ar": "تفاصيل واجهة رخامية فنية بخطوط نظيفة وعصرية."
+    },
+    "details": {
+      "key": "Projects.products.marble.details",
+      "en": "A facade concept that highlights marble as a design feature—using clean geometry, balanced proportions, and precise jointing to create a premium exterior finish. Designed for long-term performance with careful detailing at corners, edges, and transitions for a crisp architectural look. ",
+      "ar": "تصميم واجهة يُبرز الرخام كعنصر معماري رئيسي، بهندسة نظيفة ونِسب متوازنة وفواصل دقيقة لتحقيق تشطيب خارجي راقٍ. صُممت للأداء طويل الأمد مع عناية خاصة بتفاصيل الزوايا والحواف والانتقالات."
+    },
+    "cover": "/marb3.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/marb3.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/marb5.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/marb4.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/marb2.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/marb1.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "renoV",
+    "position": 13,
+    "category": {
+      "value": "Renovation",
+      "label": {
+        "key": "Projects.filters.Renovation",
+        "en": "Renovation",
+        "ar": "تجديد"
+      }
+    },
+    "name": {
+      "key": "Projects.products.renoV.name",
+      "en": "Villa Renovation",
+      "ar": "تجديد فيلا"
+    },
+    "description": {
+      "key": "Projects.products.renoV.description",
+      "en": " Complete villa renovation with upgraded exterior and finishes.",
+      "ar": "تجديد شامل لفيلا مع ترقية الواجهة والتشطيبات."
+    },
+    "details": {
+      "key": "Projects.products.renoV.details",
+      "en": "A full villa renovation focused on upgrading the look and performance of the property through improved finishes, updated exterior elements, and coordinated site execution. Delivered with a practical approach: clear drawings, controlled details, and on-site follow-through to completion. ",
+      "ar": "تجديد شامل لفيلا يهدف إلى رفع مستوى المظهر والأداء عبر تحسين التشطيبات وتجديد العناصر الخارجية بإشراف مباشر. نُفّذ العمل باتباع منهج واضح: رسومات دقيقة، وتفاصيل محكمة، ومتابعة ميدانية مستمرة حتى التسليم."
+    },
+    "cover": "/RenoV5.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/RenoV5.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/RenoV9.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/RenoV11.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/RenoV3.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/RenoV10.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/RenoV8.jpeg"
+      },
+      {
+        "position": 7,
+        "src": "/RenoV4.jpeg"
+      },
+      {
+        "position": 8,
+        "src": "/RenoV7.jpeg"
+      }
+    ]
+  },
+  {
+    "id": "renoV2",
+    "position": 14,
+    "category": {
+      "value": "Renovation",
+      "label": {
+        "key": "Projects.filters.Renovation",
+        "en": "Renovation",
+        "ar": "تجديد"
+      }
+    },
+    "name": {
+      "key": "Projects.products.renoV2.name",
+      "en": "Villa Renovation",
+      "ar": "تجديد فيلا"
+    },
+    "description": {
+      "key": "Projects.products.renoV2.description",
+      "en": "Complete villa renovation with upgraded exterior, interior, and finishes.",
+      "ar": "تجديد شامل لفيلا مع ترقية الخارج والداخل والتشطيبات."
+    },
+    "details": {
+      "key": "Projects.products.renoV2.details",
+      "en": " A second villa renovation entry showcasing additional design and execution work—focused on refined finishing, clean detailing, and cohesive outdoor/exterior improvements. Emphasizes a buildable design approach with strong on-site coordination.",
+      "ar": "مشروع تجديد فيلا يُبرز أعمال تصميم وتنفيذ متكاملة، مع التركيز على تشطيب متقن وتفاصيل دقيقة وتحسينات متناسقة في الواجهات والفراغات الداخلية والخارجية. يُجسّد المشروع منهج التنفيذ المنضبط بإشراف ميداني مباشر."
+    },
+    "cover": "/reno2v1.jpeg",
+    "images": [
+      {
+        "position": 1,
+        "src": "/reno2v1.jpeg"
+      },
+      {
+        "position": 2,
+        "src": "/reno2v7.jpeg"
+      },
+      {
+        "position": 3,
+        "src": "/reno2v5.jpeg"
+      },
+      {
+        "position": 4,
+        "src": "/reno2v6.jpeg"
+      },
+      {
+        "position": 5,
+        "src": "/reno2v4.jpeg"
+      },
+      {
+        "position": 6,
+        "src": "/reno2v3.jpeg"
+      },
+      {
+        "position": 7,
+        "src": "/reno2v2.jpeg"
+      }
+    ]
+  }
+]

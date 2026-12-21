@@ -1,0 +1,230 @@
+{
+  "label": "Legal",
+  "updated": "Last updated",
+  "updatedDate": "21 December 2026",
+  "prevails": "This page is published in Arabic and English. If the two differ, the Arabic text prevails.",
+  "contactTitle": "Contact",
+  "owner": "Mohammed Azzam Ahdab",
+  "docs": {
+    "privacy": {
+      "nav": "Privacy",
+      "title": "Privacy policy",
+      "metaDescription": "What personal data this site collects, why, and your rights under the Saudi Personal Data Protection Law.",
+      "intro": "This policy explains what personal data this site collects, why I collect it, and the rights you have under the Saudi Personal Data Protection Law (PDPL) and its regulations.",
+      "sections": [
+        {
+          "title": "Who I am",
+          "body": [
+            "I am Mohammed Azzam Ahdab, a civil engineer based in Al Nafl, Riyadh, Kingdom of Saudi Arabia. I run this site and I am the controller of the personal data it collects. My contact details are at the end of this page."
+          ]
+        },
+        {
+          "title": "What I collect",
+          "items": [
+            "Contact form: your name, your email address and your message.",
+            "WhatsApp, phone and email: whatever you choose to send me. WhatsApp handles messages under its own privacy policy.",
+            "Visiting the site: the hosting provider records technical data such as your IP address, browser type and the time of each request, to deliver and secure the site."
+          ],
+          "after": [
+            "I do not use analytics, advertising or tracking tools. I do not ask for sensitive data, such as health, religious beliefs or national ID numbers. Please do not include it in your message."
+          ]
+        },
+        {
+          "title": "Why I use it",
+          "items": [
+            "To read and answer your message, and to follow up on a quote, site visit or project you ask about. Legal basis: your consent, which you give when you send the form, and our agreement if we decide to work together.",
+            "To keep the site running and secure. Legal basis: my legitimate interest in a safe, working site.",
+            "To comply with Saudi law when it requires me to keep or disclose data."
+          ],
+          "after": [
+            "I do not sell your data, use it for marketing, or make automated decisions about you."
+          ]
+        },
+        {
+          "title": "Who receives it",
+          "items": [
+            "Resend, Inc. (United States), which delivers contact form messages to my inbox.",
+            "My email provider, which stores the messages I receive.",
+            "The company that hosts this site, which processes the technical data described above.",
+            "Government authorities, only when Saudi law requires it."
+          ],
+          "after": [
+            "These providers process the data only to provide their service to me."
+          ]
+        },
+        {
+          "title": "Transfers outside Saudi Arabia",
+          "body": [
+            "Some of these providers store data outside the Kingdom, including in the United States. I transfer only the minimum data needed to deliver and answer your message, and only to providers that commit to protecting it, in line with the PDPL and the Regulation on Personal Data Transfer outside the Kingdom."
+          ]
+        },
+        {
+          "title": "How long I keep it",
+          "body": [
+            "I keep contact messages only as long as I need them to answer and follow up, and no longer than two years after our last contact, unless a law requires me to keep them longer or they are needed for a legal claim. Hosting logs are kept for the short period the host needs for security. After that, the data is deleted securely."
+          ]
+        },
+        {
+          "title": "How I protect it",
+          "body": [
+            "The site uses an encrypted (HTTPS) connection, only I have access to the messages, and my providers apply their own security controls. If a breach affects your data, I will notify the Saudi Data and AI Authority (SDAIA) and, where it could harm you, I will tell you as well, as the PDPL requires."
+          ]
+        },
+        {
+          "title": "Your rights",
+          "items": [
+            "To be informed how your data is collected and used. This policy does that.",
+            "To access your data and receive a copy in a clear, readable format.",
+            "To have your data corrected, completed or updated.",
+            "To have your data destroyed when it is no longer needed.",
+            "To withdraw your consent at any time. This does not affect processing that took place before."
+          ],
+          "after": [
+            "To use any of these rights, email me. I may ask you to confirm your identity. I will reply within 30 days. In exceptional cases this may be extended by up to 30 more days, and I will tell you why. Using your rights is free."
+          ]
+        },
+        {
+          "title": "Complaints",
+          "body": [
+            "If you think I have mishandled your data, please contact me first so I can fix it. You also have the right to complain to the Saudi Data and AI Authority (SDAIA, sdaia.gov.sa), generally within 90 days of the incident."
+          ]
+        },
+        {
+          "title": "Children",
+          "body": [
+            "This site is meant for adults. I do not knowingly collect personal data from anyone under 18."
+          ]
+        },
+        {
+          "title": "Cookies",
+          "body": [
+            "The site stores one language cookie and one theme setting in your browser. The cookie policy explains both."
+          ]
+        },
+        {
+          "title": "Changes to this policy",
+          "body": [
+            "I may update this policy. The date at the top shows the current version. If a change affects data you have already given me, I will ask for your consent where the law requires it."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "nav": "Terms",
+      "title": "Terms of use",
+      "metaDescription": "The terms that apply when you use this site, governed by the laws of the Kingdom of Saudi Arabia.",
+      "intro": "These terms apply when you use this site. By using it, you accept them. If you do not accept them, please do not use the site.",
+      "sections": [
+        {
+          "title": "Who runs this site",
+          "body": [
+            "Mohammed Azzam Ahdab, civil engineer, Certified Professional Engineer (PE), licence no. 4492011, Al Nafl, Riyadh, Kingdom of Saudi Arabia. Contact details are at the end of this page."
+          ]
+        },
+        {
+          "title": "Information only",
+          "body": [
+            "This site shows my work and the services I offer. Nothing on it is an offer, a quote or engineering advice for your project. Specifications, finishes and lead times are indicative. Only a written quote or contract binds either of us."
+          ]
+        },
+        {
+          "title": "Engineering work",
+          "body": [
+            "Using this site or contacting me through it does not create an engineer and client relationship. Any survey, design, supply or construction work is governed by a separate written agreement and by the applicable Saudi regulations, including the Saudi Building Code."
+          ]
+        },
+        {
+          "title": "Photos and content",
+          "body": [
+            "The photos, text, drawings, the MAZ name and the design of this site belong to me or are used with permission, and are protected by the Saudi Copyright Law. You may view the site and share links to it. You may not copy, download for reuse, modify or use any of it commercially without my written permission.",
+            "Naming a project describes my role in it. It does not mean that the project's owner endorses this site."
+          ]
+        },
+        {
+          "title": "Acceptable use",
+          "body": [
+            "You agree not to:"
+          ],
+          "items": [
+            "Use the site in breach of any law in force in the Kingdom.",
+            "Try to gain unauthorised access to the site or its systems, or scrape, overload or disrupt it.",
+            "Send spam, malicious code, or false, offensive or misleading messages through the contact form.",
+            "Impersonate another person or misrepresent who you are."
+          ],
+          "after": [
+            "Some of these acts are also offences under the Saudi Anti-Cyber Crime Law."
+          ]
+        },
+        {
+          "title": "Links to other services",
+          "body": [
+            "Links to WhatsApp, Google Maps and other services take you to sites I do not control. Their own terms and privacy policies apply, and I am not responsible for their content."
+          ]
+        },
+        {
+          "title": "Availability",
+          "body": [
+            "I try to keep the site accurate and available, but I provide it as it is, without guarantees. I may change, suspend or remove any part of it at any time."
+          ]
+        },
+        {
+          "title": "Liability",
+          "body": [
+            "To the extent permitted by Saudi law, I am not liable for any loss arising from using the site or relying on its content. Nothing in these terms limits any liability that cannot be limited under Saudi law."
+          ]
+        },
+        {
+          "title": "Privacy",
+          "body": [
+            "How I handle personal data is set out in the privacy policy, which forms part of these terms."
+          ]
+        },
+        {
+          "title": "Governing law",
+          "body": [
+            "These terms are governed by the laws of the Kingdom of Saudi Arabia. Any dispute falls under the jurisdiction of the competent courts in Riyadh."
+          ]
+        },
+        {
+          "title": "Changes to these terms",
+          "body": [
+            "I may update these terms. The date at the top shows the current version. Using the site after an update means you accept it."
+          ]
+        }
+      ]
+    },
+    "cookies": {
+      "nav": "Cookies",
+      "title": "Cookie policy",
+      "metaDescription": "The one cookie and one browser setting this site uses, and how to control them.",
+      "intro": "This site stores two small things in your browser. Neither one tracks you, and neither is used for advertising or analytics.",
+      "sections": [
+        {
+          "title": "What is stored",
+          "items": [
+            "NEXT_LOCALE (cookie): remembers the language you chose, Arabic or English. It is deleted when you close your browser.",
+            "maz-theme (local storage): remembers light or dark mode if you pick one. It stays until you clear your browser data."
+          ]
+        },
+        {
+          "title": "Why there is no consent banner",
+          "body": [
+            "Both are needed to show the site the way you asked. They hold no information about who you are and are never shared. If I ever add analytics or other optional cookies, I will ask for your consent first."
+          ]
+        },
+        {
+          "title": "Other services",
+          "body": [
+            "The site's fonts are served from this site, so no font service receives your visit. Links to WhatsApp and Google Maps take you to those services, which set their own cookies under their own policies."
+          ]
+        },
+        {
+          "title": "Your control",
+          "body": [
+            "You can block or delete cookies and local storage in your browser settings. The site still works. It will just forget your language and theme."
+          ]
+        }
+      ]
+    }
+  }
+}

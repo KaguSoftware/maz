@@ -1,0 +1,45 @@
+{
+  "metaTitle": "About",
+  "metaDescription": "Mohammed Azzam Ahdab, civil engineer in Riyadh. Certified Professional Engineer (PE), Lic. #4492011. 35+ years on site.",
+  "name": "Mohammed Azzam Ahdab",
+  "title": "Civil Engineer",
+  "licence": "Certified Professional Engineer (PE), Lic. #4492011",
+  "bio": "I have spent more than 35 years on site, between civil engineering and the craft of building. I don't just hand off drawings. I survey the site myself, draw the CAD, source the stone and manage the build until it is finished. One person, accountable from the first measurement to the last stone.",
+  "factsTitle": "Facts",
+  "facts": {
+    "years": {
+      "big": "35+ years",
+      "small": "on site"
+    },
+    "licence": {
+      "big": "Licensed PE",
+      "small": "Lic. #4492011"
+    },
+    "projects": {
+      "big": "14 projects",
+      "small": "five trades"
+    },
+    "base": {
+      "big": "Riyadh",
+      "small": "Al Nafl"
+    }
+  },
+  "tradesTitle": "Trades",
+  "principlesTitle": "How I work",
+  "principles": {
+    "involvement": {
+      "title": "Direct involvement",
+      "line": "I measure, draw and manage the site myself."
+    },
+    "accuracy": {
+      "title": "Accuracy",
+      "line": "Scope and requirements confirmed before work starts."
+    },
+    "sustainability": {
+      "title": "Sustainability",
+      "line": "Less material waste, less maintenance."
+    }
+  },
+  "contactTitle": "Contact",
+  "portraitAlt": "Mohammed Azzam Ahdab on a building site in a white hard hat and high-visibility vest, holding rolled drawings"
+}

@@ -1,0 +1,1390 @@
+{
+  "home": {
+    "hero": {
+      "INDEX_HERO_CONTENT": {
+        "title": {
+          "key": "Hero.title",
+          "en": "Precision Engineering with a Personal Touch",
+          "ar": "هندسة دقيقة بلمسة شخصية"
+        },
+        "footer": {
+          "key": "Hero.footer",
+          "en": "Featured: King Faisal University (Al-Hofuf) Design • Supply • Installation",
+          "ar": " جامعة الملك فيصل (الهفوف) • تصميم • توريد • تركيب"
+        },
+        "button": [
+          {
+            "label": {
+              "key": "Hero.viewPortfolio",
+              "en": "View Portfolio",
+              "ar": "عرض الأعمال"
+            },
+            "href": "/projects"
+          },
+          {
+            "label": {
+              "key": "Hero.contactMe",
+              "en": "Contact Me",
+              "ar": "تواصل معي"
+            },
+            "href": "/contact"
+          }
+        ],
+        "image": {
+          "src": "/herobg.webp",
+          "alt": "Hero BG"
+        }
+      }
+    },
+    "services": {
+      "BOXCONTENT": [
+        {
+          "title": {
+            "key": "Services.residential.title",
+            "en": "Renovation",
+            "ar": "التجديد"
+          },
+          "description": {
+            "key": "Services.residential.desc",
+            "en": "Luxury property construction and renovation services.",
+            "ar": "تنفيذ وتجديد عقارات فاخرة بمعايير عالية."
+          },
+          "image": {
+            "src": "/3.jpeg",
+            "alt": "Hardscape design"
+          },
+          "icon": {
+            "icon": "House"
+          }
+        },
+        {
+          "title": {
+            "key": "Services.hardscape.title",
+            "en": "Hardscape",
+            "ar": "الهاردسكيب"
+          },
+          "description": {
+            "key": "Services.hardscape.desc",
+            "en": "Professional hardscaping solutions for durable and aesthetic outdoor spaces.",
+            "ar": "حلول هاردسكيب احترافية لمساحات خارجية متينة وجذّابة."
+          },
+          "image": {
+            "src": "/IMG_0064.webp",
+            "alt": "Villa project"
+          },
+          "icon": {
+            "icon": "HotelIcon"
+          }
+        },
+        {
+          "title": {
+            "key": "Services.facades.title",
+            "en": "Facades",
+            "ar": "الواجهات"
+          },
+          "description": {
+            "key": "Services.facades.desc",
+            "en": "Modern and classic facade designs to elevate building aesthetics.",
+            "ar": "تصاميم واجهات حديثة وكلاسيكية لرفع جماليات المبنى."
+          },
+          "image": {
+            "src": "/SQ1.jpeg",
+            "alt": "Facade detail"
+          },
+          "icon": {
+            "icon": "BrickWall"
+          }
+        },
+        {
+          "title": {
+            "key": "Services.rockworks.title",
+            "en": "Finishing and Decor",
+            "ar": "التشطيب والديكور"
+          },
+          "description": {
+            "key": "Services.rockworks.desc",
+            "en": "Premium finishing, décor coordination, and material specifications.",
+            "ar": "تشطيب راقٍ، تنسيق ديكور، وتحديد مواصفات المواد بدقة."
+          },
+          "image": {
+            "src": "/IMG_2889.JPG",
+            "alt": "Rock work"
+          },
+          "icon": {
+            "icon": "Hammer"
+          }
+        }
+      ],
+      "HEADERCONTENT": {
+        "title": {
+          "key": "Services.title",
+          "en": "Services",
+          "ar": "الخدمات"
+        },
+        "description": {
+          "key": "Services.description",
+          "en": "Comprehensive design and construction services tailored to your needs.",
+          "ar": "خدمات تصميم وتنفيذ شاملة ومصممة خصيصاً لتناسب احتياجاتك."
+        }
+      }
+    },
+    "expertise": {
+      "BUTTONS": {
+        "linkButton": {
+          "href": "/"
+        }
+      },
+      "HEADERCONTENT": {
+        "title": {
+          "text": {
+            "key": "Expertise.headerBadge",
+            "en": "Dual Expertise",
+            "ar": "خبرة مزدوجة"
+          },
+          "icon": {
+            "icon": "BadgeCheckIcon"
+          }
+        },
+        "header": {
+          "key": "Expertise.title",
+          "en": "Straight to construction",
+          "ar": "من التصميم إلى التنفيذ مباشرة"
+        },
+        "desc": {
+          "key": "Expertise.description",
+          "en": "I produce the materials. This ensure strict quality control from raw stones to the final polish in your property while also ensuring the most competitive prices on the market",
+          "ar": "أقوم بتصنيع المواد بنفسي. هذا يضمن رقابة صارمة على الجودة من الحجر الخام حتى التلميع النهائي في مشروعك، مع أسعار تنافسية جداً في السوق."
+        }
+      },
+      "IMAGECONTENT": {
+        "photo": {
+          "src": "/29s.webp",
+          "alt": "image"
+        }
+      },
+      "LISTCONTENT": [
+        {
+          "icon": {
+            "icon": "CheckCircle2"
+          },
+          "text": {
+            "key": "Expertise.list.item1",
+            "en": "Direct sourcing of Natural Rock, Granite, Basalt, Marble and Limestone",
+            "ar": "توريد مباشر للصخر الطبيعي والجرانيت والبازلت والرخام والحجر الجيري"
+          }
+        },
+        {
+          "icon": {
+            "icon": "CheckCircle2"
+          },
+          "text": {
+            "key": "Expertise.list.item2",
+            "en": "Custom cutting and finishing facility",
+            "ar": "منشأة قصّ وتشطيب حسب الطلب"
+          }
+        },
+        {
+          "icon": {
+            "icon": "CheckCircle2"
+          },
+          "text": {
+            "key": "Expertise.list.item3",
+            "en": "In-house structural engineering team",
+            "ar": "فريق هندسة إنشائية داخلي"
+          }
+        }
+      ]
+    },
+    "masterpiece": {
+      "HEADERCONTENT": {
+        "header": {
+          "key": "MasterPiece.title",
+          "en": "My Masterpieces",
+          "ar": "أبرز أعمالي"
+        },
+        "desc": {
+          "key": "MasterPiece.description",
+          "en": "Explore my top pick projects",
+          "ar": "استكشف أبرز المشاريع المختارة في الفلل الخاصة والواجهات"
+        },
+        "linkFull": {
+          "href": "/projects",
+          "text": {
+            "key": "MasterPiece.viewPortfolio",
+            "en": "View My Portfolio ",
+            "ar": "عرض معرض الأعمال"
+          }
+        }
+      },
+      "PHOTOSIMAGES": [
+        {
+          "photo": {
+            "src": "/VillaFront.webp",
+            "alt": "1st"
+          },
+          "tag": {
+            "text": {
+              "key": "MasterPiece.tags.private",
+              "en": "Private property",
+              "ar": "ملكية خاصة"
+            }
+          },
+          "location": {
+            "text": {
+              "key": "MasterPiece.locations.riyadh",
+              "en": "Riyadh",
+              "ar": "الرياض"
+            },
+            "icon": {
+              "icon": "MapPin"
+            }
+          },
+          "text": {
+            "key": "MasterPiece.projects.p1",
+            "en": "Private villa renovation",
+            "ar": "تجديد فيلا خاصة"
+          },
+          "href": "/projects/renoV2"
+        },
+        {
+          "photo": {
+            "src": "/hs5.jpeg",
+            "alt": "2nd"
+          },
+          "tag": {
+            "text": {
+              "key": "MasterPiece.tags.design",
+              "en": "Design & Hardscape",
+              "ar": "تصميم وهاردسكيب"
+            }
+          },
+          "location": {
+            "text": {
+              "key": "MasterPiece.locations.riyadh",
+              "en": "Riyadh",
+              "ar": "الرياض"
+            },
+            "icon": {
+              "icon": "MapPin"
+            }
+          },
+          "text": {
+            "key": "MasterPiece.projects.p2",
+            "en": "Limestone Hardscape",
+            "ar": "هاردسكيب الحجر الجيري"
+          },
+          "href": "/projects/Lime"
+        },
+        {
+          "photo": {
+            "src": "/IMG_0064.webp",
+            "alt": "3rd"
+          },
+          "tag": {
+            "text": {
+              "key": "MasterPiece.tags.design",
+              "en": "Design & Hardscape",
+              "ar": "تصميم وهاردسكيب"
+            }
+          },
+          "location": {
+            "text": {
+              "key": "MasterPiece.locations.riyadh",
+              "en": "Riyadh",
+              "ar": "الرياض"
+            },
+            "icon": {
+              "icon": "MapPin"
+            }
+          },
+          "text": {
+            "key": "MasterPiece.projects.p3",
+            "en": "TV Tower Plaza",
+            "ar": "ساحة برج التلفزيون"
+          },
+          "href": "/projects/TTP"
+        },
+        {
+          "photo": {
+            "src": "/23-1.webp",
+            "alt": "4th"
+          },
+          "tag": {
+            "text": {
+              "key": "MasterPiece.tags.design",
+              "en": "Design & Hardscape",
+              "ar": "تصميم وهاردسكيب"
+            }
+          },
+          "location": {
+            "text": {
+              "key": "MasterPiece.locations.hufuf",
+              "en": "AL-HOFUF",
+              "ar": "الهفوف"
+            },
+            "icon": {
+              "icon": "MapPin"
+            }
+          },
+          "text": {
+            "key": "MasterPiece.projects.p4",
+            "en": "King Faisal university",
+            "ar": "جامعة الملك فيصل"
+          },
+          "href": "/projects/KFU"
+        }
+      ]
+    },
+    "redirect": {
+      "REDIRECTCONTENT": [
+        {
+          "title": {
+            "key": "RedirectComp.title.L",
+            "en": "About me",
+            "ar": "عنّي"
+          },
+          "description": {
+            "key": "RedirectComp.description.L",
+            "en": "Mohammed Azzam Ahdab, Civil Engineer based in Riyadh with 35+ years of hands-on experience.",
+            "ar": "محمد عزّام أحدب، مهندس مدني مقيم في الرياض بخبرة عملية تزيد عن 35 عاماً."
+          },
+          "buttontext": {
+            "key": "RedirectComp.buttonText.L",
+            "en": "Learn more about me",
+            "ar": "اعرف المزيد"
+          },
+          "image": {
+            "src": "/babaimageindex.png",
+            "alt": "baba index page"
+          },
+          "href": "/aboutme"
+        },
+        {
+          "title": {
+            "key": "RedirectComp.title.R",
+            "en": "What I deliver",
+            "ar": "ماذا أقدّم"
+          },
+          "description": {
+            "key": "RedirectComp.description.R",
+            "en": "I provide practical and reliable civil engineering solutions for Facades, hardscape, renovations, and finishing—from design to site execution.",
+            "ar": "أقدّم حلولاً عملية وموثوقة في الواجهات والهاردسكيب والتجديدات والتشطيبات—من التصميم حتى التنفيذ في الموقع."
+          },
+          "buttontext": {
+            "key": "RedirectComp.buttonText.R",
+            "en": "View Projects",
+            "ar": "عرض المشاريع"
+          },
+          "image": {
+            "src": "/reno2v5.jpeg",
+            "alt": "villa interior image"
+          },
+          "slides": [
+            {
+              "src": "/COCA_024.webp",
+              "alt": "photo 1"
+            },
+            {
+              "src": "/23-1.jpg",
+              "alt": "photo 2"
+            },
+            {
+              "src": "/IMG_0064.webp",
+              "alt": "photo 3"
+            },
+            {
+              "src": "/Vrock3.2.jpeg",
+              "alt": "photo 4"
+            },
+            {
+              "src": "/SQ1.jpeg",
+              "alt": "photo 5"
+            },
+            {
+              "src": "/2v7.jpeg",
+              "alt": "photo 6"
+            },
+            {
+              "src": "/RF1.jpeg",
+              "alt": "photo 7"
+            },
+            {
+              "src": "/F1.JPG",
+              "alt": "photo 8"
+            },
+            {
+              "src": "/hs2.jpeg",
+              "alt": "photo 9"
+            },
+            {
+              "src": "/marb3.jpeg",
+              "alt": "photo 10"
+            },
+            {
+              "src": "/RenoV9.jpeg",
+              "alt": "photo 11"
+            },
+            {
+              "src": "/reno2v7.jpeg",
+              "alt": "photo 12"
+            },
+            {
+              "src": "/BY7.jpeg",
+              "alt": "photo 13"
+            }
+          ],
+          "href": "/projects"
+        }
+      ]
+    },
+    "homePageStrings": {
+      "title": {
+        "key": "HomePage.title",
+        "en": "MAZ",
+        "ar": "MAZ"
+      }
+    }
+  },
+  "about": {
+    "hero": {
+      "HERO_CONTENT": {
+        "header": {
+          "key": "AboutUs.Hero.header",
+          "en": "Building Vision into Reality",
+          "ar": "تحويل الرؤية إلى واقع"
+        },
+        "subheader": {
+          "key": "AboutUs.Hero.subheader",
+          "en": "A specialized one-person portfolio focusing on renovations, facade works, and stone finishing. I personally oversee every detail, from the initial survey to the final design.",
+          "ar": "ملف أعمال لشخص واحد يركّز على التجديدات وأعمال الواجهات وتشطيب الأحجار. أشرف شخصياً على كل التفاصيل، من الرفع المساحي الأول حتى التصميم النهائي."
+        },
+        "image": {
+          "src": "/IMG_2903.JPG",
+          "alt": "Renovation site background"
+        },
+        "buttons": [
+          {
+            "label": {
+              "key": "AboutUs.Hero.buttons.viewWork",
+              "en": "View My Work",
+              "ar": "عرض أعمالي"
+            },
+            "href": "/projects"
+          },
+          {
+            "label": {
+              "key": "AboutUs.Hero.buttons.contactMe",
+              "en": "Contact Me",
+              "ar": "تواصل معي"
+            },
+            "href": "/contact"
+          }
+        ]
+      }
+    },
+    "profile": {
+      "PROFILE_TEXT": {
+        "name": {
+          "key": "AboutUs.Profile.name",
+          "en": "Mohammed-Azzam Ahdab",
+          "ar": "محمد عزّام أحدب"
+        },
+        "title": {
+          "key": "AboutUs.Profile.title",
+          "en": "Civil Engineer",
+          "ar": "مهندس مدني"
+        },
+        "bio": {
+          "key": "AboutUs.Profile.bio",
+          "en": "With over 35 years of hands-on experience, I bridge the gap between technical civil engineering and on-site craftsmanship. My approach is unique because I am involved in every step. I don't just hand off blueprints; I measure the site myself, create the CAD drawings, source the stone and materials, and oversee the project management until completion.",
+          "ar": "بخبرة عملية تتجاوز 35 عاماً، أوفّق بين الهندسة المدنية التقنية والحِرفية في الموقع. نهجي مختلف لأنني حاضر في كل خطوة. لا أكتفي بتسليم المخططات؛ بل أقيس الموقع بنفسي، وأُعد رسومات CAD، وأتورّد الحجر والمواد، وأتابع إدارة المشروع حتى اكتماله."
+        },
+        "skillsHeader": {
+          "key": "AboutUs.Profile.skillsHeader",
+          "en": "Technical Proficiency",
+          "ar": "الكفاءة التقنية"
+        },
+        "certification": {
+          "title": {
+            "key": "AboutUs.Profile.certification.title",
+            "en": "Certified Professional Engineer (PE)",
+            "ar": "مهندس محترف معتمد (PE)"
+          },
+          "details": {
+            "key": "AboutUs.Profile.certification.details",
+            "en": "Lic. #4492011 • Specialized in Facades & Hardscape",
+            "ar": "رخصة رقم 4492011 • تخصص: الواجهات والهاردسكيب"
+          }
+        }
+      },
+      "SKILLS_DATA": [
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.autocad",
+            "en": "AutoCAD & Design",
+            "ar": "أوتوكاد والتصميم"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "Ruler"
+          }
+        },
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.renovation",
+            "en": "Renovation Planning",
+            "ar": "تخطيط التجديد"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "HardHat"
+          }
+        },
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.management",
+            "en": "Solo Project Management",
+            "ar": "إدارة المشروع بشكل فردي"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "ClipboardList"
+          }
+        },
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.facades",
+            "en": "Facade & Exterior Design",
+            "ar": "تصميم الواجهات والخارجيات"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "Landmark"
+          }
+        },
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.hardscape",
+            "en": "Hardscape Design & Detailing",
+            "ar": "تصميم وتفاصيل الهاردسكيب"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "Route"
+          }
+        },
+        {
+          "label": {
+            "key": "AboutUs.Profile.skills.decor",
+            "en": "Finishing & Décor Design Coordination",
+            "ar": "تنسيق تصميم التشطيب والديكور"
+          },
+          "level": {
+            "key": "AboutUs.Profile.levels.expert",
+            "en": "Expert",
+            "ar": "خبير"
+          },
+          "icon": {
+            "icon": "Paintbrush"
+          }
+        }
+      ],
+      "photo": "/myBaba.PNG"
+    },
+    "philosophy": {
+      "PHILOSOPHY_DATA": [
+        {
+          "icon": {
+            "icon": "LightbulbIcon"
+          },
+          "header": {
+            "key": "AboutUs.Philosophy.items.involvement.header",
+            "en": "Direct Involvement",
+            "ar": "إشراف مباشر"
+          },
+          "description": {
+            "key": "AboutUs.Philosophy.items.involvement.description",
+            "en": "I don't outsource critical thinking. I perform the measuring, I draw the plans, and I manage the site personally.",
+            "ar": "لا أُفوّض التفكير الحاسم. أنا من يقوم بالقياس، وأنا من يرسم المخططات، وأنا من يدير الموقع شخصياً."
+          }
+        },
+        {
+          "icon": {
+            "icon": "Target"
+          },
+          "header": {
+            "key": "AboutUs.Philosophy.items.accuracy.header",
+            "en": "Accuracy",
+            "ar": "الدقة"
+          },
+          "description": {
+            "key": "AboutUs.Philosophy.items.accuracy.description",
+            "en": "I ensure every output aligns with the client's requests by confirming scope, requirements, and success criteria.",
+            "ar": "أضمن أن كل مخرج يطابق طلبات العميل عبر تأكيد النطاق والمتطلبات ومعايير النجاح."
+          }
+        },
+        {
+          "icon": {
+            "icon": "BrickWallShieldIcon"
+          },
+          "header": {
+            "key": "AboutUs.Philosophy.items.sustainability.header",
+            "en": "Sustainability",
+            "ar": "الاستدامة"
+          },
+          "description": {
+            "key": "AboutUs.Philosophy.items.sustainability.description",
+            "en": "I integrate sustainability considerations to reduce material waste and long-term maintenance needs.",
+            "ar": "أدمج اعتبارات الاستدامة لتقليل هدر المواد وتقليل احتياجات الصيانة على المدى الطويل."
+          }
+        }
+      ],
+      "PHY_DATA": {
+        "header": {
+          "key": "AboutUs.Philosophy.header",
+          "en": "My Philosophy",
+          "ar": "رؤيتي"
+        },
+        "desc": {
+          "key": "AboutUs.Philosophy.desc",
+          "en": "I am driven by a personal commitment to safety, quality, and accountability. When you hire me, you get my full attention on every beam designed and every stone laid.",
+          "ar": "ألتزم شخصياً بالسلامة والجودة والمسؤولية. عندما تتعاقد معي، تحصل على اهتمامي الكامل بكل عنصر إنشائي يتم تصميمه وكل حجر يتم تركيبه."
+        }
+      }
+    }
+  },
+  "contact": {
+    "CAROUSELCONTENT": {
+      "image": {
+        "src": "/BY4.jpeg",
+        "alt": "Contact Background"
+      }
+    },
+    "FORMCONTENT": {
+      "title": {
+        "key": "Contact.Form.title",
+        "en": "Send a Message",
+        "ar": "أرسل رسالة"
+      },
+      "buttonText": {
+        "key": "Contact.Form.buttonText",
+        "en": "Submit Request",
+        "ar": "إرسال الطلب"
+      },
+      "fields": [
+        {
+          "label": {
+            "key": "Contact.Form.fields.fullName.label",
+            "en": "Full Name",
+            "ar": "الاسم الكامل"
+          },
+          "name": "fullName",
+          "placeholder": {
+            "key": "Contact.Form.fields.fullName.placeholder",
+            "en": "Enter your name",
+            "ar": "أدخل اسمك"
+          },
+          "type": "text"
+        },
+        {
+          "label": {
+            "key": "Contact.Form.fields.email.label",
+            "en": "Email Address",
+            "ar": "البريد الإلكتروني"
+          },
+          "name": "email",
+          "placeholder": {
+            "key": "Contact.Form.fields.email.placeholder",
+            "en": "name@example.com",
+            "ar": "name@example.com"
+          },
+          "type": "email"
+        },
+        {
+          "label": {
+            "key": "Contact.Form.fields.message.label",
+            "en": "Message",
+            "ar": "الرسالة"
+          },
+          "name": "message",
+          "placeholder": {
+            "key": "Contact.Form.fields.message.placeholder",
+            "en": "How can we help you?",
+            "ar": "كيف يمكنني مساعدتك؟"
+          },
+          "type": "textarea"
+        }
+      ]
+    },
+    "GRIDCONTENT": [
+      {
+        "title": {
+          "key": "Contact.Grid.Location.title",
+          "en": "Location",
+          "ar": "الموقع"
+        },
+        "desc": {
+          "key": "Contact.Grid.Location.desc",
+          "en": "Riyadh/alnafl",
+          "ar": "الرياض/النفل"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Social.title",
+          "en": "Social Media",
+          "ar": "وسائل التواصل"
+        },
+        "desc": {
+          "key": "Contact.Grid.Social.desc",
+          "en": "@azzamahdab",
+          "ar": "@azzamahdab"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Email.title",
+          "en": "Email",
+          "ar": "البريد الإلكتروني"
+        },
+        "desc": {
+          "key": "Contact.Grid.Email.desc",
+          "en": "mohazzama@gmail.com",
+          "ar": "mohazzama@gmail.com"
+        }
+      },
+      {
+        "title": {
+          "key": "Contact.Grid.Contact.title",
+          "en": "Contact",
+          "ar": "الهاتف"
+        },
+        "desc": {
+          "key": "Contact.Grid.Contact.desc",
+          "en": "+966 504 413 053",
+          "ar": "+966 504 413 053"
+        }
+      }
+    ],
+    "HEADERCONTENT": {
+      "title": {
+        "key": "Contact.Header.title",
+        "en": "Get in Touch",
+        "ar": "تواصل معي"
+      },
+      "desc": {
+        "key": "Contact.Header.desc",
+        "en": "We respond within 24 hours to all inquiries.",
+        "ar": "أرد خلال 24 ساعة على جميع الاستفسارات."
+      }
+    }
+  },
+  "materialManufacturing": {
+    "kemalOriginal": {
+      "LeftLowCards_DATA": [
+        {
+          "icon": {
+            "icon": "Scissors"
+          },
+          "title": {
+            "key": "KemalOriginal.LeftLowCards.advanced.title",
+            "en": "Advanced Cutting",
+            "ar": "قصّ متقدم"
+          },
+          "desc": {
+            "key": "KemalOriginal.LeftLowCards.advanced.desc",
+            "en": "Utilizing CNC saws for complex geometries and ultra-precise finishing down to the millimeter.",
+            "ar": "استخدام مناشير CNC خماسية المحاور لأشكال معقدة وتشطيب فائق الدقة حتى مستوى المليمتر."
+          }
+        },
+        {
+          "icon": {
+            "icon": "Check"
+          },
+          "title": {
+            "key": "KemalOriginal.LeftLowCards.quality.title",
+            "en": "Quality Control",
+            "ar": "مراقبة الجودة"
+          },
+          "desc": {
+            "key": "KemalOriginal.LeftLowCards.quality.desc",
+            "en": "Every piece is hand-inspected by me for micro-fractures, color consistency, and structural integrity.",
+            "ar": "أقوم بفحص كل قطعة يدوياً للتحقق من الشقوق الدقيقة وتناسق الألوان والسلامة الإنشائية."
+          }
+        }
+      ],
+      "RightImages_LeftCol": [
+        {
+          "Image": {
+            "alt": "Stone Texture",
+            "src": "/2s.webp",
+            "height": 400,
+            "width": 400
+          }
+        },
+        {
+          "Image": {
+            "alt": "Stone Detail",
+            "src": "/27s.webp",
+            "height": 300,
+            "width": 400
+          }
+        }
+      ],
+      "RightImages_RightCol": [
+        {
+          "Image": {
+            "alt": "Building Facade",
+            "src": "/9s.webp",
+            "height": 300,
+            "width": 400
+          }
+        },
+        {
+          "Image": {
+            "alt": "Limestone Hardscape",
+            "src": "/28s.webp",
+            "height": 400,
+            "width": 400
+          }
+        }
+      ],
+      "TextPart_DATA": {
+        "icon": {
+          "icon": "Diamond"
+        },
+        "iconTitle": {
+          "key": "KemalOriginal.TextPart.iconTitle",
+          "en": "Direct Manufacturer",
+          "ar": "مصنِّع مباشر"
+        },
+        "header": {
+          "key": "KemalOriginal.TextPart.header",
+          "en": "Our Stone Factory: Where Raw Earth Becomes Art",
+          "ar": "مصنع الحجر: حيث تتحول الأرض الخام إلى فن"
+        },
+        "desc": {
+          "key": "KemalOriginal.TextPart.desc",
+          "en": "Located just outside the city, my personal stone processing facility bridges the gap between raw extraction and architectural mastery. We don't just source materials; we craft them. By controlling the entire production line, I ensure every slab, block, and tile meets the rigorous standards of both structural engineering and aesthetic design.",
+          "ar": "يقع مرفق معالجة الأحجار الخاص بي خارج المدينة مباشرة، ويجسر الفجوة بين الاستخراج الخام والبراعة المعمارية. نحن لا نكتفي بتوريد المواد؛ بل نصنعها. من خلال التحكم في خط الإنتاج بالكامل، أضمن أن كل لوح وكتلة وبلاطة تلبي المعايير الصارمة للهندسة الإنشائية والتصميم الجمالي."
+        }
+      }
+    },
+    "capabilities": {
+      "MANUFACTURING_CONTENT": {
+        "eyebrow": {
+          "key": "Capabilities.eyebrow",
+          "en": "Capabilities",
+          "ar": "الإمكانيات"
+        },
+        "title": {
+          "key": "Capabilities.title",
+          "en": "Built for Precision. Finished for Architecture.",
+          "ar": "صُنعت بدقة. شُطبت لتلائم العمارة."
+        },
+        "subtitle": {
+          "key": "Capabilities.subtitle",
+          "en": "From raw blocks to final installation-ready pieces — cutting, finishing, and quality control are handled in-house to keep every detail consistent.",
+          "ar": "من الكتل الخام إلى قطع جاهزة للتركيب — نقوم بالقص والتشطيب ومراقبة الجودة داخلياً لضمان توحيد التفاصيل."
+        },
+        "capabilities": [
+          {
+            "id": 1,
+            "translationKey": {
+              "key": "Capabilities.colA.items.1",
+              "en": "Slabs, tiles, and blocks tailored to project requirements",
+              "ar": "ألوح، وبلاط، وكتل مصممة حسب متطلبات المشروع"
+            }
+          },
+          {
+            "id": 2,
+            "translationKey": {
+              "key": "Capabilities.colA.items.2",
+              "en": "Custom dimensions for façades, paving, walls, and landscaping",
+              "ar": "أبعاد مخصصة للواجهات، والأرصفة، والجدران، والمناظر الطبيعية"
+            }
+          },
+          {
+            "id": 3,
+            "translationKey": {
+              "key": "Capabilities.colA.items.3",
+              "en": "Edge profiling & detailing for clean joins and premium finishes",
+              "ar": "تشكيل الحواف والتفاصيل لضمان فواصل نظيفة وتشطيب راقٍ"
+            }
+          },
+          {
+            "id": 4,
+            "translationKey": {
+              "key": "Capabilities.colA.items.4",
+              "en": "Surface finishes to match the look and performance your project needs",
+              "ar": "تشطيبات سطحية تتناسب مع المظهر والأداء المطلوب لمشروعك"
+            }
+          },
+          {
+            "id": 5,
+            "translationKey": {
+              "key": "Capabilities.colA.items.5",
+              "en": "CNC cutting for complex geometry and repeatable accuracy",
+              "ar": "قص CNC للأشكال الهندسية المعقدة وبدقة متكررة"
+            }
+          },
+          {
+            "id": 6,
+            "translationKey": {
+              "key": "Capabilities.colA.items.6",
+              "en": "Batch consistency with controlled selection and sorting",
+              "ar": "تجانس الدفعات من خلال الفرز والاختيار الدقيق"
+            }
+          },
+          {
+            "id": 7,
+            "translationKey": {
+              "key": "Capabilities.colA.items.7",
+              "en": "Cut to size on request — every piece processed to your exact dimensions",
+              "ar": "قصّ حسب الطلب — كل قطعة تُقصّ وفق أبعادك المحددة بدقة"
+            }
+          }
+        ],
+        "useCasesTitle": {
+          "key": "Capabilities.colA.useCasesTitle",
+          "en": "Typical use cases",
+          "ar": "استخدامات شائعة"
+        },
+        "useCases": [
+          {
+            "id": 1,
+            "translationKey": {
+              "key": "Capabilities.colA.useCases.1",
+              "en": "Exterior cladding & architectural façades",
+              "ar": "تكسية خارجية وواجهات معمارية"
+            }
+          },
+          {
+            "id": 2,
+            "translationKey": {
+              "key": "Capabilities.colA.useCases.2",
+              "en": "Pathways, courtyards, and driveways",
+              "ar": "ممرات، وساحات، ومداخل سيارات"
+            }
+          },
+          {
+            "id": 3,
+            "translationKey": {
+              "key": "Capabilities.colA.useCases.3",
+              "en": "Retaining walls and landscape elements",
+              "ar": "جدران استنادية وعناصر تنسيق حدائق"
+            }
+          },
+          {
+            "id": 4,
+            "translationKey": {
+              "key": "Capabilities.colA.useCases.4",
+              "en": "Feature walls, signage, and custom pieces",
+              "ar": "جدران ديكورية، لوحات، وقطع مخصصة"
+            }
+          }
+        ],
+        "specsTitle": {
+          "key": "Capabilities.specs.title",
+          "en": "Quick Specs",
+          "ar": "مواصفات سريعة"
+        },
+        "specs": [
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.maxSize",
+              "en": "Max piece size:",
+              "ar": "أقصى حجم للقطعة:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.maxSize",
+              "en": "Custom (Contact us)",
+              "ar": "حسب الطلب"
+            }
+          },
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.thickness",
+              "en": "Thickness range:",
+              "ar": "نطاق السماكة:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.thickness",
+              "en": "2cm - 10cm+",
+              "ar": "٢ سم - ١٠ سم+"
+            }
+          },
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.tolerance",
+              "en": "Cutting tolerance:",
+              "ar": "تفاوت القص:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.tolerance",
+              "en": "+/- 1mm",
+              "ar": "+/- ١ ملم"
+            }
+          },
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.finish",
+              "en": "Finish options:",
+              "ar": "خيارات التشطيب:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.finish",
+              "en": "Honed, Polished, Bush-hammered",
+              "ar": "مجلّي، لامع، بوش هامر"
+            }
+          },
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.leadTime",
+              "en": "Typical lead time:",
+              "ar": "مدة التوريد:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.leadTime",
+              "en": "2-4 Weeks",
+              "ar": "٢-٤ أسابيع"
+            }
+          },
+          {
+            "labelKey": {
+              "key": "Capabilities.specs.labels.delivery",
+              "en": "Delivery / pickup:",
+              "ar": "التوصيل / الاستلام:"
+            },
+            "valueKey": {
+              "key": "Capabilities.specs.values.delivery",
+              "en": "Ex-Works / Delivered",
+              "ar": "من المصنع / توصيل للموقع"
+            }
+          }
+        ],
+        "specNote": {
+          "key": "Capabilities.specs.note",
+          "en": "Specs vary by material and project scope — share your drawings for an exact confirmation.",
+          "ar": "تختلف المواصفات حسب المادة ونطاق المشروع — شاركنا مخططاتك لتأكيد دقيق."
+        },
+        "cta": {
+          "title": {
+            "key": "Capabilities.cta.title",
+            "en": "Ready to quote your next order?",
+            "ar": "جاهز لطلب عرض سعر؟"
+          },
+          "text": {
+            "key": "Capabilities.cta.text",
+            "en": "Send dimensions, finish, quantity, and timeline — you’ll get a clear lead time and a straightforward quote.",
+            "ar": "أرسل الأبعاد، والتشطيب، والكمية، والجدول الزمني — وستحصل على موعد توريد واضح وعرض سعر مباشر."
+          },
+          "primaryBtn": {
+            "key": "Capabilities.cta.primaryBtn",
+            "en": "Request a Quote",
+            "ar": "اطلب عرض سعر"
+          },
+          "secondaryBtn": {
+            "key": "Capabilities.cta.secondaryBtn",
+            "en": "Book a Factory Visit",
+            "ar": "حجز زيارة للمصنع"
+          },
+          "whatsapp": {
+            "key": "Capabilities.cta.whatsapp",
+            "en": "Prefer WhatsApp? Send your drawings and photos — we’ll confirm feasibility and recommend the best finish.",
+            "ar": "تفضل الواتساب؟ أرسل مخططاتك وصورك — سنؤكد إمكانية التنفيذ ونقترح التشطيب الأفضل."
+          }
+        },
+        "trust": [
+          {
+            "id": 1,
+            "titleKey": {
+              "key": "Capabilities.trust.1.title",
+              "en": "Direct Manufacturer",
+              "ar": "مصنِّع مباشر"
+            },
+            "descKey": {
+              "key": "Capabilities.trust.1.desc",
+              "en": "In-house production for consistent results.",
+              "ar": "إنتاج داخلي لنتائج متسقة."
+            }
+          },
+          {
+            "id": 2,
+            "titleKey": {
+              "key": "Capabilities.trust.2.title",
+              "en": "Quality-Controlled",
+              "ar": "مراقبة الجودة"
+            },
+            "descKey": {
+              "key": "Capabilities.trust.2.desc",
+              "en": "Every piece checked for cracks, color, and integrity.",
+              "ar": "فحص كل قطعة للتأكد من خلوها من الشقوق وتناسق الألوان."
+            }
+          },
+          {
+            "id": 3,
+            "titleKey": {
+              "key": "Capabilities.trust.3.title",
+              "en": "On-Time Delivery",
+              "ar": "تسليم في الموعد"
+            },
+            "descKey": {
+              "key": "Capabilities.trust.3.desc",
+              "en": "Clear timelines from quote to dispatch.",
+              "ar": "جداول زمنية واضحة من عرض السعر حتى الشحن."
+            }
+          }
+        ]
+      }
+    },
+    "kemalOriginalImage": "src/components/layout/manufacturing/kemaloriginal/image.png"
+  },
+  "projects": {
+    "gallery": {
+      "title": {
+        "key": "Projects.Gallery.title",
+        "en": "My Projects",
+        "ar": "مشاريعي"
+      },
+      "desc": {
+        "key": "Projects.Gallery.desc",
+        "en": "Browse our catalog of premium materials and furniture.",
+        "ar": "تصفح كتالوجنا من المواد والأثاث المتميز."
+      }
+    },
+    "categories": [
+      {
+        "value": "All",
+        "position": 0,
+        "label": {
+          "key": "Projects.filters.All",
+          "en": "All",
+          "ar": "الكل"
+        }
+      },
+      {
+        "value": "Hardscape",
+        "position": 1,
+        "label": {
+          "key": "Projects.filters.Hardscape",
+          "en": "Hardscape",
+          "ar": "هاردسكيب"
+        }
+      },
+      {
+        "value": "Facades",
+        "position": 2,
+        "label": {
+          "key": "Projects.filters.Facades",
+          "en": "Facades",
+          "ar": "واجهات"
+        }
+      },
+      {
+        "value": "Renovation",
+        "position": 3,
+        "label": {
+          "key": "Projects.filters.Renovation",
+          "en": "Renovation",
+          "ar": "تجديد"
+        }
+      },
+      {
+        "value": "Finishing Decor",
+        "position": 4,
+        "label": {
+          "key": "Projects.filters.FinishingDecor",
+          "en": "Finishing Decor",
+          "ar": "تشطيب وديكور"
+        }
+      },
+      {
+        "value": "Raised Floor",
+        "position": 5,
+        "label": {
+          "key": "Projects.filters.RaisedFloor",
+          "en": "Raised Floor",
+          "ar": "أرضيات مرتفعة"
+        }
+      }
+    ],
+    "productDetails": {
+      "descriptionTitle": {
+        "key": "ProductDetails.descriptionTitle",
+        "en": "Description",
+        "ar": "الوصف"
+      },
+      "addToQuote": {
+        "key": "ProductDetails.addToQuote",
+        "en": "Add to Quote",
+        "ar": "أضف إلى طلب عرض سعر"
+      },
+      "contactSales": {
+        "key": "ProductDetails.contactSales",
+        "en": "Contact Me",
+        "ar": "تواصل معي"
+      }
+    }
+  },
+  "shared": {
+    "navigation": {
+      "projects": {
+        "key": "Navigation.projects",
+        "en": "Projects",
+        "ar": "المشاريع"
+      },
+      "material": {
+        "key": "Navigation.material",
+        "en": "Material Manufacturing",
+        "ar": "تصنيع المواد"
+      },
+      "contact": {
+        "key": "Navigation.contact",
+        "en": "Contact",
+        "ar": "تواصل معي"
+      },
+      "about": {
+        "key": "Navigation.about",
+        "en": "About me",
+        "ar": "عنّي"
+      }
+    },
+    "footer": {
+      "COMPANY_LINKS": [
+        {
+          "href": "/",
+          "label": {
+            "key": "Footer.links.company_renovations",
+            "en": "Renovations",
+            "ar": "التجديدات"
+          }
+        },
+        {
+          "href": "/",
+          "label": {
+            "key": "Footer.links.company_owner",
+            "en": "Company Owner",
+            "ar": "مالك الشركة"
+          }
+        },
+        {
+          "href": "/",
+          "label": {
+            "key": "Footer.links.company_cutting",
+            "en": "Cutting stone",
+            "ar": "قصّ الحجر"
+          }
+        }
+      ],
+      "LEFT_DATA": {
+        "icon": {
+          "icon": "LucideDraftingCompass"
+        },
+        "header": "MAZ",
+        "text": {
+          "key": "Footer.description",
+          "en": "My approach is unique because I am involved in every step. I don't just hand off blueprints.",
+          "ar": "نهجي مختلف لأنني موجود في كل خطوة. لا أكتفي بتسليم المخططات."
+        }
+      },
+      "RIGHT_DATA": [
+        {
+          "icon": {
+            "icon": "Mail"
+          },
+          "href": "/contact",
+          "text": {
+            "key": "Footer.contact.email",
+            "en": "mohazzama@gmail.com",
+            "ar": "mohazzama@gmail.com"
+          }
+        },
+        {
+          "icon": {
+            "icon": "Phone"
+          },
+          "href": "#",
+          "text": {
+            "key": "Footer.contact.phone",
+            "en": "+966 504413053",
+            "ar": "+966 504413053"
+          }
+        },
+        {
+          "icon": {
+            "icon": "LocationEdit"
+          },
+          "href": "https://maps.app.goo.gl/2uM7ejbC2Vis1xb97",
+          "text": {
+            "key": "Footer.contact.location",
+            "en": "Riyadh",
+            "ar": "الرياض"
+          }
+        }
+      ],
+      "SERVICE_LINKS": [
+        {
+          "href": "/material-manufacturing",
+          "label": {
+            "key": "Footer.links.hardscape",
+            "en": "Hardscape",
+            "ar": "الهاردسكيب"
+          }
+        },
+        {
+          "href": "/projects",
+          "label": {
+            "key": "Footer.links.renovation",
+            "en": "Renovation & Decor",
+            "ar": "التجديد والديكور"
+          }
+        },
+        {
+          "href": "/projects",
+          "label": {
+            "key": "Footer.links.facades",
+            "en": "Facades",
+            "ar": "الواجهات"
+          }
+        },
+        {
+          "href": "/projects",
+          "label": {
+            "key": "Footer.links.finishing",
+            "en": "Finishing and Decor",
+            "ar": "التشطيب والديكور"
+          }
+        }
+      ],
+      "logo": "/logo.webp"
+    },
+    "common": {
+      "backToProducts": {
+        "key": "Common.backToProducts",
+        "en": "Back to Projects",
+        "ar": "العودة إلى المشاريع"
+      }
+    }
+  }
+}

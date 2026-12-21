@@ -1,0 +1,1463 @@
+{
+  "source": "Uncommitted redesign on branch `redesign`, src/content/*.ts, frozen 2026-12-21",
+  "disciplines": [
+    "Hardscape",
+    "Facades",
+    "Renovation",
+    "FinishingDecor",
+    "RaisedFloor"
+  ],
+  "projects": [
+    {
+      "id": "KFU",
+      "discipline": "Hardscape",
+      "place": "hofuf",
+      "featured": true,
+      "images": [
+        "/23-1.jpg",
+        "/image67.webp",
+        "/59-1.jpg",
+        "/herobg.webp",
+        "/PLWI_046.webp",
+        "/PAAL_056.webp",
+        "/PLST_040.webp",
+        "/PAPL_045.webp",
+        "/DOBU_042.webp",
+        "/IMG_1139.webp",
+        "/PAPL_038.webp",
+        "/ROLA_044.webp",
+        "/PAIN_059.webp",
+        "/IMG_0649.webp"
+      ],
+      "sheet": "P-01"
+    },
+    {
+      "id": "TTP",
+      "discipline": "Hardscape",
+      "place": "riyadh",
+      "featured": true,
+      "images": [
+        "/IMG_0064.JPG",
+        "/ROPL_063.webp",
+        "/BLMO_068.webp",
+        "/ROPL_073.webp",
+        "/ROPL_066.webp",
+        "/ROPL_062.webp",
+        "/ROPL_064.webp",
+        "/ROPL_061.webp",
+        "/ROPL_072.webp"
+      ],
+      "sheet": "P-02"
+    },
+    {
+      "id": "renoV2",
+      "discipline": "Renovation",
+      "place": "riyadh",
+      "featured": true,
+      "images": [
+        "/reno2v7.jpeg",
+        "/reno2v6.jpeg",
+        "/reno2v4.jpeg",
+        "/reno2v5.jpeg",
+        "/reno2v1.jpeg",
+        "/reno2v2.jpeg",
+        "/reno2v3.jpeg"
+      ],
+      "sheet": "P-03"
+    },
+    {
+      "id": "Lime",
+      "discipline": "Hardscape",
+      "place": "riyadh",
+      "featured": true,
+      "images": [
+        "/hs5.jpeg",
+        "/hs2.jpeg",
+        "/hs6.jpeg",
+        "/28s.webp",
+        "/hs1.jpeg",
+        "/30s.webp",
+        "/hs3.jpeg",
+        "/38s.webp",
+        "/2s.webp",
+        "/hs4.jpeg",
+        "/1s.webp",
+        "/hs7.jpeg"
+      ],
+      "sheet": "P-04"
+    },
+    {
+      "id": "ARCADE",
+      "discipline": "FinishingDecor",
+      "images": [
+        "/IMG_2290.JPG",
+        "/IMG_2220.JPG",
+        "/COCA_024.webp",
+        "/IMG_2227.JPG",
+        "/IMGNIGHT.jpeg",
+        "/COCO_020.webp",
+        "/IMG_2295.JPG",
+        "/COCA_019.webp"
+      ],
+      "sheet": "P-05"
+    },
+    {
+      "id": "Block",
+      "discipline": "Facades",
+      "images": [
+        "/SQ1.jpeg",
+        "/SQ5.jpeg",
+        "/SQ6.jpeg",
+        "/SQ4.jpeg",
+        "/SQ2.jpeg"
+      ],
+      "sheet": "P-06"
+    },
+    {
+      "id": "Bus",
+      "discipline": "Hardscape",
+      "place": "riyadh",
+      "images": [
+        "/busirl2.jpeg",
+        "/busirl1.jpeg",
+        "/bus1.jpeg",
+        "/busirl3.jpeg",
+        "/bus2.jpeg",
+        "/bus3.jpeg"
+      ],
+      "sheet": "P-07"
+    },
+    {
+      "id": "renoV",
+      "discipline": "Renovation",
+      "place": "riyadh",
+      "images": [
+        "/RenoV9.jpeg",
+        "/RenoV10.jpeg",
+        "/RenoV5.jpeg",
+        "/RenoV11.jpeg",
+        "/RenoV8.jpeg",
+        "/RenoV3.jpeg",
+        "/RenoV4.jpeg",
+        "/RenoV7.jpeg"
+      ],
+      "sheet": "P-08"
+    },
+    {
+      "id": "marble",
+      "discipline": "Facades",
+      "images": [
+        "/marb3.jpeg",
+        "/marb4.jpeg",
+        "/marb5.jpeg",
+        "/marb2.jpeg",
+        "/marb1.jpeg"
+      ],
+      "sheet": "P-09"
+    },
+    {
+      "id": "SV",
+      "discipline": "FinishingDecor",
+      "images": [
+        "/2v8.jpeg",
+        "/2v4.jpeg",
+        "/2v2.jpeg",
+        "/2v6.jpeg",
+        "/2v9.jpeg",
+        "/2v1.jpeg",
+        "/2v5.jpeg",
+        "/2v10.jpeg",
+        "/2v7.jpeg",
+        "/2v11.jpeg"
+      ],
+      "sheet": "P-10"
+    },
+    {
+      "id": "BackYard",
+      "discipline": "Renovation",
+      "images": [
+        "/BY7.jpeg",
+        "/BY4.jpeg",
+        "/BY2.jpeg",
+        "/BY5.jpeg",
+        "/BY1.jpeg",
+        "/BY6.jpeg",
+        "/BY3.jpeg"
+      ],
+      "sheet": "P-11"
+    },
+    {
+      "id": "Vrock",
+      "discipline": "FinishingDecor",
+      "images": [
+        "/Vrock5.2.jpeg",
+        "/Vrock3.2.jpeg",
+        "/Vrock1.jpeg",
+        "/Vrock4.jpeg",
+        "/Vrock2.jpeg"
+      ],
+      "sheet": "P-12"
+    },
+    {
+      "id": "RF",
+      "discipline": "RaisedFloor",
+      "images": [
+        "/RF1.jpeg",
+        "/RF6.jpeg",
+        "/RF2.jpeg",
+        "/RF4.jpeg",
+        "/RF5.jpeg",
+        "/RF1.2.jpeg"
+      ],
+      "sheet": "P-13"
+    },
+    {
+      "id": "Fence",
+      "discipline": "FinishingDecor",
+      "images": [
+        "/F1.JPG",
+        "/F4.webp",
+        "/F2.JPG",
+        "/F3.webp"
+      ],
+      "sheet": "P-14"
+    }
+  ],
+  "featured": [
+    "KFU",
+    "TTP",
+    "renoV2",
+    "Lime"
+  ],
+  "trades": [
+    {
+      "key": "Hardscape",
+      "color": "#2BD576",
+      "token": "trade-hardscape",
+      "hero": [
+        "KFU",
+        "TTP",
+        "Lime"
+      ]
+    },
+    {
+      "key": "FinishingDecor",
+      "color": "#FFC61A",
+      "token": "trade-stone",
+      "hero": [
+        "ARCADE",
+        "Vrock",
+        "Fence"
+      ]
+    },
+    {
+      "key": "Facades",
+      "color": "#4C8DFF",
+      "token": "trade-facades",
+      "hero": [
+        "Block",
+        "marble"
+      ]
+    },
+    {
+      "key": "RaisedFloor",
+      "color": "#FF62A6",
+      "token": "trade-floors",
+      "hero": [
+        "RF"
+      ],
+      "heroImages": [
+        "/RF1.jpeg",
+        "/RF2.jpeg"
+      ]
+    },
+    {
+      "key": "Renovation",
+      "color": "#FF5A1F",
+      "token": "trade-reno",
+      "hero": [
+        "renoV2",
+        "renoV",
+        "BackYard"
+      ]
+    }
+  ],
+  "workWall": [
+    "KFU",
+    "renoV2",
+    "TTP",
+    "ARCADE",
+    "Block",
+    "RF",
+    "BackYard",
+    "SV"
+  ],
+  "media": {
+    "portrait": "/BabaImgHero.jpeg"
+  },
+  "factoryPhotos": [
+    {
+      "src": "/hs5.jpeg",
+      "alt": "paving"
+    },
+    {
+      "src": "/28s.webp",
+      "alt": "wall"
+    },
+    {
+      "src": "/2s.webp",
+      "alt": "yard"
+    },
+    {
+      "src": "/27s.webp",
+      "alt": "kerb"
+    }
+  ],
+  "site": {
+    "name": "Mohammed Azzam Ahdab",
+    "brand": "MAZ",
+    "phoneDisplay": "+966 504 413 053",
+    "phoneHref": "tel:+966504413053",
+    "whatsappHref": "https://wa.me/966504413053",
+    "email": "mohazzama@gmail.com",
+    "mapUrl": "https://maps.app.goo.gl/2uM7ejbC2Vis1xb97",
+    "social": "@azzamahdab",
+    "licence": "4492011"
+  },
+  "images": {
+    "/1s.webp": {
+      "width": 379,
+      "height": 504
+    },
+    "/2pr.webp": {
+      "width": 593,
+      "height": 445
+    },
+    "/2s.webp": {
+      "width": 385,
+      "height": 513
+    },
+    "/2v1.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v2.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v3.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v4.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v5.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v6.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v7.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/2v8.jpeg": {
+      "width": 1280,
+      "height": 720
+    },
+    "/2v9.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/2v10.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/2v11.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/3.jpeg": {
+      "width": 1280,
+      "height": 579
+    },
+    "/3.webp": {
+      "width": 639,
+      "height": 288
+    },
+    "/3s.webp": {
+      "width": 382,
+      "height": 510
+    },
+    "/4.webp": {
+      "width": 576,
+      "height": 433
+    },
+    "/4s.webp": {
+      "width": 377,
+      "height": 502
+    },
+    "/5.webp": {
+      "width": 455,
+      "height": 606
+    },
+    "/5s.webp": {
+      "width": 395,
+      "height": 527
+    },
+    "/6m.webp": {
+      "width": 414,
+      "height": 552
+    },
+    "/7.webp": {
+      "width": 492,
+      "height": 368
+    },
+    "/9s.webp": {
+      "width": 320,
+      "height": 567
+    },
+    "/012.webp": {
+      "width": 748,
+      "height": 420
+    },
+    "/12.webp": {
+      "width": 371,
+      "height": 660
+    },
+    "/15pr.webp": {
+      "width": 456,
+      "height": 342
+    },
+    "/17pr.webp": {
+      "width": 568,
+      "height": 426
+    },
+    "/18pr.webp": {
+      "width": 554,
+      "height": 416
+    },
+    "/22pr.webp": {
+      "width": 339,
+      "height": 604
+    },
+    "/23-1.jpg": {
+      "width": 3024,
+      "height": 2016
+    },
+    "/23-1.webp": {
+      "width": 623,
+      "height": 416
+    },
+    "/25pr.webp": {
+      "width": 410,
+      "height": 728
+    },
+    "/25s.webp": {
+      "width": 396,
+      "height": 529
+    },
+    "/26s.webp": {
+      "width": 618,
+      "height": 348
+    },
+    "/27s.webp": {
+      "width": 481,
+      "height": 360
+    },
+    "/28s.webp": {
+      "width": 492,
+      "height": 369
+    },
+    "/29s.webp": {
+      "width": 624,
+      "height": 468
+    },
+    "/30s.webp": {
+      "width": 381,
+      "height": 508
+    },
+    "/31s.webp": {
+      "width": 386,
+      "height": 514
+    },
+    "/34s.webp": {
+      "width": 562,
+      "height": 317
+    },
+    "/35s.webp": {
+      "width": 416,
+      "height": 741
+    },
+    "/37s.webp": {
+      "width": 507,
+      "height": 380
+    },
+    "/38s.webp": {
+      "width": 379,
+      "height": 506
+    },
+    "/39s.webp": {
+      "width": 356,
+      "height": 474
+    },
+    "/41s.webp": {
+      "width": 473,
+      "height": 355
+    },
+    "/59-1.jpg": {
+      "width": 2016,
+      "height": 3024
+    },
+    "/59-1.webp": {
+      "width": 406,
+      "height": 609
+    },
+    "/67.webp": {
+      "width": 585,
+      "height": 872
+    },
+    "/122.webp": {
+      "width": 796,
+      "height": 447
+    },
+    "/AELA_016.webp": {
+      "width": 634,
+      "height": 357
+    },
+    "/arabic-003.webp": {
+      "width": 656,
+      "height": 493
+    },
+    "/ARBU_006.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/ARBU_008.webp": {
+      "width": 761,
+      "height": 428
+    },
+    "/ARBU_009.webp": {
+      "width": 710,
+      "height": 399
+    },
+    "/ARBU_011.webp": {
+      "width": 786,
+      "height": 443
+    },
+    "/ARBU_018.webp": {
+      "width": 726,
+      "height": 408
+    },
+    "/ARSI_028.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/ARUN_093.webp": {
+      "width": 663,
+      "height": 494
+    },
+    "/ARWI_081.webp": {
+      "width": 541,
+      "height": 961
+    },
+    "/babaimageindex.png": {
+      "width": 1022,
+      "height": 986
+    },
+    "/BabaImgHero.jpeg": {
+      "width": 1024,
+      "height": 1200
+    },
+    "/BLMO_068.webp": {
+      "width": 518,
+      "height": 389
+    },
+    "/bus1.jpeg": {
+      "width": 722,
+      "height": 1280
+    },
+    "/bus2.jpeg": {
+      "width": 722,
+      "height": 1280
+    },
+    "/bus3.jpeg": {
+      "width": 722,
+      "height": 1280
+    },
+    "/busirl1.jpeg": {
+      "width": 780,
+      "height": 1040
+    },
+    "/busirl2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/busirl3.jpeg": {
+      "width": 961,
+      "height": 1280
+    },
+    "/BY1.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/BY2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/BY3.jpeg": {
+      "width": 720,
+      "height": 1280
+    },
+    "/BY4.jpeg": {
+      "width": 1280,
+      "height": 720
+    },
+    "/BY5.jpeg": {
+      "width": 1280,
+      "height": 720
+    },
+    "/BY6.jpeg": {
+      "width": 1280,
+      "height": 720
+    },
+    "/BY7.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/BY8.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/COAR_096.webp": {
+      "width": 891,
+      "height": 501
+    },
+    "/COCA_019.webp": {
+      "width": 577,
+      "height": 769
+    },
+    "/COCA_024.webp": {
+      "width": 563,
+      "height": 752
+    },
+    "/COCO_020.webp": {
+      "width": 541,
+      "height": 721
+    },
+    "/CODE_079.webp": {
+      "width": 770,
+      "height": 433
+    },
+    "/CODE_080.webp": {
+      "width": 796,
+      "height": 448
+    },
+    "/COFR_094.webp": {
+      "width": 523,
+      "height": 523
+    },
+    "/COFR_095.webp": {
+      "width": 564,
+      "height": 564
+    },
+    "/COLA_002.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/COMA_034.webp": {
+      "width": 637,
+      "height": 358
+    },
+    "/COSO_033.webp": {
+      "width": 695,
+      "height": 390
+    },
+    "/COWA_091.webp": {
+      "width": 656,
+      "height": 492
+    },
+    "/DOBU_042.webp": {
+      "width": 536,
+      "height": 402
+    },
+    "/DOBU_043.webp": {
+      "width": 518,
+      "height": 389
+    },
+    "/DRCO_030.webp": {
+      "width": 660,
+      "height": 371
+    },
+    "/DRPA_025.webp": {
+      "width": 585,
+      "height": 439
+    },
+    "/DRUN_004.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/DSC_1168.webp": {
+      "width": 746,
+      "height": 497
+    },
+    "/ENBU_021.webp": {
+      "width": 686,
+      "height": 516
+    },
+    "/ENBU_022.webp": {
+      "width": 702,
+      "height": 526
+    },
+    "/ENPO_023.webp": {
+      "width": 704,
+      "height": 528
+    },
+    "/F1.JPG": {
+      "width": 1328,
+      "height": 747
+    },
+    "/F2.JPG": {
+      "width": 600,
+      "height": 800
+    },
+    "/F3.webp": {
+      "width": 693,
+      "height": 519
+    },
+    "/F4.webp": {
+      "width": 675,
+      "height": 506
+    },
+    "/GAEN_090.webp": {
+      "width": 672,
+      "height": 504
+    },
+    "/GAWA_084.webp": {
+      "width": 522,
+      "height": 392
+    },
+    "/GAWA_087.webp": {
+      "width": 434,
+      "height": 579
+    },
+    "/herobg.webp": {
+      "width": 1314,
+      "height": 873
+    },
+    "/herobgphone.webp": {
+      "width": 565,
+      "height": 375
+    },
+    "/hs1.jpeg": {
+      "width": 864,
+      "height": 1152
+    },
+    "/hs2.jpeg": {
+      "width": 720,
+      "height": 540
+    },
+    "/hs3.jpeg": {
+      "width": 1032,
+      "height": 581
+    },
+    "/hs4.jpeg": {
+      "width": 1040,
+      "height": 780
+    },
+    "/hs5.jpeg": {
+      "width": 1280,
+      "height": 720
+    },
+    "/hs6.jpeg": {
+      "width": 780,
+      "height": 1040
+    },
+    "/hs7.jpeg": {
+      "width": 1040,
+      "height": 780
+    },
+    "/image.webp": {
+      "width": 918,
+      "height": 547
+    },
+    "/image67.webp": {
+      "width": 1310,
+      "height": 857
+    },
+    "/IMG_0064.JPG": {
+      "width": 4000,
+      "height": 3000
+    },
+    "/IMG_0064.webp": {
+      "width": 1068,
+      "height": 801
+    },
+    "/IMG_0090.webp": {
+      "width": 409,
+      "height": 409
+    },
+    "/IMG_0182.webp": {
+      "width": 740,
+      "height": 555
+    },
+    "/IMG_0465.webp": {
+      "width": 475,
+      "height": 356
+    },
+    "/IMG_0466.webp": {
+      "width": 514,
+      "height": 385
+    },
+    "/IMG_0649.webp": {
+      "width": 720,
+      "height": 405
+    },
+    "/IMG_0894.webp": {
+      "width": 666,
+      "height": 500
+    },
+    "/IMG_1139.webp": {
+      "width": 602,
+      "height": 401
+    },
+    "/IMG_1140.JPG": {
+      "width": 682,
+      "height": 1024
+    },
+    "/IMG_1140.webp": {
+      "width": 682,
+      "height": 1024
+    },
+    "/IMG_2220.JPG": {
+      "width": 4320,
+      "height": 2432
+    },
+    "/IMG_2220.webp": {
+      "width": 833,
+      "height": 469
+    },
+    "/IMG_2227.JPG": {
+      "width": 4320,
+      "height": 2432
+    },
+    "/IMG_2227.webp": {
+      "width": 776,
+      "height": 436
+    },
+    "/IMG_2290.JPG": {
+      "width": 4320,
+      "height": 2432
+    },
+    "/IMG_2290.webp": {
+      "width": 846,
+      "height": 476
+    },
+    "/IMG_2295.JPG": {
+      "width": 4320,
+      "height": 2432
+    },
+    "/IMG_2295.webp": {
+      "width": 797,
+      "height": 449
+    },
+    "/IMG_2889.JPG": {
+      "width": 1328,
+      "height": 747
+    },
+    "/IMG_2903.JPG": {
+      "width": 1328,
+      "height": 747
+    },
+    "/IMG_2903.webp": {
+      "width": 610,
+      "height": 344
+    },
+    "/IMGNIGHT.jpeg": {
+      "width": 800,
+      "height": 450
+    },
+    "/INTR_089.webp": {
+      "width": 449,
+      "height": 600
+    },
+    "/LAIR_005.webp": {
+      "width": 588,
+      "height": 441
+    },
+    "/logo.webp": {
+      "width": 306,
+      "height": 158
+    },
+    "/logo/logo_no_bg_cropped.png": {
+      "width": 265,
+      "height": 169
+    },
+    "/logo/logo_no_bg.png": {
+      "width": 1536,
+      "height": 860
+    },
+    "/logoTemp.png": {
+      "width": 428,
+      "height": 222
+    },
+    "/MABU_007.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/MADR_015.webp": {
+      "width": 733,
+      "height": 413
+    },
+    "/MAFA_001.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/MAFA_003.webp": {
+      "width": 629,
+      "height": 472
+    },
+    "/MAFA_010.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/MAFA_013.webp": {
+      "width": 712,
+      "height": 401
+    },
+    "/marb1.jpeg": {
+      "width": 780,
+      "height": 1040
+    },
+    "/marb2.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/marb3.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/marb4.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/marb5.jpeg": {
+      "width": 584,
+      "height": 1040
+    },
+    "/MOCO_092.webp": {
+      "width": 714,
+      "height": 535
+    },
+    "/MODO_069.webp": {
+      "width": 525,
+      "height": 393
+    },
+    "/MOEN_099.webp": {
+      "width": 625,
+      "height": 469
+    },
+    "/MOFO_070.webp": {
+      "width": 703,
+      "height": 527
+    },
+    "/MOVI_083.webp": {
+      "width": 649,
+      "height": 486
+    },
+    "/MOVI_085.webp": {
+      "width": 626,
+      "height": 470
+    },
+    "/MOVI_086.webp": {
+      "width": 540,
+      "height": 720
+    },
+    "/MOVI_088.webp": {
+      "width": 627,
+      "height": 469
+    },
+    "/MOVI_097.webp": {
+      "width": 713,
+      "height": 401
+    },
+    "/MOVI_098.webp": {
+      "width": 777,
+      "height": 437
+    },
+    "/MOVI_108.webp": {
+      "width": 823,
+      "height": 464
+    },
+    "/MOVI_111.webp": {
+      "width": 575,
+      "height": 430
+    },
+    "/myBaba.PNG": {
+      "width": 1024,
+      "height": 1536
+    },
+    "/myBaba.webp": {
+      "width": 506,
+      "height": 759
+    },
+    "/NILI_014.webp": {
+      "width": 800,
+      "height": 450
+    },
+    "/PAAL_012.webp": {
+      "width": 685,
+      "height": 386
+    },
+    "/PAAL_037.webp": {
+      "width": 512,
+      "height": 384
+    },
+    "/PAAL_053.webp": {
+      "width": 549,
+      "height": 411
+    },
+    "/PAAL_054.webp": {
+      "width": 555,
+      "height": 416
+    },
+    "/PAAL_055.webp": {
+      "width": 559,
+      "height": 419
+    },
+    "/PAAL_056.webp": {
+      "width": 526,
+      "height": 394
+    },
+    "/PAIN_057.webp": {
+      "width": 629,
+      "height": 354
+    },
+    "/PAIN_058.webp": {
+      "width": 608,
+      "height": 342
+    },
+    "/PAIN_059.webp": {
+      "width": 638,
+      "height": 359
+    },
+    "/PAPL_035.webp": {
+      "width": 518,
+      "height": 389
+    },
+    "/PAPL_036.webp": {
+      "width": 511,
+      "height": 384
+    },
+    "/PAPL_038.webp": {
+      "width": 504,
+      "height": 378
+    },
+    "/PAPL_045.webp": {
+      "width": 523,
+      "height": 392
+    },
+    "/PAPL_049.webp": {
+      "width": 511,
+      "height": 383
+    },
+    "/PAPL_052.webp": {
+      "width": 504,
+      "height": 378
+    },
+    "/PAWA_026.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/PAWA_027.webp": {
+      "width": 640,
+      "height": 480
+    },
+    "/PLST_040.webp": {
+      "width": 535,
+      "height": 401
+    },
+    "/PLST_041.webp": {
+      "width": 565,
+      "height": 423
+    },
+    "/PLWI_046.webp": {
+      "width": 549,
+      "height": 412
+    },
+    "/POEX_100.webp": {
+      "width": 708,
+      "height": 531
+    },
+    "/POEX_101.webp": {
+      "width": 679,
+      "height": 508
+    },
+    "/POEX_102.webp": {
+      "width": 691,
+      "height": 518
+    },
+    "/POSH_039.webp": {
+      "width": 563,
+      "height": 422
+    },
+    "/POST_103.webp": {
+      "width": 631,
+      "height": 474
+    },
+    "/POST_104.webp": {
+      "width": 635,
+      "height": 476
+    },
+    "/REBU_075.webp": {
+      "width": 799,
+      "height": 449
+    },
+    "/REBU_076.webp": {
+      "width": 792,
+      "height": 445
+    },
+    "/REBU_077.webp": {
+      "width": 762,
+      "height": 429
+    },
+    "/REBU_082.webp": {
+      "width": 772,
+      "height": 434
+    },
+    "/reno2v1.jpeg": {
+      "width": 1280,
+      "height": 579
+    },
+    "/reno2v2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/reno2v3.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/reno2v4.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/reno2v5.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/reno2v6.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/reno2v7.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/RenoV1.jpeg": {
+      "width": 1024,
+      "height": 1280
+    },
+    "/RenoV2.jpeg": {
+      "width": 720,
+      "height": 1280
+    },
+    "/RenoV3.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RenoV4.jpeg": {
+      "width": 1024,
+      "height": 768
+    },
+    "/RenoV5.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/RenoV6.jpeg": {
+      "width": 1024,
+      "height": 1280
+    },
+    "/RenoV7.jpeg": {
+      "width": 720,
+      "height": 1280
+    },
+    "/RenoV8.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/RenoV9.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/RenoV10.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/RenoV11.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF1.2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF1.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF3.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF4.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF5.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/RF6.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/ROCL_047.webp": {
+      "width": 528,
+      "height": 396
+    },
+    "/ROLA_044.webp": {
+      "width": 536,
+      "height": 402
+    },
+    "/ROOV_050.webp": {
+      "width": 540,
+      "height": 405
+    },
+    "/ROPA_031.webp": {
+      "width": 648,
+      "height": 364
+    },
+    "/ROPA_032.webp": {
+      "width": 664,
+      "height": 374
+    },
+    "/ROPL_060.webp": {
+      "width": 539,
+      "height": 405
+    },
+    "/ROPL_061.webp": {
+      "width": 620,
+      "height": 466
+    },
+    "/ROPL_062.webp": {
+      "width": 575,
+      "height": 431
+    },
+    "/ROPL_063.webp": {
+      "width": 686,
+      "height": 514
+    },
+    "/ROPL_064.webp": {
+      "width": 666,
+      "height": 499
+    },
+    "/ROPL_065.webp": {
+      "width": 587,
+      "height": 440
+    },
+    "/ROPL_066.webp": {
+      "width": 634,
+      "height": 475
+    },
+    "/ROPL_067.webp": {
+      "width": 590,
+      "height": 442
+    },
+    "/ROPL_071.webp": {
+      "width": 596,
+      "height": 447
+    },
+    "/ROPL_072.webp": {
+      "width": 663,
+      "height": 497
+    },
+    "/ROPL_073.webp": {
+      "width": 591,
+      "height": 443
+    },
+    "/ROPL_074.webp": {
+      "width": 682,
+      "height": 511
+    },
+    "/SIFA_017.webp": {
+      "width": 482,
+      "height": 642
+    },
+    "/SMBU_105.webp": {
+      "width": 579,
+      "height": 434
+    },
+    "/SMBU_106.webp": {
+      "width": 581,
+      "height": 436
+    },
+    "/SMBU_107.webp": {
+      "width": 581,
+      "height": 436
+    },
+    "/SMBU_109.webp": {
+      "width": 572,
+      "height": 429
+    },
+    "/SQ1.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/SQ2.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/SQ2.webp": {
+      "width": 708,
+      "height": 530
+    },
+    "/SQ3.webp": {
+      "width": 484,
+      "height": 363
+    },
+    "/SQ4.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/SQ4.webp": {
+      "width": 340,
+      "height": 453
+    },
+    "/SQ5.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/SQ6.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/STPA_048.webp": {
+      "width": 536,
+      "height": 402
+    },
+    "/TEDE_110.webp": {
+      "width": 619,
+      "height": 464
+    },
+    "/test.jpeg": {
+      "width": 1600,
+      "height": 791
+    },
+    "/VillaFront.1.webp": {
+      "width": 783,
+      "height": 522
+    },
+    "/VillaFront.webp": {
+      "width": 756,
+      "height": 504
+    },
+    "/Vrock1.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/Vrock2.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/Vrock3.2.jpeg": {
+      "width": 740,
+      "height": 796
+    },
+    "/Vrock4.jpeg": {
+      "width": 960,
+      "height": 1280
+    },
+    "/Vrock5.2.jpeg": {
+      "width": 1280,
+      "height": 960
+    },
+    "/WAFE_051.webp": {
+      "width": 547,
+      "height": 410
+    },
+    "/WHVI_078.webp": {
+      "width": 779,
+      "height": 438
+    },
+    "/WOPA_029.webp": {
+      "width": 577,
+      "height": 433
+    }
+  },
+  "projectsWall": [
+    {
+      "id": "KFU",
+      "size": "big"
+    },
+    {
+      "id": "RF",
+      "size": "tall"
+    },
+    {
+      "id": "Vrock",
+      "size": "small"
+    },
+    {
+      "id": "Block",
+      "size": "big"
+    },
+    {
+      "id": "renoV",
+      "size": "small"
+    },
+    {
+      "id": "TTP",
+      "size": "big"
+    },
+    {
+      "id": "SV",
+      "size": "small"
+    },
+    {
+      "id": "BackYard",
+      "size": "small"
+    },
+    {
+      "id": "marble",
+      "size": "tall"
+    },
+    {
+      "id": "ARCADE",
+      "size": "big"
+    },
+    {
+      "id": "renoV2",
+      "size": "big"
+    },
+    {
+      "id": "Bus",
+      "size": "tall"
+    },
+    {
+      "id": "Lime",
+      "size": "small"
+    },
+    {
+      "id": "Fence",
+      "size": "wide"
+    }
+  ]
+}

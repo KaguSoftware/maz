@@ -1,0 +1,15 @@
+{
+  "sourceRef": "main",
+  "sourceCommit": "2ad81d532de88b144ec48d6f56d51dc19182f104",
+  "extractedAt": "2026-12-21T12:03:20.333Z",
+  "counts": {
+    "projects": 14,
+    "projectImages": 107,
+    "categories": 6,
+    "strings": 203,
+    "mediaFiles": 274,
+    "mediaBytes": 92785505,
+    "unreferencedMedia": 154
+  },
+  "issues": []
+}
