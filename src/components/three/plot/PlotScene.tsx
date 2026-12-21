@@ -3,7 +3,7 @@
 import { type RefObject, useEffect, useLayoutEffect, useRef } from "react";
 import { useFrame, useThree } from "@react-three/fiber";
 import type { MotionValue } from "motion/react";
-import type { PerspectiveCamera, Scene, WebGLRenderer } from "three";
+import type { Camera, PerspectiveCamera, Scene, WebGLRenderer } from "three";
 import { type PlotModel, createModel } from "./model";
 import { type Zone, poseCamera } from "./rig";
 import { type PlotStage, type PlotTheme, createStage } from "./stage";
@@ -32,9 +32,29 @@ function mountPlot(renderer: WebGLRenderer, scene: Scene): Plot {
 	};
 }
 
+/**
+ * Story steps that between them show everything the intro does not: the x-ray
+ * house with its floors, and the scaffold.
+ */
+const WARM_UP = [3.5, 4.5] as const;
+
+/**
+ * Compiles the shaders of every step in the background, before the model is
+ * shown. Left to the first visit, the x-ray house froze the scroll for half a
+ * second on a fast GPU.
+ */
+async function compilePlot(renderer: WebGLRenderer, scene: Scene, camera: Camera, model: PlotModel): Promise<void> {
+	for (const step of [0, ...WARM_UP]) {
+		model.update(step);
+		await renderer.compileAsync(scene, camera);
+	}
+}
+
 export interface PlotSceneProps {
 	/** Story progress, 0 (intro) to 5 (renovation). Read every frame, never through React state. */
 	progress: MotionValue<number>;
+	/** The same for the camera, which also moves while a step is settled. */
+	camera: MotionValue<number>;
 	/** The five trade colours, story order. */
 	colors: readonly string[];
 	theme: PlotTheme;
@@ -51,12 +71,13 @@ export interface PlotSceneProps {
 }
 
 /**
- * The villa plot. Everything is a pure function of `progress`, plus a slow
+ * The villa plot. Everything is a pure function of `progress` and `camera`, plus a slow
  * idle drift and a little pointer parallax on top.
  */
-export function PlotScene({ progress, colors, theme, zone, mirrored, still, roomBelow, onReady }: PlotSceneProps) {
+export function PlotScene({ progress, camera, colors, theme, zone, mirrored, still, roomBelow, onReady }: PlotSceneProps) {
 	const gl = useThree((state) => state.gl);
 	const scene = useThree((state) => state.scene);
+	const view = useThree((state) => state.camera);
 	const invalidate = useThree((state) => state.invalidate);
 	const size = useThree((state) => state.size);
 
@@ -65,6 +86,7 @@ export function PlotScene({ progress, colors, theme, zone, mirrored, still, room
 	const area = useRef<Zone>({ cx: 0, cy: 0, w: 0, h: 0 });
 	const pointer = useRef({ x: 0, y: 0, sx: 0, sy: 0 });
 	const frames = useRef(0);
+	const compiled = useRef(false);
 	const ready = useRef(onReady);
 	const room = useRef(roomBelow);
 
@@ -88,6 +110,26 @@ export function PlotScene({ progress, colors, theme, zone, mirrored, still, room
 			stage.current = null;
 		};
 	}, [gl, scene]);
+
+	// The model stays out of the picture until its shaders are ready. If compiling fails, the first frames do it.
+	useEffect(() => {
+		const m = model.current;
+		if (!m) return;
+		let stale = false;
+		compiled.current = false;
+		frames.current = 0;
+		m.group.visible = false;
+		const show = () => {
+			if (stale) return;
+			m.group.visible = true;
+			compiled.current = true;
+			invalidate();
+		};
+		compilePlot(gl, scene, view, m).then(show, show);
+		return () => {
+			stale = true;
+		};
+	}, [gl, scene, view, invalidate]);
 
 	useLayoutEffect(() => {
 		model.current?.setColors(colors);
@@ -143,8 +185,11 @@ export function PlotScene({ progress, colors, theme, zone, mirrored, still, room
 
 	useFrame((state, delta) => {
 		const m = model.current;
-		if (!m) return;
-		if (m.update(progress.get())) state.gl.shadowMap.needsUpdate = true;
+		if (!m || !compiled.current) return;
+		// The canvas is still hidden for the first frames: draw every step once, so its
+		// buffers and shadows are on the GPU before anyone scrolls to it.
+		const frame = frames.current++;
+		if (m.update(WARM_UP[frame] ?? progress.get())) state.gl.shadowMap.needsUpdate = true;
 
 		let az = 0;
 		let el = 0;
@@ -161,7 +206,7 @@ export function PlotScene({ progress, colors, theme, zone, mirrored, still, room
 		if (zoneNow.w > 0 && zoneNow.h > 0) {
 			poseCamera(
 				state.camera as PerspectiveCamera,
-				progress.get(),
+				camera.get(),
 				zoneNow,
 				state.size.width,
 				state.size.height,
@@ -171,10 +216,9 @@ export function PlotScene({ progress, colors, theme, zone, mirrored, still, room
 			);
 		}
 
-		// The first frame compiles the shaders; the second is the one worth showing.
-		frames.current += 1;
-		if (frames.current < 2) state.invalidate();
-		if (frames.current === 2) ready.current?.();
+		// The one after the warm-up is the first worth showing.
+		if (frame <= WARM_UP.length) state.invalidate();
+		if (frame === WARM_UP.length + 1) ready.current?.();
 	});
 
 	return null;

@@ -3,15 +3,23 @@
  * 1..5 = the trades). Scrolling does not move through them evenly: each step
  * has a plateau where everything is settled and readable, with the travel
  * between plateaus in between.
+ *
+ * The camera has its own mapping, which never stands still: on a plateau it
+ * glides on slowly, so there is no stretch where scrolling does nothing.
  */
 
 export const STEP_COUNT = 6;
 
 /** Lengths in arbitrary scroll units; only their ratios matter. */
-const INTRO_DWELL = 0.3;
+const INTRO_DWELL = 0.1;
 const TRAVEL = 0.64;
-const DWELL = 0.52;
-const LAST_DWELL = 0.62;
+const DWELL = 0.24;
+const LAST_DWELL = 0.2;
+
+/** Share of a transition the camera needs to arrive, so the wave lands in a nearly settled frame. */
+const CAMERA_ARRIVE = 0.8;
+/** How far either side of a step, in steps, the camera glides while the step is showing. */
+const GLIDE = 0.08;
 
 interface Stop {
 	/** Scroll progress, 0..1. */
@@ -37,6 +45,32 @@ function buildStops(): Stop[] {
 
 const STOPS = buildStops();
 
+/** Camera knots: [scroll progress, camera step, slope]. The slopes make a monotone cubic through the points. */
+function buildCamera(): Array<[at: number, step: number, slope: number]> {
+	const points: Array<[number, number]> = [[0, 0]];
+	for (let i = 1; i < STOPS.length; i += 2) {
+		const leave = STOPS[i];
+		const arrive = STOPS[i + 1];
+		if (!arrive) break;
+		const last = arrive.step === STEP_COUNT - 1;
+		points.push([leave.at, leave.step + GLIDE]);
+		// Nothing follows the last step, so its whole glide comes before it.
+		points.push([leave.at + (arrive.at - leave.at) * CAMERA_ARRIVE, arrive.step - (last ? 2 : 1) * GLIDE]);
+	}
+	points.push([1, STEP_COUNT - 1]);
+
+	const secant = (i: number) => (points[i + 1][1] - points[i][1]) / (points[i + 1][0] - points[i][0]);
+	return points.map(([at, step], i) => {
+		if (i === 0) return [at, step, secant(0)];
+		if (i === points.length - 1) return [at, step, secant(i - 1)];
+		const before = secant(i - 1);
+		const after = secant(i);
+		return [at, step, (2 * before * after) / (before + after)];
+	});
+}
+
+const CAMERA = buildCamera();
+
 /** Story step (0..5, fractional while travelling) for a scroll progress of 0..1. */
 export function stepAt(progress: number): number {
 	if (progress <= 0) return 0;
@@ -50,6 +84,20 @@ export function stepAt(progress: number): number {
 		}
 	}
 	return STEP_COUNT - 1;
+}
+
+/** Camera step (0..5) for a scroll progress of 0..1. Always moving: strictly increasing. */
+export function cameraAt(progress: number): number {
+	if (progress <= 0) return 0;
+	if (progress >= 1) return STEP_COUNT - 1;
+	let i = 1;
+	while (progress > CAMERA[i][0]) i++;
+	const [x0, y0, m0] = CAMERA[i - 1];
+	const [x1, y1, m1] = CAMERA[i];
+	const h = x1 - x0;
+	const t = (progress - x0) / h;
+	const u = 1 - t;
+	return u * u * ((1 + 2 * t) * y0 + t * h * m0) + t * t * ((3 - 2 * t) * y1 - u * h * m1);
 }
 
 /** Scroll progress at which a step is settled: a little way into its plateau. */

@@ -1,5 +1,4 @@
 import { type PerspectiveCamera, Vector3 } from "three";
-import { lerp, ramp, smooth } from "./math";
 
 /**
  * One camera position per step: an orbit around a target.
@@ -38,8 +37,14 @@ export const SHOTS: readonly Shot[] = [
 	{ az: 25, el: 23, dist: 54, x: 0, y: 2.4, z: 0.4, aspect: 1.6, drop: 0 },
 ];
 
-/** Share of a transition the camera takes to arrive, so the wave lands in a settled frame. */
-const ARRIVE = 0.78;
+/** The path turns at each shot. The corner is rounded over this many steps either side of it. */
+const CORNER = 0.05;
+
+/** max(0, x) with the corner at 0 rounded off. */
+function softRamp(x: number): number {
+	if (Math.abs(x) >= CORNER) return Math.max(0, x);
+	return ((x + CORNER) * (x + CORNER)) / (4 * CORNER);
+}
 
 /** The area of the canvas the model should sit in, in CSS pixels. */
 export interface Zone {
@@ -49,10 +54,14 @@ export interface Zone {
 	h: number;
 }
 
+function dropOf(shot: Shot, narrow: boolean): number {
+	return narrow ? (shot.dropNarrow ?? shot.drop) : shot.drop;
+}
+
 const target = new Vector3();
 const RAD = Math.PI / 180;
 
-/** Places the camera for story progress `p` (0..5). Pure apart from the camera it writes to. */
+/** Places the camera for camera step `p` (0..5, see cameraAt in the story). Pure apart from the camera it writes to. */
 export function poseCamera(
 	camera: PerspectiveCamera,
 	p: number,
@@ -66,18 +75,26 @@ export function poseCamera(
 ): void {
 	const max = SHOTS.length - 1;
 	const clamped = p < 0 ? 0 : p > max ? max : p;
-	const i = Math.min(Math.floor(clamped), max - 1);
-	const e = smooth(ramp(clamped - i, 0, ARRIVE));
-	const a = SHOTS[i];
-	const b = SHOTS[i + 1];
+	// The nearest shot, blended with its neighbours. Linear in `p`: the easing is in the scroll mapping.
+	const i = Math.round(clamped);
+	const a = SHOTS[Math.max(i - 1, 0)];
+	const b = SHOTS[i];
+	const c = SHOTS[Math.min(i + 1, max)];
+	const wa = softRamp(i - clamped);
+	const wc = softRamp(clamped - i);
+	const wb = 1 - wa - wc;
 
-	const az = (lerp(a.az, b.az, e) + offsetAz) * RAD;
-	const el = (lerp(a.el, b.el, e) + offsetEl) * RAD;
-	const aspect = lerp(a.aspect, b.aspect, e);
+	const az = (a.az * wa + b.az * wb + c.az * wc + offsetAz) * RAD;
+	const el = (a.el * wa + b.el * wb + c.el * wc + offsetEl) * RAD;
+	const aspect = a.aspect * wa + b.aspect * wb + c.aspect * wc;
 	const fit = Math.max(120, Math.min(zone.h, zone.w / aspect));
-	const dist = (lerp(a.dist, b.dist, e) * height) / fit;
+	const dist = ((a.dist * wa + b.dist * wb + c.dist * wc) * height) / fit;
 
-	target.set(lerp(a.x, b.x, e), lerp(a.y, b.y, e), lerp(a.z, b.z, e));
+	target.set(
+		a.x * wa + b.x * wb + c.x * wc,
+		a.y * wa + b.y * wb + c.y * wc,
+		a.z * wa + b.z * wb + c.z * wc,
+	);
 	camera.position.set(
 		target.x + dist * Math.cos(el) * Math.sin(az),
 		target.y + dist * Math.sin(el),
@@ -86,10 +103,11 @@ export function poseCamera(
 	camera.lookAt(target);
 
 	// Shift the picture so the target sits in the middle of the zone.
-	const sx = Math.round(zone.cx - width / 2);
+	// Not rounded: whole pixels would show as steps in a slow glide.
+	const sx = zone.cx - width / 2;
 	const narrow = zone.w > width * 0.9;
-	const drop = lerp(narrow ? (a.dropNarrow ?? a.drop) : a.drop, narrow ? (b.dropNarrow ?? b.drop) : b.drop, e);
-	const sy = Math.round(zone.cy - height / 2 + (mayDrop ? drop * zone.h : 0));
+	const drop = dropOf(a, narrow) * wa + dropOf(b, narrow) * wb + dropOf(c, narrow) * wc;
+	const sy = zone.cy - height / 2 + (mayDrop ? drop * zone.h : 0);
 	const view = camera.view;
 	if (
 		!view ||

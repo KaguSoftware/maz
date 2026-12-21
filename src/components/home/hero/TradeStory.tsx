@@ -22,7 +22,7 @@ import { TradeChip } from "@/src/components/ui/TradeChip";
 import { Link } from "@/src/i18n/routing";
 import { cn } from "@/src/lib/cn";
 import { useSteadyHeight } from "./steadyHeight";
-import { progressAt, stepAt } from "./story";
+import { cameraAt, progressAt, stepAt } from "./story";
 import styles from "./TradeStory.module.css";
 import type { TradeStoryProps } from "./types";
 
@@ -107,16 +107,22 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 
 	const { scrollY } = useScroll();
 	const progress = useMotionValue(freeze ?? 0);
+	const camera = useMotionValue(freeze ?? 0);
 	const [active, setActive] = useState(frozen ? Math.round(freeze) : 0);
 
 	// Measured against the stage, not the window: the window's height changes as a phone
 	// browser's toolbars slide, which would move the story without any scrolling.
 	const sync = useCallback(() => {
 		const track = measureTrack(container.current, stage.current);
-		if (frozen) progress.set(freeze);
-		else if (!pinned) progress.set(0);
-		else if (track) progress.set(stepAt(-track.top / track.range));
-	}, [frozen, freeze, pinned, progress]);
+		if (frozen || !pinned) {
+			progress.set(freeze ?? 0);
+			camera.set(freeze ?? 0);
+		} else if (track) {
+			const scrolled = -track.top / track.range;
+			progress.set(stepAt(scrolled));
+			camera.set(cameraAt(scrolled));
+		}
+	}, [frozen, freeze, pinned, progress, camera]);
 	useMotionValueEvent(scrollY, "change", sync);
 	useEffect(() => {
 		sync();
@@ -194,6 +200,7 @@ export function TradeStory({ dir, label, intro, trades, freeze }: TradeStoryProp
 						<SceneBoundary onError={onLost}>
 							<PlotCanvas
 								progress={progress}
+								camera={camera}
 								colors={colors}
 								theme={theme}
 								zone={zone}

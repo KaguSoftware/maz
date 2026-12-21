@@ -213,7 +213,7 @@
 /* ---------------------------------------------------------------- pinned */
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30.0625rem) {
 	.story {
-		height: calc(var(--view-h) * 5.4);
+		height: calc(var(--view-h) * 4.2);
 		overflow: clip;
 	}
 
@@ -321,7 +321,7 @@
 
 @media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 30.0625rem) and (min-width: 53.75rem) {
 	.story {
-		height: calc(var(--view-h) * 6.4);
+		height: calc(var(--view-h) * 4.9);
 	}
 
 	.zone {
