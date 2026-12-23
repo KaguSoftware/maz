@@ -100,6 +100,21 @@ export function cameraAt(progress: number): number {
 	return u * u * ((1 + 2 * t) * y0 + t * h * m0) + t * t * ((3 - 2 * t) * y1 - u * h * m1);
 }
 
+/**
+ * How far past the midpoint between two steps the story must travel before the
+ * copy swaps, in steps. Without it, a reader hesitating at the midpoint (a
+ * little scroll up, a little down) swaps the words, photos and chips back and
+ * forth on every change of direction.
+ */
+const SWAP_MARGIN = 0.15;
+
+/** The step whose copy should show, for a story step and the one showing now. */
+export function activeAt(step: number, current: number): number {
+	const nearest = Math.round(step);
+	if (nearest === current) return current;
+	return Math.abs(step - current) > 0.5 + SWAP_MARGIN ? nearest : current;
+}
+
 /** Scroll progress at which a step is settled: a little way into its plateau. */
 export function progressAt(step: number): number {
 	if (step <= 0) return 0;

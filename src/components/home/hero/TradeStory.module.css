@@ -297,6 +297,15 @@
 			transform 0.7s var(--ease-out-expo) calc(0.16s + var(--i, 0) * 70ms);
 	}
 
+	/* Priming (TradeStory.tsx): for a few frames after load, the hidden slides are drawn at
+	   1% as the layers a reveal makes, so the browser compiles its GPU pipelines and rasters
+	   them then, not in the middle of the first scroll (a 100 ms+ freeze on a cold browser). */
+	.story[data-prime] .slide:not([data-active="true"]) :is(.copy, .shot) {
+		opacity: 0.01;
+		will-change: opacity, transform;
+		transition: none;
+	}
+
 	/* The five trades as progress nav. A scrollable row on phones. */
 	.chips {
 		position: absolute;

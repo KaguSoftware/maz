@@ -235,6 +235,9 @@
 		-webkit-text-size-adjust: 100%;
 		text-size-adjust: 100%;
 		scroll-padding-top: calc(var(--nav-h) + 12px);
+		/* Keeps the scrollbar's room while the scroll is locked (menu, lightbox): without it a
+		   classic scrollbar (Windows) vanishes and the page jumps sideways, 15px in Arabic. */
+		scrollbar-gutter: stable;
 	}
 
 	/* Past the end of the page: the footer's colour (shell/PageEnd.tsx) */

@@ -9,6 +9,7 @@ import {
 	type Material,
 	Matrix4,
 	Mesh,
+	MeshDepthMaterial,
 	type WebGLRenderer,
 } from "three";
 import { buildHouse, unitBox } from "./geometry/house";
@@ -170,7 +171,10 @@ export function createModel(renderer: WebGLRenderer): PlotModel {
 	const inside = new Group();
 	group.add(inside);
 	const slabs = new Mesh(own(house.interior), materials.interior);
-	const pedestals = new InstancedMesh(own(house.pedestal), materials.interior, house.pedestals.length);
+	// A copy, not the slabs' material: three keeps one shader program per material, and drawing a
+	// plain mesh and an instanced one with the same material re-derived it twice a frame.
+	const pedestalMaterial = materials.interior.clone();
+	const pedestals = new InstancedMesh(own(house.pedestal), pedestalMaterial, house.pedestals.length);
 	const scratch = new Matrix4();
 	house.pedestals.forEach(([x, y, z], i) => pedestals.setMatrixAt(i, scratch.makeTranslation(x, y, z)));
 	pedestals.frustumCulled = false;
@@ -195,6 +199,15 @@ export function createModel(renderer: WebGLRenderer): PlotModel {
 	group.add(scaffold);
 
 	const sets = [rings, grid, blocks, panels, tiles] as const;
+
+	// The shadow pass draws every caster with one shared depth material, and three re-derives its
+	// shader program whenever two casters in a row differ in kind (plain, instanced, instanced
+	// with colours): several times on every frame the model moves. One per kind avoids that.
+	const depthPieces = new MeshDepthMaterial();
+	const depthScaffold = new MeshDepthMaterial();
+	for (const set of sets) set.mesh.customDepthMaterial = depthPieces;
+	scaffold.customDepthMaterial = depthScaffold;
+
 	const phase: Phase = { wave: 0, hold: 0 };
 	let last = Number.NaN;
 	let ghosted = false;
@@ -285,6 +298,9 @@ export function createModel(renderer: WebGLRenderer): PlotModel {
 			for (const set of sets) set.mesh.dispose();
 			pedestals.dispose();
 			scaffold.dispose();
+			pedestalMaterial.dispose();
+			depthPieces.dispose();
+			depthScaffold.dispose();
 			materials.dispose();
 		},
 	};

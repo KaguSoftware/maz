@@ -36,6 +36,15 @@ const TOP = 16;
 const LEAVE = 96;
 /** Scroll movement smaller than this is ignored. */
 const JITTER = 4;
+/**
+ * Scrolling up must cover this much, since the last change of direction,
+ * before the bar comes back: a little more than one wheel notch. Without it a
+ * reader hesitating (a little up, a little down) slides the bar in and out on
+ * every change of direction, right over the hero's copy.
+ */
+const REVEAL = 120;
+/** Scrolling down this much sends a returned bar away again. */
+const CONCEAL = 40;
 
 /**
  * Transparent at the top of a page, in the theme's text colour. Further down
@@ -49,6 +58,8 @@ export function NavBar({ brand, home, links, labels, whatsapp, email }: NavBarPr
 	const header = useRef<HTMLElement>(null);
 	const menuButton = useRef<HTMLButtonElement>(null);
 	const lastY = useRef(0);
+	/** Where the scroll last changed direction, and which way it goes since: 1 down, -1 up. */
+	const turn = useRef({ y: 0, dir: 0 });
 	const { scrollY } = useScroll();
 
 	// The state lives on the element, not in React: scrolling never re-renders.
@@ -57,16 +68,18 @@ export function NavBar({ brand, home, links, labels, whatsapp, email }: NavBarPr
 		if (!el) return;
 		const current = (el.dataset.state as NavState | undefined) ?? "top";
 		const delta = y - lastY.current;
-		let next: NavState = current;
-		if (y <= TOP) {
-			next = "top";
-		} else if (Math.abs(delta) >= JITTER) {
-			if (delta < 0) next = "pinned";
-			else next = current === "top" && y <= LEAVE ? "top" : "hidden";
-		} else {
-			return;
-		}
+		if (y > TOP && Math.abs(delta) < JITTER) return;
 		lastY.current = y;
+
+		const dir = delta > 0 ? 1 : -1;
+		if (dir !== turn.current.dir) turn.current = { y: y - delta, dir };
+		const travel = Math.abs(y - turn.current.y);
+
+		let next: NavState = current;
+		if (y <= TOP) next = "top";
+		else if (dir < 0) next = current === "hidden" && travel < REVEAL ? "hidden" : "pinned";
+		else if (current === "top") next = y <= LEAVE ? "top" : "hidden";
+		else if (travel >= CONCEAL) next = "hidden";
 		if (next !== current) el.dataset.state = next;
 	}, []);
 

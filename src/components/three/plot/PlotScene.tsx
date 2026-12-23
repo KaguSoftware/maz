@@ -50,11 +50,31 @@ async function compilePlot(renderer: WebGLRenderer, scene: Scene, camera: Camera
 	}
 }
 
+/**
+ * How fast the drawn story follows the scroll, per second. Light: the wheel is
+ * already eased by Lenis, so this only irons out what is not, such as a finger
+ * on a phone (whose scroll position reaches the page in uneven steps), the
+ * scrollbar and the keyboard.
+ */
+const FOLLOW = 20;
+/** Closer than this, in steps, the follow lands, so a settled scene stops re-rendering its shadows. */
+const LAND = 4e-4;
+
+function approach(from: number, to: number, k: number): number {
+	const next = from + (to - from) * k;
+	return Math.abs(to - next) < LAND ? to : next;
+}
+
 export interface PlotSceneProps {
 	/** Story progress, 0 (intro) to 5 (renovation). Read every frame, never through React state. */
 	progress: MotionValue<number>;
 	/** The same for the camera, which also moves while a step is settled. */
 	camera: MotionValue<number>;
+	/**
+	 * Called at the start of every frame, before `progress` and `camera` are read:
+	 * brings them up to the scroll position of that very frame.
+	 */
+	sample?: () => void;
 	/** The five trade colours, story order. */
 	colors: readonly string[];
 	theme: PlotTheme;
@@ -74,7 +94,18 @@ export interface PlotSceneProps {
  * The villa plot. Everything is a pure function of `progress` and `camera`, plus a slow
  * idle drift and a little pointer parallax on top.
  */
-export function PlotScene({ progress, camera, colors, theme, zone, mirrored, still, roomBelow, onReady }: PlotSceneProps) {
+export function PlotScene({
+	progress,
+	camera,
+	sample,
+	colors,
+	theme,
+	zone,
+	mirrored,
+	still,
+	roomBelow,
+	onReady,
+}: PlotSceneProps) {
 	const gl = useThree((state) => state.gl);
 	const scene = useThree((state) => state.scene);
 	const view = useThree((state) => state.camera);
@@ -89,10 +120,17 @@ export function PlotScene({ progress, camera, colors, theme, zone, mirrored, sti
 	const compiled = useRef(false);
 	const ready = useRef(onReady);
 	const room = useRef(roomBelow);
+	const sampler = useRef(sample);
+	/** The story as drawn: `progress` and `camera`, followed with a little damping. */
+	const drawn = useRef({ p: 0, c: 0, placed: false });
 
 	useEffect(() => {
 		ready.current = onReady;
 	}, [onReady]);
+
+	useEffect(() => {
+		sampler.current = sample;
+	}, [sample]);
 
 	useEffect(() => {
 		room.current = roomBelow;
@@ -189,7 +227,22 @@ export function PlotScene({ progress, camera, colors, theme, zone, mirrored, sti
 		// The canvas is still hidden for the first frames: draw every step once, so its
 		// buffers and shadows are on the GPU before anyone scrolls to it.
 		const frame = frames.current++;
-		if (m.update(WARM_UP[frame] ?? progress.get())) state.gl.shadowMap.needsUpdate = true;
+
+		sampler.current?.();
+		const d = drawn.current;
+		// Land at once for a still frame, the first frames, and after a pause (the canvas was
+		// off screen or the tab hidden): nothing should be seen catching up.
+		if (still || !d.placed || frame <= WARM_UP.length || delta > 0.25) {
+			d.p = progress.get();
+			d.c = camera.get();
+			d.placed = true;
+		} else {
+			const k = 1 - Math.exp(-delta * FOLLOW);
+			d.p = approach(d.p, progress.get(), k);
+			d.c = approach(d.c, camera.get(), k);
+		}
+
+		if (m.update(WARM_UP[frame] ?? d.p)) state.gl.shadowMap.needsUpdate = true;
 
 		let az = 0;
 		let el = 0;
@@ -206,7 +259,7 @@ export function PlotScene({ progress, camera, colors, theme, zone, mirrored, sti
 		if (zoneNow.w > 0 && zoneNow.h > 0) {
 			poseCamera(
 				state.camera as PerspectiveCamera,
-				camera.get(),
+				d.c,
 				zoneNow,
 				state.size.width,
 				state.size.height,
